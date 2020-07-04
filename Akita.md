@@ -1,8 +1,8 @@
 **Akitas** are a [Hunting-group]() dog. 
 
-Akita dogs are large, stocky and have a distinct curled tail and upright ears. Superficially, they resemble [Sled-group]() dogs.
+Akita dogs are large, stocky and have a distinct curled tail and upright ears. Superficially, they resemble [Sled-group]() dogs. 
 
-In real life, akitas are often considered two separate breeds: American and Japanese. American akitas are a mix of larger, more robust Japanese-type dogs and [German shepherds](), [huskies](), and other utilitarian dog breeds. They are stubborn, potentially dangerous dogs originally used to hunt big game animals like bears and boar.
+In real life, akitas are often considered two separate breeds: American and Japanese. American akitas are a mix of larger, more robust Japanese-type dogs and [German shepherds](), [huskies](), and other utilitarian dog breeds. They are stubborn, potentially dangerous dogs originally used to hunt big game animals like bears and boar. A well-bred, well-socialized akita is quiet, dignified and discerning between actual threats and other people and animals, but bad genetics or misguided training make them a serious liability. 
 
 ### Stats
 
