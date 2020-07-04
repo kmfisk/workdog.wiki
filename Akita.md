@@ -8,7 +8,7 @@ Originally bred for big game hunting, akitas are mostly kept as pets by families
 
 ### Stats
 
-Overall, akitas have a fairly balanced spread for a Hunting dog. They have some of the highest potential damage in the game (tied with the [pit bull]() and [Guardian-group]() dogs, but are prone to aggression towards animals, other dogs and other players. Their sprint speed is also low-average for large dogs, and they are beaten by [Catahoula dogs]() in the same class.
+Overall, akitas have a fairly balanced spread for a Hunting dog. They have some of the highest potential damage in the game (tied with the [pit bull]() and [Guardian-group]() dogs, but are prone to aggression towards animals, other dogs and other players. Their sprint speed is also low-average for large dogs, with a low weight.
 
 * Health: 22
 * Gaminess: 2-4
