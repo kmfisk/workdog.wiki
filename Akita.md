@@ -21,7 +21,7 @@ Overall, akitas have a fairly balanced spread for a Hunting dog. They have some 
 * Damage: 3-8
 * Speed: 0.15-1.1
 
-Akitas' gaminess aggression can become extremely dangerous, as at high levels they will target large, dangerous wild animals. 
+Akitas' gaminess aggression can become extremely problematic, as at high levels they will target large, dangerous wild animals. 
 
 ### Coats
 
