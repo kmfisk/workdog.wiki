@@ -22,3 +22,9 @@ Overall, akitas have a fairly balanced spread for a Hunting dog. They have some 
 ### Coats
 
 Akitas have 8 regular coat colors. All akita colors are considered [long coated.]() 
+
+### Breeding
+
+Akita puppies are a possibility from a [wolf breeding.]() The chances of obtaining an akita litter from a wolf breeding can be increased with a [Hunting potion]().
+
+Akita mothers have a maximum litter size of #.
