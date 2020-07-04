@@ -1,19 +1,23 @@
 **Akitas** are a [Hunting-group]() dog. 
 
+Akita dogs are large, stocky and have a distinct curled tail and upright ears. Superficially, they resemble [Sled-group]() dogs.
+
+In real life, akitas are often considered two separate breeds: American and Japanese. American akitas are a mix of larger, more robust Japanese-type dogs and [German shepherds](), [huskies](), and other utilitarian dog breeds. They are stubborn, potentially dangerous dogs originally used to hunt big game animals like bears and boar.
+
 ### Stats
 
 Overall, akitas have a fairly balanced spread for a Hunting dog. They have some of the highest potential damage in the game (tied with the [pit bull]() and [Guardian-group]() dogs, but are prone to aggression towards animals, other dogs and other players. 
 
-> Health: 22
-> Gaminess: 2-4
-> Dog aggression: 1-4
-> Wariness: 1-3
-> Voice: 0-2
-> Courage: 0-4
-> Playfulness: 0-2
-> Hunting: 0-4
-> Damage: 3-8
-> Speed: 0.15-1.1
+* Health: 22
+* Gaminess: 2-4
+* Dog aggression: 1-4
+* Wariness: 1-3
+* Voice: 0-2
+* Courage: 0-4
+* Playfulness: 0-2
+* Hunting: 0-4
+* Damage: 3-8
+* Speed: 0.15-1.1
 
 ### Coats
 
