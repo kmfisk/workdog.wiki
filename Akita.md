@@ -6,7 +6,7 @@ In real life, akitas are often considered two separate breeds: American and Japa
 
 ### Stats
 
-Overall, akitas have a fairly balanced spread for a Hunting dog. They have some of the highest potential damage in the game (tied with the [pit bull]() and [Guardian-group]() dogs, but are prone to aggression towards animals, other dogs and other players. 
+Overall, akitas have a fairly balanced spread for a Hunting dog. They have some of the highest potential damage in the game (tied with the [pit bull]() and [Guardian-group]() dogs, but are prone to aggression towards animals, other dogs and other players. Their sprint speed is also low-average for large dogs, and they are beaten by [Catahoula dogs]() in the same class.
 
 * Health: 22
 * Gaminess: 2-4
@@ -19,12 +19,14 @@ Overall, akitas have a fairly balanced spread for a Hunting dog. They have some 
 * Damage: 3-8
 * Speed: 0.15-1.1
 
+Akitas' gaminess aggression can become extremely dangerous, as at high levels they will target large, dangerous wild animals. 
+
 ### Coats
 
 Akitas have 8 regular coat colors. All akita colors are considered [long coated.]() 
 
 ### Breeding
 
-Akita puppies are a possibility from a [wolf breeding.]() The chances of obtaining an akita litter from a wolf breeding can be increased with a [Hunting potion]().
+Akita puppies are a possibility from a natural [wolf breeding.]() The chances of obtaining an akita litter from a wolf breeding can be increased with a [Hunting potion]().
 
 Akita mothers have a maximum litter size of #.
