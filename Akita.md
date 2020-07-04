@@ -4,7 +4,7 @@ Akita dogs are large, stocky and have a distinct curled tail and upright ears. S
 
 In real life, akitas are often considered two separate breeds: American and Japanese. American akitas are a mix of larger, more robust Japanese-type dogs and [German shepherds](), [huskies](), and other hardy working breeds. A well-bred, well-socialized akita is quiet, dignified and discerning, but missteps in training or bad breeding can make them extremely dangerous.
 
-Originally bred for big game hunting, akitas are mostly kept as pets by families and single older people for protection. They are increasingly being used in dog sports, and in feral hog control. 
+Originally bred for big game hunting, akitas are mostly kept as pets by families. They are increasingly being used in dog sports, and in feral hog control. 
 
 ### Stats
 
