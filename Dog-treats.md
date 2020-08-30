@@ -7,7 +7,7 @@ Each [breed]() of dog has a favorite treat that will give them an extra minute o
 ### Apple slice
 8 apple slices can be crafted with **1 apple and any sword.** The sword will not be damaged or consumed.
 
-**Golden apple slices** can also be crafted like this. A golden apple slice will give a dog 10 minutes of work time, regardless of heat or weather conditions. 
+**Golden apple slices** can also be crafted. A golden apple slice will give a dog 10 minutes of work time, regardless of heat or weather conditions. 
 
 ### Bacon treat
 8 bacon treats can be crafted with **1 cooked porkchop and 1 mushroom (either red or brown.)**
