@@ -5,15 +5,15 @@
 
 # Stats
 
-> Gaminess: 0-1
-Dog aggression:
-Wariness:
-Voice:
-Courage:
-Playfulness:
-Hunting:
-Damage:
-Speed:
+* Gaminess: 0-1
+* Dog aggression:
+* Wariness:
+* Voice:
+* Courage:
+* Playfulness:
+* Hunting:
+* Damage:
+* Speed:
 
 # Coats
 
