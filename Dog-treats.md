@@ -2,7 +2,7 @@
 
 When a [working]() dog is beginning to get exhausted, they can be given either a bottle of water, a piece of raw meat or a treat to refresh their energy. 
 
-Each [breed]() of dog has a favorite treat that will give them an extra minute of work time.
+Dogs, even in working mode, will beg for players holding treats. Each [breed]() of dog has a favorite treat that will give them an extra minute of work time.
 
 ### Apple slice
 8 apple slices can be crafted with **1 apple and any sword.** The sword will not be damaged or consumed.
