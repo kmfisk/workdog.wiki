@@ -23,14 +23,15 @@ They are generally safe to have around other dogs and animals, but may be attack
 
 Border collies have **10 regular coat colors.** Each color can be either [long coated]() or [short coated.]() Including [albino]() and [melanistic]() variants, they have 24 total possible coats.
 
-* **[Black 1](https://i.imgur.com/VjElCKv.png)** coat has a black face, back, and markings partway down the thighs. It also has a white nose snip, fully white tail, and spotting on the legs. Black 1 dogs have dark eyes. Black 1 carries *black 2* and **white.*
+* **[Black 1](https://i.imgur.com/VjElCKv.png)** coat has a black face, back, and markings partway down the thighs. It also has a white nose snip, fully white tail, and spotting on the legs. Black 1 dogs have dark eyes. Black 1 carries *black 2* and *white.*
 * **[Black 2](https://i.imgur.com/30IZoZu.png)** coat looks similar to "Black 1," but has more black down its shoulders, thighs and tail. Black 2 dogs have dark eyes. Black 2 carries *black 1* and *black 3.*
 * **[Black 3](https://i.imgur.com/XhiCiDc.png)** coat has black markings on the head, shoulders, back, and fully down the thighs. It has a wide nose snip and a white tail. Black 2 dogs have dark eyes. Black 3 carries *black 1* and *black 2.*
 * **[Black tri](https://i.imgur.com/qIEeddO.png)** coat has a full black saddle with tan point markings. The short-coated version of this color has [partial heterochromia](), but others have dark eyes. Black tri carries *black 3* and *tan.*
 * **[Blue](https://i.imgur.com/FfZgGok.png)** coat has a dark [blue]() [saddle]() marking down the dog's shoulders, back, and thighs. It has some leg spotting on the front limbs. Blue-coated dogs have dark eyes. Blue carries *black 1* and *white*.
 * **[Blue merle](https://i.imgur.com/Jqxj28I.png)** coat has patchy, uneven [blue](), tan and black markings across the dog's face, back, and legs. Blue merle dogs have brown eyes. Blue merle carries *blue* and *red merle.*
 * **[Chocolate](https://i.imgur.com/8b65H5Q.png)** coat has a rich brown [saddle]() marking, from the dog's neck and head down to its thighs and tail. It has significant spotting on its legs and belly. Chocolate colored dogs have green eyes. Chocolate carries *tan* and *white.*
-* **[Red merle]
+* **[Red merle]()** coat has patchy, uneven tan, cream and brown markings on the dog's face, rear end and thighs. Red merle dogs have light green eyes. Red merle carries *blue merle* and *chocolate.*
+* **[Tan]()** coat has an uneven, cream-colored saddle marking over the back, thighs and tail, as well as half of the face. Tan coated dogs have dark brown eyes. Tan carries *red merle* and *white.*
 
 # Obtaining
 
