@@ -20,6 +20,7 @@ Border collies have low aggression stats, and potentially high [Speed]() and [Pl
 They are generally safe to have around other dogs and animals, but may be attacked by tamed [wild wolves]() while working. Because of their high [Hunting]() stat, they are excellent for crossbreeding with [Hunting]() and [Terrier]() group dogs.
 
 # Coats
+![](https://i.imgur.com/LtbAap7.png)
 
 Border collies have **10 regular coat colors.** Each color can be either [long coated]() or [short coated.]() Including [albino]() and [melanistic]() variants, they have 24 total possible coats.
 
