@@ -39,6 +39,6 @@ Border collies have **10 regular coat colors.** Each color can be either [long c
 
 ### Care
 
-Border collies' favorite [toy](https://github.com/kmfisk/workdog/wiki/Dog-toys) is x. Their favorite treats are x. 
+Border collies' favorite [toy](https://github.com/kmfisk/workdog/wiki/Dog-toys) is the [frisbee.](https://github.com/kmfisk/workdog/wiki/Dog-toys#frisbee) Their favorite treats are x. 
 
 Border collies can equip [collars](), [harnesses]() and can be given [muzzles]() to prevent them from dealing damage. 
