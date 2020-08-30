@@ -33,7 +33,7 @@ Border collies have **10 regular coat colors.** Each color can be either [long c
 * **[Chocolate](https://i.imgur.com/8b65H5Q.png)** coat has a rich brown [saddle]() marking, from the dog's neck and head down to its thighs and tail. It has significant spotting on its legs and belly. Chocolate colored dogs have green eyes. Chocolate carries *tan* and *white.*
 * **[Red merle]()** coat has patchy, uneven tan, cream and brown markings on the dog's face, rear end and thighs. Red merle dogs have light green eyes. Red merle carries *blue merle* and *chocolate.*
 * **[Tan](https://i.imgur.com/Wp8tqEj.png)** coat has an uneven, cream-colored saddle marking over the back, thighs and tail, as well as half of the face. Tan coated dogs have dark brown eyes. Tan carries *red merle* and *white.*
-* **[White](https://i.imgur.com/bvA4mBY.png)** coat is completely white, with a pink belly. White coated dogs have [heterochromia](): they have a blue right eye and a brown left eye. White coats do not carry other colors.
+* **[White](https://i.imgur.com/bvA4mBY.png)** coat is completely [white](), with a pink belly. White coated dogs have [heterochromia](): they have a blue right eye and a brown left eye. White coats do not carry other colors.
 
 # Obtaining
 
