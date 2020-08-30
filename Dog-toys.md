@@ -4,12 +4,12 @@ To throw a toy for your dog, hold and aim it like a bow and arrow. If your dog i
 
 Different [breeds]() have different favorite toys. If a dog is given its favorite toy to play with, it will chase it, even if its [playfulness]() stat would usually be too low.
 
-### # **Frisbee**
+### **Frisbee**
 
-### # **Retriever dummy**
+### **Retriever dummy**
 
-### # **Tennis ball**
+### **Tennis ball**
 
-### # **Stuffed unicorn**
+### **Stuffed unicorn**
 
-### # **Tug rope**
+### **Tug rope**
