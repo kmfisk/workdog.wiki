@@ -15,7 +15,7 @@
 * [Damage:]() 2-4
 * [Speed:]() 0.13-0.7
 
-Border collies have low aggression stats, and potentially high [Speed]() and [Playfulness.]() They have relatively average stats for a [Herding]() dog, with lower health but higher speed than the [Australian cattle dog]() and less potential aggression than the [corgi.]()
+Border collies have low aggression stats, and potentially high [Speed]() and [Playfulness.]() They have average stats for a [Herding]() dog, with lower health but higher speed than the [Australian cattle dog]() and less potential aggression than the [corgi.]()
 
 They are generally safe to have around other dogs and animals, but may be attacked by tamed [wild wolves]() while working. Because of their high [Hunting]() stat, they are excellent for crossbreeding with [Hunting]() and [Terrier]() group dogs.
 
@@ -38,3 +38,7 @@ Border collies have **10 regular coat colors.** Each color can be either [long c
 # Obtaining
 
 # Care
+
+Border collies' favorite toy is x. Their favorite treats are x. 
+
+Border collies can equip [collars](), [harnesses]() and can be given [muzzles]() to prevent them from dealing damage. 
