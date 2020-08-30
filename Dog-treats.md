@@ -18,8 +18,8 @@ Each [breed]() of dog has a favorite treat that will give them an extra minute o
 ### Jerky treat
 8 jerky treats can be crafted with **1 cooked beef and 1 rotten flesh.**
 
-### Training treat
-8 training treats can be crafted with **1 bread and 1 cooked chicken.**
+### Training cookie
+8 training cookies can be crafted with **1 bread and 1 cooked chicken.**
 
 ### Veggie treat
 8 veggie treats can be crafted with **1 pumpkin and 1 potato.**
