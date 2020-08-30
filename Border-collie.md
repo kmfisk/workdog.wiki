@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/pZfTrxj.png)
 (image by fiskeorn)
 
-**Border collies** are a [Herding-group]() dog.
+**Border collies** are a [Herding-group]() dog. 
 
 # Stats
 
@@ -21,6 +21,13 @@ They are generally safe to have around other dogs and animals, but may be attack
 
 # Coats
 
-# Breeding
+Border collies have **10 regular coat colors.** Each color can be either [long coated]() or [short coated.]() Including [albino]() and [melanistic]() variants, they have 24 total possible coats.
+
+* **[Black 1](https://i.imgur.com/VjElCKv.png)** coat has a black face, back, and markings partway down the thighs. It also has a white nose snip, fully white tail, and spotting on the legs. Black 1 dogs have dark eyes. Black 1 can carry *Black 2* and **White.*
+* **[Black 2](https://i.imgur.com/30IZoZu.png)** coat looks similar to "Black 1," but has more black down its shoulders, thighs and tail. Black 2 dogs have dark eyes. Black 2 carries *Black 1* and *Black 3.*
+* **[Black 3](https://i.imgur.com/XhiCiDc.png)** coat has black markings on the head, shoulders, back, and fully down the thighs. It has a wide nose snip and a white tail. Black 2 dogs have dark eyes. Black 3 carries *Black 1* and *Black 2.*
+* **[Black tri](https://i.imgur.com/qIEeddO.png)** coat has a full black saddle with tan point markings. The short-coated version of this color has [partial heterochromia.]() Black tri carries *Black 3* and *Tan.*
 
 # Obtaining
+
+# Care
