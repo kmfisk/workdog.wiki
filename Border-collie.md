@@ -3,7 +3,7 @@
 
 **Border collies** are a [Herding-group]() dog. 
 
-# Stats
+### Stats
 
 * [Gaminess:]() 0-1
 * [Dog aggression:]() 0-1
@@ -35,10 +35,10 @@ Border collies have **10 regular coat colors.** Each color can be either [long c
 * **[Tan](https://i.imgur.com/Wp8tqEj.png)** coat has an uneven, cream-colored saddle marking over the back, thighs and tail, as well as half of the face. Tan coated dogs have dark brown eyes. Tan carries *red merle* and *white.*
 * **[White](https://i.imgur.com/bvA4mBY.png)** coat is completely [white](), with a pink belly. White coated dogs have [heterochromia](): they have a blue right eye and a brown left eye. White coats do not carry other colors.
 
-# Obtaining
+### Obtaining
 
-# Care
+### Care
 
-Border collies' favorite toy is x. Their favorite treats are x. 
+Border collies' favorite [toy](https://github.com/kmfisk/workdog/wiki/Dog-toys) is x. Their favorite treats are x. 
 
 Border collies can equip [collars](), [harnesses]() and can be given [muzzles]() to prevent them from dealing damage. 
