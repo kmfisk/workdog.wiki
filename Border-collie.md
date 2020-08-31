@@ -41,4 +41,4 @@ Border collies have **10 regular coat colors.** Each color can be either [long c
 
 Border collies' favorite [toy](https://github.com/kmfisk/workdog/wiki/Dog-toys) is the [frisbee.](https://github.com/kmfisk/workdog/wiki/Dog-toys#frisbee) Their favorite snack is [training cookies.](https://github.com/kmfisk/workdog/wiki/Dog-treats#training-cookie) 
 
-Border collies can equip [collars](), [harnesses](), [hog]() and [service]() vests, and can be given [muzzles]() to prevent them from dealing damage. 
+Border collies can equip [collars](https://github.com/kmfisk/workdog/wiki/Collar), [harnesses](https://github.com/kmfisk/workdog/wiki/Harness), [hog](https://github.com/kmfisk/workdog/wiki/Hogvest) and [service](https://github.com/kmfisk/workdog/wiki/Service-vest) vests, and can be given [muzzles](https://github.com/kmfisk/workdog/wiki/Muzzle) to prevent them from dealing damage. 
