@@ -14,7 +14,7 @@ Unlike [collars](https://github.com/kmfisk/workdog/wiki/Collar), [harnesses](htt
 * **Green** service vests are soft green with a plaid pattern. Unlike the outdoor working vests, this is meant to make a dog look like a therapy or reading dog that works with children or the disabled.
 * **Light blue** service vests are pale blue with white, orange and red accents for water visibility. This is meant to be a life jacket-style coat for water rescue and retrieval dogs.
 * **Lime** service vests are day-glo yellow with black straps for high visibility.
-* **Orange** service vests are day-glo yellow with black straps for high visibility.
+* **Orange** service vests are day-glo orange with black straps for high visibility.
 * **Pink** service vests are bright pink with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a pink service vest will unlock ["The Gay Agenda"]() advancement.
 * **Red** service vests are day-glo yellow with black straps for high visibility.
 * **White** service vests are white with black straps and a red patch on the back. Thy are meant to resemble medical alert service dogs.
