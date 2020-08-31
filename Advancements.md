@@ -30,3 +30,11 @@ Workdog adds many specific **advancements** for hitting breeding milestones, obt
 "Someone Call PETA" is earned when a player kills their own tamed dog. 
 
 ## Crafting advancements
+
+### Fragile Masculinity
+
+"Fragile Masculinity" can be earned by crafting a black or brown [service dog vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
+
+### The Gay Agenda
+
+"The Gay Agenda" can be earned by crafting a pink or cyan [service dog vest,](https://github.com/kmfisk/workdog/wiki/Service-vest) which are pastel colored with a rainbow pattern.
