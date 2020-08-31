@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/pZfTrxj.png)
 (image by fiskeorn)
 
-**Border collies** are a [Herding-group]() dog. They are medium-sized, agile working dogs that excel not only in herding trials, but in dog sports. THey are [playful]() and make good pets even for players that don't want to use them for work.
+**Border collies** are a [Herding-group]() dog. They are medium-sized, agile working dogs that excel not only in herding trials, but in dog sports. They are [playful]() and make good pets even for players that don't want to use them for work.
 
 Obtaining a border collie will earn the **Egghead** advancement. 
 
