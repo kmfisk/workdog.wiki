@@ -8,4 +8,4 @@ Workdog has a very in-depth color genetics system, which you can start reading a
 
 To see if your favorite breed is in the mod, and how it works with other dogs and animals, see the [breed list](). If you're a completionist and want to make sure you get every advancement, [check this page.](https://github.com/kmfisk/workdog/wiki/Advancements)
 
-This mod is the brainchild of kmfisk, with ample help from [Mnesikos](https://github.com/Mnesikos), NonAlcoholic, and a bunch of other people. These people are more important than they could ever know in making things happen.
+This mod is the brainchild of kmfisk, with ample help from [Mnesikos](https://github.com/Mnesikos), NonAlcoholic, Lysaell, ewpaul, Jug and a bunch of other people. These people are more important than they could ever know in making things happen.
