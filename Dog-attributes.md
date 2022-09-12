@@ -44,6 +44,8 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 ## Heat tolerance
 
+### Climate debuffs
+
 ## Sex
 
 **Sex** is a per-dog attribute. Dogs in Working Dogs are gendered, and a dog's sex affects not only its breeding potential, but some aspects of its behavior.
