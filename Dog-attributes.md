@@ -10,7 +10,7 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 * Ocelots and cats
 * Click For Hot Chicks chickens
 * Simply Cats cats
-* [[toy|Dog-attributes#size]] size dogs
+* [[Toy|Dog-attributes#size]] size dogs
 
 ### Large prey drive
 
@@ -69,6 +69,7 @@ The base model breed for large dogs is the [[akita]].
 * * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
 * Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas|akita]], rottweilers and mastiffs.
 * Large dogs are the only size that is not targeted by [[wolves|wolf]].
+* Large dogs can carry 24 item stacks if equipped with [[saddlebags]].
 
 ### Medium
 
@@ -79,6 +80,7 @@ When traded from a [[shelter]] or from villagers, medium dog spawn eggs cost 32 
 The base model breed for medium dogs is the [[border collie]].
 * Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
 * Medium-sized dogs have moderately pitched barks and howls. Their noises are taken from Labrador and Australian cattle dog mixes.
+* Medium dogs can carry 15 item stacks if equipped with [[saddlebags]].
 
 ### Small
 
@@ -89,6 +91,7 @@ When traded from a [[shelter]] and from villagers, small dog spawn eggs cost 16 
 The base model breed for small dogs is the [[Jack russell terrier]].
 * Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
 * Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes.
+* Small dogs can carry 9 item stacks if equipped with [[saddlebags]].
 
 ### Toy
 
