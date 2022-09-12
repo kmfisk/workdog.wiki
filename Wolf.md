@@ -1,1 +1,1 @@
-**Wolves** are a [wild dog]() type.
+**Wolves** are a [wild dog]() mob.
