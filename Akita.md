@@ -4,7 +4,7 @@ Akitas were added in Working Dogs 1.0. They are fisk's favorite dog breed.
 
 ### Gameplay information
 
-Akitas are a [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size) [hunting-group](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dog. When in working mode, they assist players by attacking quarry. If an entity is killed by an akita, it is affected by a Looting II bonus.
+Akitas are a [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size) [hunting-group](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dog. When in working mode, they assist players by attacking quarry. If an entity is killed by an akita, any items it drops are multiplied, by way of a Looting II bonus.
 
 They are obtained occasionally through [wolf breeding](https://github.com/kmfisk/workdog/wiki/Wolf) in Extreme Hills biomes. They are also occasionally obtainable at [shelters.](https://github.com/kmfisk/workdog/wiki/Shelter)
 
@@ -31,5 +31,6 @@ Did you know? While the modern stock for American akitas came home with GIs afte
 
 Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-color). Both American and Japanese-type akitas are represented in possible colors, with a strong bias towards the more diverse American pinto, brindle and fawn colorations.
 
-
+* [Black]() (carries Black pinto, Black brindle)
+* Black and white socks (carries [Black pinto], Black and brown [pinto])
 
