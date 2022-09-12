@@ -1,5 +1,3 @@
-<!-- links on this page need updated to proper format -->
-
 ## Aggression
 **Aggression** is an attribute that decides the behavior of dogs around other entities. There are several types of aggression that dogs can display. Some traits bred into working dogs, such as location guarding, hunting ability and working independence make them prone to displaying wary or aggressive behavior, and are considered a trade off to their working ability. Aggressions are decided per-breed, and cannot be bred out or nullified. 
 
@@ -7,19 +5,19 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 
 ### Small prey drive
 
-**Small prey drive** is common in [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) and [terrier](https://github.com/kmfisk/workdog/wiki/Working-group#terrier) dogs. Dogs with small prey drives have a chance to attack and kill small animals. Dogs in Working Mode may also be distracted by, and run after, unwanted small animals during a job. Dogs with a small prey drive will attack:
+**Small prey drive** is common in [[hunting|working group#hunting]] and [[terrier|working group#terrier]] dogs. Dogs with small prey drives have a chance to attack and kill small animals. Dogs in Working Mode may also be distracted by, and run after, unwanted small animals during a job. Dogs with a small prey drive will attack:
 * Chickens and rabbits
 * Ocelots and cats
 * Click For Hot Chicks chickens
 * Simply Cats cats
-* [Toy](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size) size dogs
+* [[toy|Dog-attributes#size|| size dogs
 
 ### Large prey drive
 
-**Large prey drive** is common in large [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) breed dogs. Dogs with large prey drives have a chance to attack and kill large animals. Dogs in Working Mode may also be distracted by, and run after, unwanted animals during a job. Large prey drives are considerably more dangerous, because several animals that dogs will go after are capable of retaliating against an attack, and may put the dog or the player in danger. In Work, Follow or Wander mode, dogs with a large prey drive will attack:
+**Large prey drive** is common in large [[hunting|Working-group#hunting]] breed dogs. Dogs with large prey drives have a chance to attack and kill large animals. Dogs in Working Mode may also be distracted by, and run after, unwanted animals during a job. Large prey drives are considerably more dangerous, because several animals that dogs will go after are capable of retaliating against an attack, and may put the dog or the player in danger. In Work, Follow or Wander mode, dogs with a large prey drive will attack:
 * Pigs, cows, sheep and llamas
 * Pandas and polar bears
-* Wild [wolves](https://github.com/kmfisk/workdog/wiki/Wolf)
+* Wild [[wolves|wolf]]
 
 ### Dog aggression
 
@@ -47,6 +45,12 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 ## Heat tolerance
 
 ## Sex
+
+**Sex** is a per-dog attribute. Dogs in Working Dogs are gendered, and a dog's sex affects not only its breeding potential, but some aspects of its behavior.
+
+When spawning, and when breeding, male and female dogs generate at roughly the same rate. Male and female dogs of the same [breed](https://github.com/kmfisk/workdog/wiki/Breeds) are the same size. As pets and working dogs, neither gender has an advantage over the other.
+
+Female dogs enter their first 
 
 ## Size
 **Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [barking](). 
@@ -95,4 +99,15 @@ The base model breed for toy dogs is the [Boston terrier.](https://github.com/km
 * Toy dogs have sharp, high-pitched and often rapid fire barks and growls. Their noises are taken from chihuahuas.
 * Toy dogs are in danger from [small animal aggressive](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) dogs, as well as [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
 
-### Speed
+## Speed
+
+**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [running to the player](), or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
+
+Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [breed](https://github.com/kmfisk/workdog/wiki/Dog-breeding) high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
+
+Dog sprint speed ranges from a hard low of 3.2 m/s (slightly slower than player sprint) to 14.57 m/s (equal to the fastest [horse](https://minecraft.fandom.com/wiki/Horse)), but extremes are rare and rarely show up naturally.
+
+Dogs have three general speed values, with ranges for each.
+* **Low** sprint speed is weighted from 4.3-5.8 m/s.
+* **Moderate** sprint speed is weighted from 5.8-7.2 m/s.
+* **High** sprint speed is weighted from 7.3-9.0 m/s.
