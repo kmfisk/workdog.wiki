@@ -47,10 +47,13 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 ## Sex
 
 ## Size
+**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [barking](). 
+
+In future updates, dog size will factor in to speed and hauling capacity of cart and sled dogs.
 
 ### Large
 
-**Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [livestock guardian-type]() dogs are considered large, as are most [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dogs. 
+**Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [livestock guardian-type](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) dogs are considered large, as are most [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dogs. 
 
 When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, large dog spawn eggs cost 64 emeralds.
 
