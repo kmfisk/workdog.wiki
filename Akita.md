@@ -18,12 +18,13 @@ Akitas are a breed with roots in hunting, guarding and dog fighting. They are pr
 
 A rough, tough, no-nonsense large game hunting dog, the akita is quiet, clean and aloof. Modern day akitas come from many different lines of hunting, guarding and dogfighting animals, all of which are now extinct due to political turmoil, disease, and being eaten in post-war desperation. The American-type akita has military dog heritage, while the Japanese-type is a more symbolic non-sporting dog.
 
-	Akitas are clean, keep to themselves, and generally don’t like to play or listen to strangers. They have a great natural sense of right and wrong. For a dog their size, they are extremely low energy until something gets their attention. They are energetic hunters who lose interest in prey after it stops moving, and leave the dirty work to a hunter - rarely posing a risk to a dispatcher. Akitas also excel at weight pulling, barn hunting and tracking work, if motivated.
+Akitas are clean, keep to themselves, and generally don’t like to play or listen to strangers. They have a great natural sense of right and wrong. For a dog their size, they are extremely low energy until something gets their attention. They are energetic hunters who lose interest in prey after it stops moving, and leave the dirty work to a hunter - rarely posing a risk to a dispatcher. Akitas also excel at weight pulling, barn hunting and tracking work, if motivated.
 
 While this sounds great, akitas’ history can make them difficult. Improper handling can turn their stubborn independence into deliberate aggression. They don’t respond well to food-motivated training, and tend to test handlers’ patience - and often, they win. Akitas are quiet, and their lack of noise and subtle body language can make them hard to read until it is too late. They unfortunately have a reputation as dangerous, unpredictable dogs, and are banned in many places.
+
 A well-raised akita can be respectful to strangers, but owners should plan to keep them as an only pet. They can get territorial over food, toys and even people, and need to be both bred and raised extremely carefully. Some akitas tolerate kids, but many don’t.
 Don’t let theatrical tales of perfect loyalty fool you: they are not a good first-time dog, or a good dog for many pet owners. Akitas require serious experience and even more serious discipline to turn their delinquent defiance into diehard loyalty.
 	
-	Did you know? While the modern stock for American akitas came home with GIs after World War II, Helen Keller is credited with bringing the first ones to the USA.
+Did you know? While the modern stock for American akitas came home with GIs after World War II, Helen Keller is credited with bringing the first ones to the USA.
 
 ### Coats
