@@ -1,3 +1,5 @@
+<!-- links on this page need updated to proper format -->
+
 ## Aggression
 **Aggression** is an attribute that decides the behavior of dogs around other entities. There are several types of aggression that dogs can display. Some traits bred into working dogs, such as location guarding, hunting ability and working independence make them prone to displaying wary or aggressive behavior, and are considered a trade off to their working ability. Aggressions are decided per-breed, and cannot be bred out or nullified. 
 
