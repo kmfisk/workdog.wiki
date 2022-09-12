@@ -47,106 +47,106 @@ Japanese akitas are restricted in colors, because their foundation stock is prim
   <tr>
     <th colspan="2" width="25%"> (0) Black </th>
     <th colspan="2" width="50%"> Black pinto, black brindle </th>
-    <th colspan="2" width="25%">  </th>
+    <th colspan="2" width="25%"> American-style heavy black overlay with brown eyes and silver ticking. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (1) Black and white socks </th>
     <th colspan="2" width="50%"> Black pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> American-style heavy black overlay with white markings. Based on fisk's dog. </th>
+    <th colspan="2" width="25%"> American-style heavy black overlay with dark brown eyes and white markings. Based on fisk's dog. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (2) Black pinto </th>
     <th colspan="2" width="50%"> Black and white socks, black and tan pinto </th>
-    <th colspan="2" width="25%"> American-style pinto. </th>
+    <th colspan="2" width="25%"> American-style pinto with sparse black patches and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (3) Black and brown pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, brown brindle </th>
-    <th colspan="2" width="25%"> American-style pinto. </th>
+    <th colspan="2" width="25%"> American-style pinto with faint black and brown patches, leg spotting and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (4) Black and tan pinto </th>
     <th colspan="2" width="50%"> Fawn, gray pinto </th>
-    <th colspan="2" width="25%"> American-style pinto. </th>
+    <th colspan="2" width="25%"> American-style pinto with tan patches, dark face mask and dark brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (5) Black brindle </th>
     <th colspan="2" width="50%"> Black, gray brindle </th>
-    <th colspan="2" width="25%"> American-style broken brindle. </th>
+    <th colspan="2" width="25%"> American-style dark brindle with white points, dark mask and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (6) Brown brindle </th>
     <th colspan="2" width="50%"> Tiger brindle, brown pinto </th>
-    <th colspan="2" width="25%"> American-style broken brindle. </th>
+    <th colspan="2" width="25%"> American-style broken brindle with white socks, dark face, and dark brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (7) Brown pinto </th>
     <th colspan="2" width="50%"> Black and brown pinto, black pinto </th>
-    <th colspan="2" width="25%"> American-style broken brindle. </th>
+    <th colspan="2" width="25%"> American-style pinto with brown saddle, black ticking, dark face mask and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (8) Fawn </th>
     <th colspan="2" width="50%"> Fawn brindle, fawn pinto </th>
-    <th colspan="2" width="25%"> American-style fawn markings.</th>
+    <th colspan="2" width="25%"> American-style akita with gray-tan coat, black ticking, dark face mask and whisker spots, white points and brown eyes.</th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (9) Fawn brindle </th>
     <th colspan="2" width="50%"> Fawn pinto, tan brindle </th>
-    <th colspan="2" width="25%"> American-style broken brindle. </th>
+    <th colspan="2" width="25%"> American-style broken brindle with gray-tan stripes, dark face mask and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (10) Fawn pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, tan pinto </th>
-    <th colspan="2" width="25%"> American-style broken fawn markings. </th>
+    <th colspan="2" width="25%"> American-style broken fawn markings with sparse patches and dark eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (11) Gray brindle </th>
     <th colspan="2" width="50%"> Silver brindle, tiger brindle </th>
-    <th colspan="2" width="25%"> Japanese-style brindle. </th>
+    <th colspan="2" width="25%"> Japanese-style brindle with gray stripes and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (12) Gray pinto </th>
     <th colspan="2" width="50%"> Gray brindle </th>
-    <th colspan="2" width="25%"> American-style broken gray. </th>
+    <th colspan="2" width="25%"> American-style broken gray with dark mask and dark brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (13) Silver brindle </th>
     <th colspan="2" width="50%"> Silver pinto, tan brindle </th>
-    <th colspan="2" width="25%"> Japanese-style brindle. </th>
+    <th colspan="2" width="25%"> Japanese-style brindle with silver stripes and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (14) Silver pinto </th>
     <th colspan="2" width="50%"> White, fawn pinto </th>
-    <th colspan="2" width="25%"> American-style pinto. </th>
+    <th colspan="2" width="25%"> American-style pinto with silver patches, dark face mask, and dark brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (15) Tan brindle </th>
     <th colspan="2" width="50%"> Red sesame, gold sesame </th>
-    <th colspan="2" width="25%"> American-style broken brindle. </th>
+    <th colspan="2" width="25%"> American-style broken brindle with tan saddle markings, dark stripes, dark mask, white nose stripe and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (16) Tan pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> American-style pinto. </th>
+    <th colspan="2" width="25%"> American-style pinto with sparse tan markings, dark mask, white face stripe and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (17) Tiger brindle </th>
     <th colspan="2" width="50%"> Gray brindle, tan brindle </th>
-    <th colspan="2" width="25%"> Japanese-style red and gray brindle. </th>
+    <th colspan="2" width="25%"> Japanese-style red and gray brindle with white points and dark eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (18) Red sesame </th>
     <th colspan="2" width="50%"> Gold sesame, tiger brindle </th>
-    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. </th>
+    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. Soft red markings with white face, eyebrows and underside. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (19) Gold sesame </th>
     <th colspan="2" width="50%"> Red sesame, tan pinto </th>
-    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. </th>
+    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. Soft gold markings with white face, eyebrows and underside. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (20) White </th>
     <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> Default variant. Lethal, incompatible with White. </th>
+    <th colspan="2" width="25%"> Fully white akita with pink spotted nose, light gums and paw pads, and dark eyes. Default variant. Lethal, incompatible with White. </th>
   </tr>
 </table>
