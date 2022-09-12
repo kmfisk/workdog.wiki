@@ -1,6 +1,6 @@
 ### Albino
 
-**Albinism** is a rare special coat color caused by an absence of pigment in a dog. Albino dogs can usually be differentiated from [white](#white) dogs because their eyes are always pale blue or bright red. White dogs may also have dark spots on their nose or belly, while albino dogs will not.
+**Albinism** is a rare special coat color caused by an absence of pigment in a dog. Albino dogs can usually be differentiated from [[white|#white]] dogs because their eyes are always pale blue or bright red. White dogs may also have dark spots on their nose or belly, while albino dogs will not.
 
 Dogs with albinism are incredibly rare, and only 1% of dogs spawned in or [born](https://github.com/kmfisk/workdog/wiki/Dog-breeding) have the mutation.
 
