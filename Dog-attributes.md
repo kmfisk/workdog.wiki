@@ -21,16 +21,16 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 
 ### Dog aggression
 
-**Dog aggression** is common in [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting), [protection](https://github.com/kmfisk/workdog/wiki/Working-group#personal-protection) and [guardian](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) breeds. Dog-aggressive dogs will potentially attack and kill other dogs if left in an unsafe situation. 
-* If within 8 blocks of a female dog in [heat](https://github.com/kmfisk/workdog/wiki/Dog-breeding#heat-and-cycles), male dogs will attempt to fight and kill other male dogs.
+**Dog aggression** is common in [[hunting|Working-group#hunting]], [[protection|working-group#personal-protection]] and [[guardian|working-group#livestock-guardian]] breeds. Dog-aggressive dogs will potentially attack and kill other dogs if left in an unsafe situation. 
+* If within 8 blocks of a female dog in [[heat|Dog-breeding#heat-and-cycles]], male dogs will attempt to fight and kill other male dogs.
 * Female dogs will attempt to fight and kill other dogs that get within 4 blocks of their puppies.
-* Intact dogs of both [sex](https://github.com/kmfisk/workdog/wiki/Dog-attributes#sex) display alert behavior towards other [intact](https://github.com/kmfisk/workdog/wiki/Dog-breeding#neutering) dogs, but will not attack them. 
+* Intact dogs of both [[Dog-attributes#sex]] display alert behavior towards other intact [[Dog-breeding#neutering]] dogs, but will not attack them. 
 
 Many, but not all, risks of dog aggression can be circumvented by [neutering](https://github.com/kmfisk/workdog/wiki/Dog-breeding#neutering) dogs the player does not plan to breed. 
 
 ### Human aggression
 
-**Human aggression** is common in several [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size) dog breeds. Human aggressive dogs respond aggressively to strange people. The negative effects of human aggression are primarily seen in multiplayer.
+**Human aggression** is common in several [[large|Dog-attributes#size#large]] dog breeds. Human aggressive dogs respond aggressively to strange people. The negative effects of human aggression are primarily seen in multiplayer.
 * Dogs will growl and warning bark at other players if they see them, and run towards them in Wander mode, but will not attack them without being provoked.
 * If PVP is enabled on a multiplayer server, dogs in Wander mode will automatically attack any player holding a sword, bow or trident within 6 blocks of their owner. 
 * [Guardian](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) breed dogs in working mode will target and attack weapon-wielding players in their "hostile" range.
