@@ -53,7 +53,7 @@ When spawning, and when breeding, male and female dogs generate at roughly the s
 Female dogs enter their first 
 
 ## Size
-**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog behavior#barking]]
+**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog-behavior#barking]].
 
 In future updates, dog size will factor in to speed and hauling capacity of cart and sled dogs.
 
@@ -64,9 +64,9 @@ In future updates, dog size will factor in to speed and hauling capacity of cart
 When traded from a [[shelter]] or from villagers, large dog spawn eggs cost 64 emeralds.
 
 The base model breed for large dogs is the [[akita]].
-* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
-* Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas]], rottweilers and mastiffs.
-* Large dogs are the only size that is not targetted by [[wolves|wolf]]
+* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags].]
+* Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas||akita]], rottweilers and mastiffs.
+* Large dogs are the only size that is not targetted by [[wolves|wolf]].
 
 ### Medium
 
@@ -95,7 +95,7 @@ The base model breed for small dogs is the [[Jack russell terrier]].
 When traded from a [[shelter]] and from villagers, medium dog spawn eggs cost 8 emeralds.
 
 The base model breed for toy dogs is the [[Boston terrier]].
-* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]] and the exclusive [[sweatshirt.]] They cannot carry [[saddle bags]] or vests.
+* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]] and the exclusive [[sweatshirt]]. They cannot carry [[saddle bags]] or vests.
 * Toy dogs have sharp, high-pitched and often rapid fire barks and growls. Their noises are taken from chihuahuas.
 * Toy dogs are in danger from [[small animal aggressive|Dog-attributes#small-prey-drive]] dogs, as well as from [[wolves|wolf]].
 
