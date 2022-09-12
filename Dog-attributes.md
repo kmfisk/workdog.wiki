@@ -30,13 +30,13 @@ Many, but not all, risks of dog aggression can be circumvented by [neutering](ht
 
 ### Human aggression
 
-**Human aggression** is common in several [[large|Dog-attributes#size#large]] dog breeds. Human aggressive dogs respond aggressively to strange people. The negative effects of human aggression are primarily seen in multiplayer.
+**Human aggression** is common in several [[large|Dog-attributes#large]] dog breeds. Human aggressive dogs respond aggressively to strange people. The negative effects of human aggression are primarily seen in multiplayer.
 * Dogs will growl and warning bark at other players if they see them, and run towards them in Wander mode, but will not attack them without being provoked.
 * If PVP is enabled on a multiplayer server, dogs in Wander mode will automatically attack any player holding a sword, bow or trident within 6 blocks of their owner. 
-* [Guardian](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) breed dogs in working mode will target and attack weapon-wielding players in their "hostile" range.
+* [[Guardian|working-group#livestock-guardian]] breed dogs in working mode will target and attack weapon-wielding players in their "hostile" range.
 * Dogs will attack humanoid hostile mobs (zombies, zombie villagers, skeletons, wither skeletons, husks, drowned) without a player prompt in Wander or Work Mode.
 
-Instances of dogs attacking other entities can be stopped by housing them separately or using a [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle): however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so prevention may be the best option.
+Instances of dogs attacking other entities can be stopped by housing them separately or using a [[muzzle]]: however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so prevention may be the best option.
 
 ## Coat color
 
@@ -53,57 +53,57 @@ When spawning, and when breeding, male and female dogs generate at roughly the s
 Female dogs enter their first 
 
 ## Size
-**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [barking](). 
+**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog behavior#barking]]
 
 In future updates, dog size will factor in to speed and hauling capacity of cart and sled dogs.
 
 ### Large
 
-**Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [livestock guardian-type](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) dogs are considered large, as are most [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dogs. 
+**Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [[livestock guardian-type|working group#livestock guardian]] dogs are considered large, as are most [[hunting|Working-group#hunting]] dogs. 
 
-When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, large dog spawn eggs cost 64 emeralds.
+When traded from a [[shelter]] or from villagers, large dog spawn eggs cost 64 emeralds.
 
-The base model breed for large dogs is the [akita.](https://github.com/kmfisk/workdog/wiki/Akita)
-* * Large-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
-* Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [akitas,](https://github.com/kmfisk/workdog/wiki/Akita) rottweilers and mastiffs.
-* Large dogs are the only size that is not targetted by [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
+The base model breed for large dogs is the [[akita]].
+* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
+* Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas]], rottweilers and mastiffs.
+* Large dogs are the only size that is not targetted by [[wolves|wolf]]
 
 ### Medium
 
 **Medium dogs** are generally mid-sized dogs from 25-55 pounds. They are represented in most of the [work groups](https://github.com/kmfisk/workdog/wiki/Working-group), due to their wide variety in size.
 
-When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, medium dog spawn eggs cost 32 emeralds.
+When traded from a [[shelter]] or from villagers, medium dog spawn eggs cost 32 emeralds.
 
-The base model breed for medium dogs is the [border collie.](https://github.com/kmfisk/workdog/wiki/Border-collie)
-* Medium-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
+The base model breed for medium dogs is the [[border collie]].
+* Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
 * Medium-sized dogs have moderately pitched barks and howls. Their noises are taken from Labrador and Australian cattle dog mixes.
 
 ### Small
 
-**Small dogs** are generally dogs up to 25 pounds. Many small dogs are in the [terrier](https://github.com/kmfisk/workdog/wiki/Working-group#terrier) or [herding group](https://github.com/kmfisk/workdog/wiki/Working-group#herding).
+**Small dogs** are generally dogs up to 25 pounds. Many small dogs are in the [[terrier|Working-group#terrier]] or [[herding group|Working-group#herding]].
 
-When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, medium dog spawn eggs cost 16 emeralds.
+When traded from a [[shelter]] and from villagers, small dog spawn eggs cost 16 emeralds.
 
-The base model breed for small dogs is the [Jack russell terrier.](https://github.com/kmfisk/workdog/wiki/Jack-russell-terrier)
-* Small-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
-* Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes, and [Jack russell terriers.](https://github.com/kmfisk/workdog/wiki/Jack-russell-terrier).
+The base model breed for small dogs is the [[Jack russell terrier]].
+* Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
+* Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes.
 
 ### Toy
 
-**Toy dogs** are a size exclusively used by the [toy](https://github.com/kmfisk/workdog/wiki/Working-group#toy) work group. Toy sized dogs are small, compact companion breeds. Their model is functionally the same size as [small](https://github.com/kmfisk/workdog/wiki/Dog-attributes#small) dogs, but they are classed differently due to their lack of working ability.
+**Toy dogs** are a size exclusively used by the [[toy|Working-group#toy]] work group. Toy sized dogs are small, compact companion breeds. Their model is functionally the same size as [[small|Dog-attributes#small]] dogs, but they are classed differently due to their lack of working ability.
 
-When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, medium dog spawn eggs cost 8 emeralds.
+When traded from a [[shelter]] and from villagers, medium dog spawn eggs cost 8 emeralds.
 
-The base model breed for toy dogs is the [Boston terrier.](https://github.com/kmfisk/workdog/wiki/Boston-terrier)
-* Toy dogs cannot use most working dog equipment. They can equip a [collar](https://github.com/kmfisk/workdog/wiki/Collar), [harness](https://github.com/kmfisk/workdog/wiki/Harness) and [sweatshirt.]() They cannot carry [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) or vests.
+The base model breed for toy dogs is the [[Boston terrier]].
+* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]] and the exclusive [[sweatshirt.]] They cannot carry [[saddle bags]] or vests.
 * Toy dogs have sharp, high-pitched and often rapid fire barks and growls. Their noises are taken from chihuahuas.
-* Toy dogs are in danger from [small animal aggressive](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) dogs, as well as [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
+* Toy dogs are in danger from [[small animal aggressive|Dog-attributes#small-prey-drive]] dogs, as well as from [[wolves|wolf]].
 
 ## Speed
 
 **Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [running to the player](), or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
 
-Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [breed](https://github.com/kmfisk/workdog/wiki/Dog-breeding) high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
+Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [[breed|Dog-breeding]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
 
 Dog sprint speed ranges from a hard low of 3.2 m/s (slightly slower than player sprint) to 14.57 m/s (equal to the fastest [horse](https://minecraft.fandom.com/wiki/Horse)), but extremes are rare and rarely show up naturally.
 
