@@ -1,18 +1,18 @@
-**Akitas** are a [hunting-group](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dog breed.
+**Akitas** are a [[hunting-group|Working-group#hunting]] dog breed.
 
 Akitas were added in Working Dogs 1.0. They are fisk's favorite dog breed.
 
 ### Gameplay information
 
-Akitas are a [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size) [hunting-group](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dog. When in working mode, they assist players by attacking quarry. If an entity is killed by an akita, any items it drops are multiplied, by way of a Looting II bonus.
+Akitas are a [[large|dog-attributes#size]] [[hunting-group|Working-group#hunting]] dog. When in working mode, they assist players by attacking quarry. If an entity is killed by an akita, any items it drops are multiplied, by way of a Looting II bonus.
 
-They are obtained occasionally through [wolf breeding](https://github.com/kmfisk/workdog/wiki/Wolf) in Extreme Hills biomes. They are also occasionally obtainable at [shelters.](https://github.com/kmfisk/workdog/wiki/Shelter)
+They are obtained occasionally through [[wolf breeding|Wolf]] in Extreme Hills biomes. They are also occasionally obtainable at [[shelters|Shelter]].
 
-Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [moderate](https://github.com/kmfisk/workdog/wiki/Dog-attributes#speed) movement speed, which can vary per dog. They can be further protected with [hog vests](https://github.com/kmfisk/workdog/wiki/Hog-vest) and [service vests](https://github.com/kmfisk/workdog/wiki/Service-vest). They are able to equip all general dog items.
+Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog. They can be further protected with a [[hog vest]] and a [[service vest]]. They are able to equip all general dog items.
 
-All akita variants are considered [long coated](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-length), and are considered [cold-weather](https://github.com/kmfisk/workdog/wiki/Dog-attributes#heat-tolerance) dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
+All akita variants are considered [[long coated|Dog-attributes#coat-length]], and are considered [[cold-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
-Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [dog aggression,](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) [small](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) and [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) prey driven aggression, and [human aggression.](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) 
+Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [[dog aggression|Dog-attributes#aggression]], [[small|Dog-attributes#aggression]] and [[large|Dog-attributes#aggression]] prey driven aggression, and [[human aggression|Dog-attributes#aggression]].
 
 ### Breed information
 
@@ -29,13 +29,13 @@ Did you know? While the modern stock for American akitas came home with GIs afte
 
 ### Coats
 
-Akitas have 21 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-color). Both American and Japanese-type akitas are represented in coats, but American akitas have much more variety.
+Akitas have 21 standard [[coats|Dog-attributes#coat-color]]. Both American and Japanese-type akitas are represented in coats, but American akitas have much more variety.
 
-Because they have a breed foundation in [German shepherds,](https://github.com/kmfisk/workdog/wiki/German-shepherd) Saint Bernards, huskies and boxers, American akitas often show [black and brown,](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#black-and-tan) black and tan, [pinto,](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#pinto) [fawn](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#fawn) and [saddle](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#saddle) markings. Most American akitas have black noses, and [liver](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#liver) is considered off-standard because it is only seen in unregistered breeding operations.
+Because they have a breed foundation in [[German shepherds|German-shepherd]], Saint Bernards, huskies and boxers, American akitas often show [[black and brown|Coat-colors-and-patterns#black-and-tan]], black and tan, [[pinto|Coat-colors-and-patterns#pinto]], [[fawn|Coat-colors-and-patterns#fawn]], and [[saddle|Coat-colors-and-patterns#saddle]] markings. Most American akitas have black noses, and [[liver|Coat-colors-and-patterns#liver]] is considered off-standard because it is only seen in unregistered breeding operations.
 
-Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [white](), [brindle]() or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
+Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [[white]], [[brindle]] or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
 
-[Melanistic](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#melanistic) akitas are all black with a purple belly, tongue and mouth. [Albino](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#albino) akitas are white with red eyes. 
+[[Melanistic|Coat-colors-and-patterns#melanistic]] akitas are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] akitas are white with red eyes. 
  
 
 <table style="table-layout:fixed;">
