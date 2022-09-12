@@ -24,7 +24,7 @@ Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) t
 
 Using dogs for hunting has several distinct advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of suffering slowly. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a 100% fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death.
 
-Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog attributes#human aggression]]. 
+Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]]. 
 
 ### Working behavior
 
@@ -34,7 +34,7 @@ On making a kill, the dog will return to their owner. If the dog is equipped wit
 
 Depending on the breed, Hunting-group dogs incur a [Looting](https://minecraft.fandom.com/wiki/Looting) bonus on kills that they make. For this reason, if it is safe, it is advised that players allow their dog to kill a mob. 
 
-If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey drive||dog attributes#large prey drive]] it may become distracted from a hunt and run after another target. This can be dangerous in areas where there are farms, or in multiplayer when there are other players who keep their dogs or other pets outside. 
+If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey drive|dog attributes#large prey drive]] it may become distracted from a hunt and run after another target. This can be dangerous in areas where there are farms, or in multiplayer when there are other players who keep their dogs or other pets outside. 
 
 ## Livestock guardian 
 
