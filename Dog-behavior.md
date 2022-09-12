@@ -1,1 +1,6 @@
-f
+## Behavior modes
+
+## Barking
+
+## Panting
+
