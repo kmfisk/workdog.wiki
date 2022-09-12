@@ -31,6 +31,7 @@ Did you know? While the modern stock for American akitas came home with GIs afte
 
 Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-color). Both American and Japanese-type akitas are represented in possible colors, with a strong bias towards the more diverse American pinto, brindle and fawn colorations.
 
+<table style="table-layout:fixed;">
   <tr>
     <th colspan="2" width="25%">Coat name</th>
     <th colspan="2" width="50%">Carried coats</th>
@@ -141,4 +142,4 @@ Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attri
     <th colspan="2" width="50%"> None (white) </th>
     <th colspan="2" width="25%"> </th>
   </tr>
-
+</table>
