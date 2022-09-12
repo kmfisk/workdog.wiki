@@ -1,8 +1,8 @@
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="33%">Trumpeter</th>
-    <th colspan="2" width="33%">Palawan</th>
-    <th colspan="2" width="33%">Rhinoceros</th>
+    <th colspan="2" width="25%">Coat name</th>
+    <th colspan="2" width="50%">Carried coats</th>
+    <th colspan="2" width="25%">Notes</th>
   </tr>
   <tr>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png"></td>
