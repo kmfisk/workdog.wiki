@@ -2,13 +2,31 @@
 
 ### Wander
 
+Dogs in **Wander Mode** will aimlessly wander, exploring the space they are left in. This is a good option for dogs left in pens, runs or kennels, or guard dogs who are simply left on a property to deter other players.
+
+Wandering dogs are, like dogs in other modes, able to [[attack|dog attributes#aggression]] other dogs, players and animals, and run off and get lost trying to find prey. They can also cause an [[unwanted litter|dog breeding]] if left with other intact dogs. Players should only let their dogs wander in a safe, familiar space. 
+
 ### Follow
+
+Dogs in **Follow Mode** will attempt to follow their owner as closely as possible. This is useful for simply traveling and enjoying the company of a dog, or moving them between places.
+
+Following dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if told to follow, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
 
 ### Stay
 
+Dogs in **Stay Mode** will stand in place where their owner leaves them.
+
+Staying dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if told to stay in place, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
+
 ### Work
 
-## "Come" and "Go there"
+Dogs in **Working Mode** are ready to assist the player by performing a unique task. The behavior of dogs in Working Mode is per-breed, and is dictated by [[working group]]. It cannot be changed by breeding or crossbreeding.
+
+Working mode dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if at work, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
+
+Dogs automatically exit Working Mode after about 3 minutes (1800 ticks) of sitting.  
+
+## "Come" and "Go here"
 
 Dogs in [[Wander|dog behavior#wander]], [[Follow|dog behavior#follow]] and [[Work|dog behavior#work]] mode can be called and commanded to go to specific blocks. Unlike vanilla wolves, dogs do NOT teleport and may need to be called across distances to follow the player.
 
@@ -38,7 +56,7 @@ Players should pay attention and learn the sounds their dogs make, because they 
 
 * Each dog has two **idle** noises. This is usually panting, licking, or some other quiet, soothing dog noise.
 * Dogs make a **happy bark** when their owner approaches them and gets within 4 blocks. This is a single, short, upbeat bark.
-* Dogs make one of two **warning noises** when they sense a hostile entity. They have two noises: **growling**, which they make on sensing a hostile entity, and **warning bark**, which they make if it gets within 8 blocks of them. 
+* Dogs make one of two **warning noises** when they sense a hostile entity. They have two noises: **growling**, which they make on sensing a hostile entity, and **warning bark**, which they make if it gets within 8 blocks of them. [[Hunting|working group#hunting]] and [[Terrier-group|working group#terrier]] dogs also growl when they sense a passive entity to kill.
 * Dogs make a vicious, chaotic, **attacking** noise when going after another entity. This is usually a mix of barks, snaps and growls.
 * When **hurt**, dogs make short, sharp yelps. Female dogs also occasionally yelp when [[in heat|dog breeding#heat and cycles]].
 
