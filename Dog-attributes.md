@@ -1,4 +1,4 @@
-### Aggression
+## Aggression
 **Aggression** is an attribute that decides the behavior of dogs around other entities. There are several types of aggression that dogs can display. Some traits bred into working dogs, such as location guarding, hunting ability and working independence make them prone to displaying wary or aggressive behavior, and are considered a trade off to their working ability. Aggressions are decided per-breed, and cannot be bred out or nullified. 
 
 **Small prey drive** is common in [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) and [terrier](https://github.com/kmfisk/workdog/wiki/Working-group#terrier) dogs. Dogs with small prey drives have a chance to attack and kill small animals. Dogs in Working Mode may also be distracted by, and run after, unwanted small animals during a job. Dogs with a small prey drive will attack:
@@ -30,15 +30,17 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 Aggression is not implemented as of Workdog 1.0, but is planned for a future update. It will retroactively affect breeds, so players should plan ahead on how to keep their dogs and other pets safe.
 
-### Coat color
+## Coat color
 
-### Coat length
+## Coat length
 
-### Heat tolerance
+## Heat tolerance
 
-### Sex
+## Sex
 
-### Size
+## Size
+
+### Large
 
 **Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [livestock guardian-type]() dogs are considered large, as are most [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dogs. 
 
@@ -49,6 +51,8 @@ The base model breed for large dogs is the [akita.](https://github.com/kmfisk/wo
 * Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [akitas,](https://github.com/kmfisk/workdog/wiki/Akita) rottweilers and mastiffs.
 * Large dogs are the only size that is not targetted by [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
 
+### Medium
+
 **Medium dogs** are generally mid-sized dogs from 25-55 pounds. They are represented in most of the [work groups](https://github.com/kmfisk/workdog/wiki/Working-group), due to their wide variety in size.
 
 When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, medium dog spawn eggs cost 32 emeralds.
@@ -56,6 +60,8 @@ When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and 
 The base model breed for medium dogs is the [border collie.](https://github.com/kmfisk/workdog/wiki/Border-collie)
 * Medium-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
 * Medium-sized dogs have moderately pitched barks and howls. Their noises are taken from Labrador and Australian cattle dog mixes.
+
+### Small
 
 **Small dogs** are generally dogs up to 25 pounds. Many small dogs are in the [terrier](https://github.com/kmfisk/workdog/wiki/Working-group#terrier) or [herding group](https://github.com/kmfisk/workdog/wiki/Working-group#herding).
 
@@ -65,7 +71,9 @@ The base model breed for small dogs is the [Jack russell terrier.](https://githu
 * Small-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
 * Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes, and [Jack russell terriers.](https://github.com/kmfisk/workdog/wiki/Jack-russell-terrier).
 
-**Toy dogs** are a size exclusively used by the [toy](https://github.com/kmfisk/workdog/wiki/Working-group#toy) work group. Toy sized dogs are small, compact companion breeds. 
+### Toy
+
+**Toy dogs** are a size exclusively used by the [toy](https://github.com/kmfisk/workdog/wiki/Working-group#toy) work group. Toy sized dogs are small, compact companion breeds. Their model is functionally the same size as [small]() dogs, but they are classed differently due to their lack of working ability.
 
 When traded from [shelters](https://github.com/kmfisk/workdog/wiki/Shelter) and from villagers, medium dog spawn eggs cost 8 emeralds.
 
