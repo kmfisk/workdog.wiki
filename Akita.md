@@ -10,7 +10,7 @@ They are obtained occasionally through [wolf breeding](https://github.com/kmfisk
 
 Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [moderate](https://github.com/kmfisk/workdog/wiki/Dog-attributes#speed) movement speed, which can vary per dog. They can be further protected with [hog vests](https://github.com/kmfisk/workdog/wiki/Hog-vest) and [service vests](https://github.com/kmfisk/workdog/wiki/Service-vest). They are able to equip all general dog items.
 
-All akitas are considered [long coated](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-length), and are considered [cold-weather](https://github.com/kmfisk/workdog/wiki/Dog-attributes#heat-tolerance) dogs: they get a debuff to max HP, attack damage and speed in warm and hot biomes.
+All akita variants are considered [long coated](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-length), and are considered [cold-weather](https://github.com/kmfisk/workdog/wiki/Dog-attributes#heat-tolerance) dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
 Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [dog aggression,](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) [small](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) and [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) prey driven aggression, and [human aggression.](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) 
 
@@ -23,7 +23,7 @@ Akitas are clean, keep to themselves, and generally don’t like to play or list
 While this sounds great, akitas’ history can make them difficult. Improper handling can turn their stubborn independence into deliberate aggression. They don’t respond well to food-motivated training, and tend to test handlers’ patience - and often, they win. Akitas are quiet, and their lack of noise and subtle body language can make them hard to read until it is too late. They unfortunately have a reputation as dangerous, unpredictable dogs, and are banned in many places.
 
 A well-raised akita can be respectful to strangers, but owners should plan to keep them as an only pet. They can get territorial over food, toys and even people, and need to be both bred and raised extremely carefully. Some akitas tolerate kids, but many don’t.
-Don’t let theatrical tales of perfect loyalty fool you: they are not a good first-time dog, or a good dog for many pet owners. Akitas require serious experience and even more serious discipline to turn their delinquent defiance into diehard loyalty.
+Don’t let theatrical tales of perfect loyalty fool you: they are not a good first-time dog, or a good dog for many pet owners. Akitas require serious experience and even more serious discipline to turn their delinquent defiance into diehard devotion.
 	
 Did you know? While the modern stock for American akitas came home with GIs after World War II, Helen Keller is credited with bringing the first ones to the USA.
 
