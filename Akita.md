@@ -10,7 +10,7 @@ They are obtained occasionally through [[wolf breeding|Wolf]] in Extreme Hills b
 
 Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog.
 
-They are able to equip all general dog items: all akitas can wear the [[collar]], [[harness]] and [[muzzle]] Working akitas can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddle bags]]m akitas can carry 24 stacks of items.
+They are able to equip all general dog items: all akitas can wear the [[collar]], [[harness]] and [[muzzle]] Working akitas can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddle bags]], an akita can carry 24 stacks of items.
 
 All akita variants are considered [[long coated|Dog-attributes#coat-length]], and are considered [[cold-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
