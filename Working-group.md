@@ -12,7 +12,7 @@ They take advantage of herbivorous animals' instinctive fear of canine carnivore
 Herding dogs are usually extremely intelligent with great problem solving skills, and tend to be small-to-medium sized. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive.
 
 As of version 1.0, there is one breed of Herding dog.
-* [[Border collie]] (Large)
+* [[Border collie]] (Medium, Temperate/Cold)
 
 ### Working behavior
 
@@ -30,8 +30,8 @@ Using dogs for hunting has several distinct advantages. They can find a prey ani
 Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]].
 
 As of version 1.0, there are 2 Hunting breed dogs.
-* [[Akita]]
-* [[Pit bull]] 
+* [[Akita]] (Large, Cold)
+* [[Pit bull]] (Large, Temperate)
 
 ### Working behavior
 
