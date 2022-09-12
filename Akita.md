@@ -144,7 +144,7 @@ Japanese akitas are restricted in colors, because their foundation stock is prim
   <tr>
     <th colspan="2" width="25%"> (20) White </th>
     <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> Default variant. [Lethal](https://github.com/kmfisk/workdog/wiki/Dog-breeding#lethal-genes), incompatible with White. </th>
+    <th colspan="2" width="25%"> Default variant. Lethal, incompatible with White. </th>
   </tr>
 </table>
 
