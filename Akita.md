@@ -50,96 +50,96 @@ Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attri
   <tr>
     <th colspan="2" width="25%"> (2) Black pinto </th>
     <th colspan="2" width="50%"> Black and white socks, black and tan pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style pinto. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (3) Black and brown pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, brown brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style pinto. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (4) Black and tan pinto </th>
     <th colspan="2" width="50%"> Fawn, gray pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style pinto. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (5) Black brindle </th>
     <th colspan="2" width="50%"> Black, gray brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (6) Brown brindle </th>
     <th colspan="2" width="50%"> Tiger brindle, brown pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (7) Brown pinto </th>
     <th colspan="2" width="50%"> Black and brown pinto, black pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (8) Fawn </th>
     <th colspan="2" width="50%"> Fawn brindle, fawn pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style fawn markings.</th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (9) Fawn brindle </th>
     <th colspan="2" width="50%"> Fawn pinto, tan brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (10) Fawn pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, tan pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken fawn markings. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (11) Gray brindle </th>
     <th colspan="2" width="50%"> Silver brindle, tiger brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Japanese-style brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (12) Gray pinto </th>
     <th colspan="2" width="50%"> Gray brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken gray. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (13) Silver brindle </th>
     <th colspan="2" width="50%"> Silver pinto, tan brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Japanese-style brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (14) Silver pinto </th>
     <th colspan="2" width="50%"> White, fawn pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style pinto. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (15) Tan brindle </th>
     <th colspan="2" width="50%"> Red sesame, gold sesame </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style broken brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (16) Tan pinto </th>
     <th colspan="2" width="50%"> Black and tan pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> American-style pinto. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (17) Tiger brindle </th>
     <th colspan="2" width="50%"> Gray brindle, tan brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Japanese-style red and gray brindle. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (18) Red sesame </th>
     <th colspan="2" width="50%"> Gold sesame, tiger brindle </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (19) Gold sesame </th>
     <th colspan="2" width="50%"> Red sesame, tan pinto </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (20) White </th>
     <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> </th>
+    <th colspan="2" width="25%"> Default variant. [Lethal](). </th>
   </tr>
 </table>
