@@ -13,6 +13,5 @@
 
 ### **[[Items]]**
  - [[Dog toys]]
- - [[Dog treats]]
 
 ### **[[Advancements]]**
