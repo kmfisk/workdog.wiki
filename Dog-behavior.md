@@ -79,4 +79,4 @@ As of version 1.0, play has not been implemented, but is planned for a future ve
 
 Dogs can be told to sit with the "use" button. When sitting, they will stay sitting until hurt, until their owner is attacked, or until they try to express [[aggression|dog attributes#aggression]] towards another entity independantly.
 
-Dogs cannot be told to lie down, but those in [[dog behavior#Wander]] or [[dog behavior#Stay]] mode will often lay down if left alone. Dogs will stand up if nudged by a player, or if they are hurt. Pregnant bitches will lie down in the late stages of [[pregnancy|dog breeding#pregnancy]] and cannot be roused until they give birth.
+Dogs cannot be told to lie down, but those in [[Wander|dog behavior#Wander]] or [[Stay|dog behavior#Stay]] mode will often lay down if left alone. Dogs will stand up if nudged by a player, or if they are hurt. Pregnant bitches will lie down in the late stages of [[pregnancy|dog breeding#pregnancy]] and cannot be roused until they give birth.
