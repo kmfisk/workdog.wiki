@@ -1,0 +1,1 @@
+**Wolves** are a [wild dog]() type.
