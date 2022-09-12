@@ -52,7 +52,9 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 When spawning, and when breeding, male and female dogs generate at roughly the same rate. Male and female dogs of the same [[breed|Breeds]] are the same size. As pets and working dogs, neither gender has an advantage over the other.
 
-Female dogs enter their first 
+Female dogs can enter [[heat|dog breeding#heat and cycles]] and subsequently become [[pregnant|dog breeding#pregnancy]] and have puppies. A male dog is required to have a litter of puppies, so players should be prepared to keep both around.
+
+With certain [[aggression|dog attributes#aggression]] attributes, intact male and female dogs are prone to different behavior. Intact males may attack other males in the vicinity of a female in heat. Females with puppies may attack other dogs that get close to them.
 
 ## Size
 **Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [[shelters|Shelter]], and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog-behavior#barking]].
