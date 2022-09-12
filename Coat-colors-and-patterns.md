@@ -23,8 +23,6 @@ Black dogs can usually be distinguished from dogs with [melanism](https://github
 
 ### Brindle
 
-### Chocolate
-
 ### Fawn
 
 ### Liver
