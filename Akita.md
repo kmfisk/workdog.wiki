@@ -33,7 +33,10 @@ Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attri
 
 American akitas have considerable variation in coat color and patterns. Because they have a breed foundation in [German shepherds,](https://github.com/kmfisk/workdog/wiki/German-shepherd) Saint Bernards, huskies and boxers, they often show [black and brown,](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#black-and-tan) black and tan, [pinto,](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#pinto) [fawn](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#fawn) and [saddle](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#saddle) markings. Most American akitas have black noses, and [liver](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#liver) is considered off-standard because it is only seen in unregistered breeding operations.
 
-Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [white](), [brindle]() or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault. 
+Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [white](), [brindle]() or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
+
+[Melanistic](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#melanistic) akitas are all black with a purple belly, tongue and mouth. [Albino](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#albino) akitas are white with red eyes. 
+ 
 
 <table style="table-layout:fixed;">
   <tr>
@@ -147,5 +150,3 @@ Japanese akitas are restricted in colors, because their foundation stock is prim
     <th colspan="2" width="25%"> Default variant. Lethal, incompatible with White. </th>
   </tr>
 </table>
-
-[Melanistic](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#melanistic) akitas are all black with a purple belly, tongue and mouth. [Albino](https://github.com/kmfisk/workdog/wiki/Coat-colors-and-patterns#albino) akitas are white with red eyes. 
