@@ -45,7 +45,7 @@ Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attri
   <tr>
     <th colspan="2" width="25%"> (1) Black and white socks </th>
     <th colspan="2" width="50%"> Black pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> Based on fisk's dog. </th>
+    <th colspan="2" width="25%"> American-style heavy black overlay with white markings. Based on fisk's dog. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (2) Black pinto </th>
