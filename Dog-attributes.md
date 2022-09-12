@@ -75,7 +75,7 @@ The base model breed for large dogs is the [[akita]].
 When traded from a [[shelter]] or from villagers, medium dog spawn eggs cost 32 emeralds.
 
 The base model breed for medium dogs is the [[border collie]].
-* Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
+* Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
 * Medium-sized dogs have moderately pitched barks and howls. Their noises are taken from Labrador and Australian cattle dog mixes.
 
 ### Small
@@ -85,7 +85,7 @@ The base model breed for medium dogs is the [[border collie]].
 When traded from a [[shelter]] and from villagers, small dog spawn eggs cost 16 emeralds.
 
 The base model breed for small dogs is the [[Jack russell terrier]].
-* Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags.]]
+* Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
 * Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes.
 
 ### Toy
