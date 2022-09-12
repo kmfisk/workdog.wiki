@@ -26,7 +26,7 @@ Many, but not all, risks of dog aggression can be circumvented by [neutering](ht
 * [Guardian](https://github.com/kmfisk/workdog/wiki/Working-group#livestock-guardian) breed dogs in working mode will target and attack weapon-wielding players in their "hostile" range.
 * Dogs will attack humanoid hostile mobs (zombies, zombie villagers, skeletons, wither skeletons, husks, drowned) without a player prompt in Wander or Work Mode.
 
-Instances of dogs attacking other entities can be prevented by housing them separately or using a [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle): however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so prevention may be the best option.
+Instances of dogs attacking other entities can be stopped by housing them separately or using a [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle): however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so prevention may be the best option.
 
 Aggression is not implemented as of Workdog 1.0, but is planned for a future update. It will retroactively affect breeds, so players should plan ahead on how to keep their dogs and other pets safe.
 
@@ -39,5 +39,29 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 ### Sex
 
 ### Size
+
+**Large dogs** are generally large working dogs over 60 pounds. Large dogs are evenly spread across groups, but all [livestock guardian-type]() dogs are considered large, as are most [hunting](https://github.com/kmfisk/workdog/wiki/Working-group#hunting) dogs. 
+
+The base model breed for large dogs is the [akita.](https://github.com/kmfisk/workdog/wiki/Akita)
+* * Large-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
+* Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs.
+* Large dogs are the only size that is not targetted by [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
+
+**Medium dogs** are generally mid-sized dogs from 25-55 pounds. 
+
+The base model breed for medium dogs is the [border collie.](https://github.com/kmfisk/workdog/wiki/Border-collie)
+* Medium-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
+
+**Small dogs** are generally dogs up to 25 pounds. Many small dogs are in the [terrier](https://github.com/kmfisk/workdog/wiki/Working-group#terrier) or [herding group](https://github.com/kmfisk/workdog/wiki/Working-group#herding).
+
+The base model breed for small dogs is the [Jack russell terrier.]()
+* Small-sized dogs can, regardless of work group, equip the [collar,](https://github.com/kmfisk/workdog/wiki/Collar) [harness,](https://github.com/kmfisk/workdog/wiki/Harness) [hog vest,](https://github.com/kmfisk/workdog/wiki/Hog-vest) [muzzle](https://github.com/kmfisk/workdog/wiki/Muzzle), [saddle bags](https://github.com/kmfisk/workdog/wiki/Saddle-bags) and [service vest.](https://github.com/kmfisk/workdog/wiki/Service-vest)
+* Small dogs have high-pitched barks and growls.
+
+**Toy dogs** are a size exclusively used by the [toy](https://github.com/kmfisk/workdog/wiki/Working-group#toy) work group. Toy sized dogs are small, compact companion breeds. 
+
+The base model breed for toy dogs is the [Boston terrier.](https://github.com/kmfisk/workdog/wiki/Boston-terrier)
+* Toy dogs have sharp, high-pitched and often rapid fire barks and growls.
+* Toy dogs are in danger from [small animal aggressive](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) dogs, as well as [wolves.](https://github.com/kmfisk/workdog/wiki/Wolf)
 
 ### Speed
