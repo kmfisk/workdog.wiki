@@ -11,6 +11,9 @@ They take advantage of herbivorous animals' instinctive fear of canine carnivore
 
 Herding dogs are usually extremely intelligent with great problem solving skills, and tend to be small-to-medium sized. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive.
 
+As of version 1.0, there is one breed of Herding dog.
+* [[Border collie]] (Large)
+
 ### Working behavior
 
 In [[Working Mode|dog behavior#work]], Herding-group dogs attract passive livestock mobs. Mobs try to follow them very closely.
@@ -24,7 +27,11 @@ Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) t
 
 Using dogs for hunting has several distinct advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of suffering slowly. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a 100% fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death.
 
-Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]]. 
+Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]].
+
+As of version 1.0, there are 2 Hunting breed dogs.
+* [[Akita]]
+* [[Pit bull]] 
 
 ### Working behavior
 
