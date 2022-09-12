@@ -19,7 +19,7 @@ Workdog adds many specific **advancements** for hitting breeding milestones, obt
 
 ### Michael Vick?
 
-"Michael Vick?" can be obtained when a player's dog kills another tamed dog. This dog can be owned by the same player, or by another. This advancement is a reference to [Michael Vick,](https://en.wikipedia.org/wiki/Michael_Vick) a professional American football player whose career was ended after he was caught running [pit bull]() fighting operations.
+"Michael Vick?" can be obtained when a player's dog kills another tamed dog. This dog can be owned by the same player, or by another. This advancement is a reference to [Michael Vick,](https://en.wikipedia.org/wiki/Michael_Vick) a professional American football player whose career was ended after he was caught running [pit bull](https://github.com/kmfisk/workdog/wiki/Pit-bull) fighting operations.
 
 ### Someone Call PETA
 
