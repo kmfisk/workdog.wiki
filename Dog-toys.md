@@ -2,7 +2,7 @@
 
 To throw a toy, hold and aim it like a bow and arrow. If a dog is playful, it will chase after it, pick it up, and bring it back to the player.
 
-Different [breeds]() have different favorite toys. If a dog is given its favorite toy to play with, it will chase it, even if its [playfulness]() stat would usually be too low.
+Different [[breeds]] have different favorite toys. If a dog is given its favorite toy to play with, it will chase it, even if its [[playfulness]] stat would usually be too low.
 
 ### **Frisbee**
 
