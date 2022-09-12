@@ -20,6 +20,21 @@ The player can use this ability, in combination with the [[Come|dog behavior#com
 Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) that run from the player do not fear herding dogs, so using them can also be a hassle-free way to move flighty animals. 
 
 ## Hunting
+**Hunting dogs** are one of the oldest, most ubiquitous types of specialized working dog. Dogs have stronger senses, sharper teeth and faster feet than people, and they are an incredible asset in catching very strong or very fast prey. There are several subtypes of hunting dog with different behavior: bay dogs, which find and make sounds to alert a hunter to prey, catch dogs, who hold it down for dispatch, and pointers and setters, who find hiding animals and show the hunter exactly where they are. In Working Dogs, these are all condensed into the Hunting type.
+
+Using dogs for hunting has several distinct advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of suffering slowly. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a 100% fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death.
+
+Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog attributes#human aggression]]. 
+
+### Working behavior
+
+In [[Working Mode|dog behavior#work]], Hunting-group dogs patiently follow their owner. They wait for their owner to injure an entity: while intended for animals, this can also be a passive mob, a monster, or another player. Hunting dogs will rush down and attack anything that their owner hits with a weapon or a bow and arrow, and attempt to kill it. 
+
+On making a kill, the dog will return to their owner. If the dog is equipped with [[saddlebags]], it will automatically pick up drops from a kill without the player having to collect them. Other than saddlebags, players should consider equipping their Hunting dogs with a [[hog vest]], which proves them armor against prey that fights back.
+
+Depending on the breed, Hunting-group dogs incur a [Looting](https://minecraft.fandom.com/wiki/Looting) bonus on kills that they make. For this reason, if it is safe, it is advised that players allow their dog to kill a mob. 
+
+If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey drive||dog attributes#large prey drive]] it may become distracted from a hunt and run after another target. This can be dangerous in areas where there are farms, or in multiplayer when there are other players who keep their dogs or other pets outside. 
 
 ## Livestock guardian 
 
