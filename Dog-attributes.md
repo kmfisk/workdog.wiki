@@ -10,7 +10,7 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 * Ocelots and cats
 * Click For Hot Chicks chickens
 * Simply Cats cats
-* [[toy|Dog-attributes#size|| size dogs
+* [[toy|Dog-attributes#size]] size dogs
 
 ### Large prey drive
 
@@ -24,9 +24,9 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 **Dog aggression** is common in [[hunting|Working-group#hunting]], [[protection|working-group#personal-protection]] and [[guardian|working-group#livestock-guardian]] breeds. Dog-aggressive dogs will potentially attack and kill other dogs if left in an unsafe situation. 
 * If within 8 blocks of a female dog in [[heat|Dog-breeding#heat-and-cycles]], male dogs will attempt to fight and kill other male dogs.
 * Female dogs will attempt to fight and kill other dogs that get within 4 blocks of their puppies.
-* Intact dogs of both [[Dog-attributes#sex]] display alert behavior towards other intact [[Dog-breeding#neutering]] dogs, but will not attack them. 
+* Intact dogs of [[either sex|Dog-attributes#sex]] display alert behavior towards other [[intact dogs|Dog-breeding#neutering]], but will not attack them. 
 
-Many, but not all, risks of dog aggression can be circumvented by [neutering](https://github.com/kmfisk/workdog/wiki/Dog-breeding#neutering) dogs the player does not plan to breed. 
+Many, but not all, risks of dog aggression can be circumvented by [[neutering|Dog-breeding#neutering]] dogs the player does not plan to breed. 
 
 ### Human aggression
 
@@ -48,12 +48,12 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 **Sex** is a per-dog attribute. Dogs in Working Dogs are gendered, and a dog's sex affects not only its breeding potential, but some aspects of its behavior.
 
-When spawning, and when breeding, male and female dogs generate at roughly the same rate. Male and female dogs of the same [breed](https://github.com/kmfisk/workdog/wiki/Breeds) are the same size. As pets and working dogs, neither gender has an advantage over the other.
+When spawning, and when breeding, male and female dogs generate at roughly the same rate. Male and female dogs of the same [[breed|Breeds]] are the same size. As pets and working dogs, neither gender has an advantage over the other.
 
 Female dogs enter their first 
 
 ## Size
-**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [shelters](https://github.com/kmfisk/workdog/wiki/Shelter), and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog-behavior#barking]].
+**Size** is a per-breed attribute. While mostly arbitrary, it decides the trade price for dogs in [[shelters|Shelter]], and decides which dogs may be targeted by predators. It also decides the noise set that each dog uses when [[barking||dog-behavior#barking]].
 
 In future updates, dog size will factor in to speed and hauling capacity of cart and sled dogs.
 
@@ -70,7 +70,7 @@ The base model breed for large dogs is the [[akita]].
 
 ### Medium
 
-**Medium dogs** are generally mid-sized dogs from 25-55 pounds. They are represented in most of the [work groups](https://github.com/kmfisk/workdog/wiki/Working-group), due to their wide variety in size.
+**Medium dogs** are generally mid-sized dogs from 25-55 pounds. They are represented in most of the [[work groups|Working-group]], due to their wide variety in size.
 
 When traded from a [[shelter]] or from villagers, medium dog spawn eggs cost 32 emeralds.
 
@@ -101,7 +101,7 @@ The base model breed for toy dogs is the [[Boston terrier]].
 
 ## Speed
 
-**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [running to the player](), or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
+**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
 
 Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [[breed|Dog-breeding]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
 
