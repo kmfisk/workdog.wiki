@@ -1,6 +1,6 @@
 **Service vests** are a piece of [dog equipment](). They take up the [vest]() slot in the [dog GUI](). Like other equipment, service vests require a [collar](https://github.com/kmfisk/workdog/wiki/Collar) to be worn first.
 
-All colors of service vest can be worn by all dog [breeds](), excluding the [terrier]() and [toy]() groups. 
+All colors of service vest can be worn by all dog [breeds](), excluding the [toy]() group.
 
 Service vests can be crafted with **x**. The default service vest is white. The first time a player crafts a service vest, they will earn the ["Dress for the job..."]() advancement.
 
