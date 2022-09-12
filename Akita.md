@@ -8,11 +8,11 @@ Akitas are a [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#size)
 
 They are obtained occasionally through [wolf breeding](https://github.com/kmfisk/workdog/wiki/Wolf) in Extreme Hills biomes. They are also occasionally obtainable at [shelters.](https://github.com/kmfisk/workdog/wiki/Shelter)
 
-Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) They can be further protected with [hog vests](https://github.com/kmfisk/workdog/wiki/Hog-vest) and [service vests](https://github.com/kmfisk/workdog/wiki/Service-vest).
+Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [moderate](https://github.com/kmfisk/workdog/wiki/Dog-attributes#speed) movement speed, which can vary per dog. They can be further protected with [hog vests](https://github.com/kmfisk/workdog/wiki/Hog-vest) and [service vests](https://github.com/kmfisk/workdog/wiki/Service-vest). They are able to equip all general dog items.
 
 All akitas are considered [long coated](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-length), and are considered [cold-weather](https://github.com/kmfisk/workdog/wiki/Dog-attributes#heat-tolerance) dogs: they get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
-Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [dog aggression,]() [small]() and [large]() prey driven aggression, and [human aggression.]() 
+Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [dog aggression,](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) [small](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) and [large](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) prey driven aggression, and [human aggression.](https://github.com/kmfisk/workdog/wiki/Dog-attributes#aggression) 
 
 ### Breed information
 
@@ -28,3 +28,8 @@ Don’t let theatrical tales of perfect loyalty fool you: they are not a good fi
 Did you know? While the modern stock for American akitas came home with GIs after World War II, Helen Keller is credited with bringing the first ones to the USA.
 
 ### Coats
+
+Akitas have 20 standard [coats](https://github.com/kmfisk/workdog/wiki/Dog-attributes#coat-color). Both American and Japanese-type akitas are represented in possible colors, with a strong bias towards the more diverse American pinto, brindle and fawn colorations.
+
+
+
