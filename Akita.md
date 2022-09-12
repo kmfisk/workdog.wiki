@@ -8,7 +8,9 @@ Akitas are a [[large|dog-attributes#size]] [[hunting-group|Working-group#hunting
 
 They are obtained occasionally through [[wolf breeding|Wolf]] in Extreme Hills biomes. They are also occasionally obtainable at [[shelters|Shelter]].
 
-Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog. They can be further protected with a [[hog vest]] and a [[service vest]]. They are able to equip all general dog items.
+Akitas have a base health of 10 hearts (20 points), with a bite damage of 2.5 hearts (5 points.) Akitas have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog.
+
+They are able to equip all general dog items: all akitas can wear the [[collar]], [[harness]] and [[muzzle]] Working akitas can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddle bags,]] akitas can carry 24 stacks of items.
 
 All akita variants are considered [[long coated|Dog-attributes#coat-length]], and are considered [[cold-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
@@ -31,7 +33,7 @@ Did you know? While the modern stock for American akitas came home with GIs afte
 
 Akitas have 21 standard [[coats|Dog-attributes#coat-color]]. Both American and Japanese-type akitas are represented in coats, but American akitas have much more variety.
 
-Because they have a breed foundation in [[German shepherds|German-shepherd]], Saint Bernards, huskies and boxers, American akitas often show [[black and brown|Coat-colors-and-patterns#black-and-tan]], black and tan, [[pinto|Coat-colors-and-patterns#pinto]], [[fawn|Coat-colors-and-patterns#fawn]], and [[saddle|Coat-colors-and-patterns#saddle]] markings. Most American akitas have black noses, and [[liver|Coat-colors-and-patterns#liver]] is considered off-standard because it is only seen in unregistered breeding operations.
+Because they have a breed foundation in [[German shepherds|German-shepherd]], Saint Bernards, huskies and boxers, American akitas often show [[black and brown|Coat-colors-and-patterns#black-and-tan]], black and tan, [[pinto|Coat-colors-and-patterns#pinto]], [[fawn|Coat-colors-and-patterns#fawn]], and [[saddle|Coat-colors-and-patterns#saddle]] markings. Most American akitas have black noses, and [[liver|Coat-colors-and-patterns#liver]] is considered off-standard because it is only seen in poor-quality, backyard breeding lines.
 
 Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [[white]], [[brindle]] or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
 
