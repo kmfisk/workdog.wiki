@@ -10,7 +10,7 @@
 
 ## "Come" and "Go there"
 
-Dogs in [[Wander|dog behavior#wander]], [[Follow|dog behavior#follow]] and [[Work|dog behavior#work]] can be called and commanded to go to specific blocks.
+Dogs in [[Wander|dog behavior#wander]], [[Follow|dog behavior#follow]] and [[Work|dog behavior#work]] mode can be called and commanded to go to specific blocks. Unlike vanilla wolves, dogs do NOT teleport and may need to be called across distances to follow the player.
 
 ### Come
 
@@ -18,7 +18,7 @@ To call a dog to you, use the period (.) key. This will make a short, two-note "
 
 ### Go here
 
-To command a dog to move, you need to perform a two-step command. First, make sure your target reticle is on the dog you want to move. Press caps lock (CAPS) once, and you should hear a short, single "dog whistle" instead of the two-step for the Come command. After this, look at a block and press caps lock (CAPS) once more. You should hear a quick, three-step "click" sound effect, and the dog will attempt to path to the block. The block does not need to be "reachable" by the player, but needs to be rendered in.
+To command a dog to move, you need to perform a two-step command. First, make sure your target reticle is on the dog you want to move. Press caps lock (CAPS) once, and you should hear a short, single "dog whistle" instead of the two-step for the Come command. After this, look at a block and press caps lock (CAPS) once more. The block does not need to be "reachable" by the player, but needs to be rendered in. You should hear a quick, three-step "click" sound effect, and the dog will attempt to path to the block. 
 
 If the length of time between the single-step first press and second command is too long, the dog will ignore the player and return to its normal behavior. If the dog is unable to path to the block the player orders it to, it will make an injured noise and return to its normal behavior.
 
@@ -48,9 +48,12 @@ Dogs **pant** by sticking their tongue out and breathing quickly. This is easy t
 
 Dogs pant when they are in an uncomfortable [[climate|dog attributes#heat tolerance]]. Dogs that are both an overly hot, or overly cold climate will pant in distress. This is an indicator to the player that the dog is subject to [[climate debuffs|dog attributes#climate debuffs]] and may be at a disadvantage at work.
 
-Players should plan which [[breeds]] they take into different environments carefully to avoid panting.
+Players should plan which [[breeds]] they take into different environments carefully to avoid climate debuffs.
 
 ## Play
+All dogs can **play** with players if they are in [[Wander|dog behavior#wander]] or [[Follow|dog behavior#follow]] mode.
+
+Players can throw a [[toy|toys]] and all dogs in these modes will chase after it. The first dog to catch the toy will pick it up in its mouth and return it to whoever threw it. This does not need to be their owner.
 
 As of version 1.0, play has not been implemented, but is planned for a future version.
 
