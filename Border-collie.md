@@ -8,7 +8,7 @@ Border collies are the model base for [[medium|dog attributes#medium]] breed dog
 
 Border collies are a [[medium|dog-attributes#size]] [[herding-group|Working-group#hering]] dog. When in working mode, they assist players by attracting passive livestock mobs. They can be further instructed on where to move using the [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]] commands, helping players move large groups or skittish livestock without getting close to them.
 
-They are obtained by trading with Farmer villagers. A border collie spawn egg costs 32 emeralds. They are also occasionally obtainable at [[shelters|Shelter]].
+They are obtained by trading with Journeyman+ Farmer villagers. A border collie spawn egg costs 32 emeralds. They are also occasionally obtainable at [[shelters|Shelter]].
 
 Border collies have a base health of 5 hearts (10 points), with a bite damage of 1.5 hearts (3 points.) Border collies have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog.
 
