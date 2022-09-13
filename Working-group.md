@@ -73,9 +73,9 @@ Because they may be dealing with [[wolves|wolf]] and other hostile entities in a
 
 **Personal protection dogs**, shortened to **Protection dogs**, are strong, alert guard animals. Unlike [[hunting|working group#hunting]] dogs, whose job is to be the aggressor, Protection dogs are meant to deter attackers and neutralize them if they continue. Personal protection breeds are large, smart and intimidating, but are social enough to know a passive stranger from a potential threat, and smart enough to reliably call off an attack.
 
-Both historically and in the modern day, people are always at risk in certain places doing certain things. Whether it's from horse-mounted thieves on a mountain road, or from robbers or even loose dogs on a city street, a well-trained personal protection dog can be the difference between life and death.  When properly trained (often tested in Schutzhund trials) and under control, they are an accessible, safe and reliable alternative to a firearm or other weapon. Protection dogs can not only stop violence, but prevent it before it even happens.
+Both historically and in the modern day, people are always at risk in certain places doing certain things. Whether it's from horse-mounted thieves on a mountain road, or from robbers or even loose dogs on a city street, a well-trained personal protection dog can be the difference between life and death. Protection dogs can not only stop violence, but prevent it before it even happens.
 
-Many protection breeds look "cool" and "tough," and people buy them without understanding the work that goes into socializing them and teaching them right and wrong. Badly bred, badly socialized dobermans, rottweilers and [[German shepherds|german shepherd]] regularly paint entire breeds in a bad light, and get them banned from places where they could be well-behaved, useful working animals.
+Many protection breeds look "cool" and "tough," and people buy them without understanding the work that goes into socializing them and teaching them right and wrong. They must constantly be under control of a handler and have good manners when left alone. Badly bred, badly socialized dobermans, rottweilers and [[German shepherds|german shepherd]] regularly paint entire breeds in a bad light, and get them banned from places where they could be well-behaved, useful working animals.
 
 Protection breed dogs use a dark blue spawn egg.
 
@@ -129,7 +129,18 @@ As of version 1.0, the sled group goes unused by any dogs.
 
 Terrier breed dogs use an orange spawn egg.
 
+As of Version 1.0, there is one Terrier breed dog.
+* [[Jack russell terrier]] (Small, Temperate/Hot)
+
 ### Working behavior
+
+When in [[Working Mode|dog behavior#work]], terriers actively seek out hostile entities and rush them down if within range. They do not wait for the player to target a hostile, and will run towards them with no prompt. They will also back the player up on entities they hit, including other players.
+
+Interestingly, terriers are immune to [Invisibility](https://minecraft.fandom.com/wiki/Invisibility) and can target mobs and players through it. They are also able to detect silverfish blocks, and will [[growl|dog behavior#barking]] before pulling the silverfish out and killing it.
+
+Terrier-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
+
+Terrier group dogs can deal high damage in a short period of time, and have a very fast movement speed, but have relatively low HP. If players are using them, it is strongly recommended they equip their dog with a [[hog vest]]. If the player is actively pursuing mobs for drops, or looking for backup protection against hostiles, Terrier-group dogs are inferior: they are good for exterminating large groups of mobs, but lack a Looting bonus or higher health means they can be risky.
 
 ## Toy
 
