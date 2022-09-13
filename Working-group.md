@@ -49,7 +49,7 @@ If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey d
 
 Using livestock guardian dogs over poison and culling to control predators is a fantastic, ecologically conscious way to balance human needs and wildlife welfare. Guardian breeds are big enough that they are a credible threat to most predators in the Old World. In America, where the wolves are larger and packs of stray dogs are a bigger concern, farmers often deploy them in bonded teams of two to put up a fight. Guardian breeds aren't just used against wolves, and in Africa, they are increasingly used to reduce conflict between pastoral farmers and cheetahs.
 
-Livestock guardian dogs are bred to be alone and out in the elements for weeks at a time, and to be hostile towards other [[dogs|dog attributes#dog aggression]] and [[strange people|dog attributes#human aggression]]. It's no wonder that they aren't good pets, and can be destructive in an indoor setting. Since most Guardian breeds were bred to kill other large predators, their bites are incredibly damaging, and an attack caused by irresponsible ownership can easily kill a person or another dog.
+Livestock guardian dogs are bred to be alone and out in the elements for weeks at a time, and to be hostile towards other [[dogs|dog attributes#dog aggression]] and [[strange people|dog attributes#human aggression]]. It's no wonder that they aren't good pets, and aren't a good match for anyone without property to protect.
 
 Guardian breeds are the only dogs able to equip the [[wolf collar]].
 
@@ -65,15 +65,42 @@ Because they may be dealing with [[wolves|wolf]] and other hostile entities in a
 
 ## Personal protection
 
+**Personal protection dogs**, shortened to **Protection dogs**, are strong, alert guard animals. Unlike [[hunting|working group#hunting]] dogs, whose job is to be the aggressor, Protection dogs are meant to deter attackers and neutralize them if they continue. Personal protection breeds are large, smart and intimidating, but are social enough to know a passive stranger from a potential threat, and smart enough to reliably call off an attack.
+
+Both historically and in the modern day, people are always at risk in certain places doing certain things. Whether it's from horse-mounted thieves on a mountain road, or from robbers or even loose dogs on a city street, a well-trained personal protection dog can be the difference between life and death.  When properly trained (often tested in Schutzhund trials) and under control, they are an accessible, safe and reliable alternative to a firearm or other weapon. Protection dogs can not only stop violence, but prevent it before it even happens.
+
+Many protection breeds look "cool" and "tough," and people buy them without understanding the work that goes into socializing them and teaching them right and wrong. Badly bred, badly socialized dobermans, rottweilers and [[German shepherds|german shepherd]] regularly paint entire breeds in a bad light, and get them banned from places where they could be well-behaved, useful working animals.
+
+As of version 1.0, there is one Protection breed dog.
+* [[German shepherd]] (Large, Cold/Temperate)
+
+### Working behavior
+
+In [[Working Mode|dog behavior#work]], Protection group dogs loosely follow the player. If the player stays still for too long, they will idly wander within a close range, but stay alert.
+
+Protection-group dogs are "activated" when a hostile mob enters a 16-block radius. They will [[growl|dog behavior#barking]] at this stage, and progress to a [[warning bark|dog behavior#barking]] at 12 blocks. The warning bark is enough to keep creepers, witches and illagers away, but not enough for other hostiles. Once a hostile creature gets within 10 blocks, a Protection dog will rush it down and attempt to kill it. 
+
+All dogs alert through transparent blocks, so if a monster is outside a house, the player can wait for the creature to trigger the Protection dog and send it outside to take care of the threat. Combined with the [[Go Here|dog behavior#go here]] command, the player can deliberately send their dog after entities, even out of range, since the dog will be triggered once it gets near them. If the player attacks an entity, a Protection dog will also back them up and attempt to kill it. 
+
+Unlike [[hunting|working group#hunting]] dogs, Protection dogs do not get a looting bonus on entities they kill. Their purpose is to alert players to and dispatch, hostile mobs that they may have missed. For this reason, if the player is actively hunting hostile entities, it is recommended they use a Hunting dog instead. Players are recommended to use a [[service vest]] or [[hog vest]] for any Protection dog who could encounter a hostile target, to preserve their health.
+
+Protection-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
+
 ## Retriever
 
 As of version 1.0, the retriever group goes unused by any dogs.
+
+### Working behavior
 
 ## Sled
 
 As of version 1.0, the sled group goes unused by any dogs.
 
+### Working behavior
+
 ## Terrier
+
+### Working behavior
 
 ## Toy
 
