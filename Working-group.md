@@ -27,7 +27,7 @@ Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) t
 
 Using dogs for hunting has several distinct advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of suffering slowly. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a 100% fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death.
 
-Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to||dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]].
+Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to|dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]].
 
 As of version 1.0, there are 2 Hunting breed dogs.
 * [[Akita]] (Large, Cold)
@@ -45,7 +45,17 @@ If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey d
 
 ## Livestock guardian 
 
+**Livestock guardian dogs**, shortened to **Guardian dogs**, are a specialized type of guard dog. In ancient times, in the places early humans shepherded sheep and goats, packs of wolves and feral dogs were a serious threat. While domestic sheep and goats lost their fear of humans, they also became defenseless against predators, and both adult stock and babies could easily be picked off by predators - or thieves. Guardian breeds are generally mastiffs, bred to be gentle and loving towards other animals, and anything but to anyone else.
+
+Using livestock guardian dogs over poison and culling to control predators is a fantastic, ecologically conscious way to balance human needs and wildlife welfare. Guardian breeds are big enough that they are a credible threat to most predators in the Old World. In America, where the wolves are larger and packs of stray dogs are a bigger concern, farmers often deploy them in bonded teams of two to put up a fight. Guardian breeds aren't just used against wolves, and in Africa, they are increasingly used to reduce conflict between pastoral farmers and cheetahs.
+
+Livestock guardian dogs are bred to be alone and out in the elements for weeks at a time, and to be hostile towards other [[dogs|dog attributes#dog aggression]] and [[strange people|dog attributes#human aggression]]. It's no wonder that they aren't good pets, and can be destructive in an indoor setting. Since most Guardian breeds were bred to kill other large predators, their attacks are incredibly damaging, and an attack caused by irresponsible ownership can be fatal.
+
+Guardian breeds are the only dogs able to equip the [[wolf collar]].
+
 As of version 1.0, the guardian group goes unused by any dogs.
+
+### Working behavior
 
 ## Personal protection
 
