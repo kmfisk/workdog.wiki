@@ -49,13 +49,19 @@ If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey d
 
 Using livestock guardian dogs over poison and culling to control predators is a fantastic, ecologically conscious way to balance human needs and wildlife welfare. Guardian breeds are big enough that they are a credible threat to most predators in the Old World. In America, where the wolves are larger and packs of stray dogs are a bigger concern, farmers often deploy them in bonded teams of two to put up a fight. Guardian breeds aren't just used against wolves, and in Africa, they are increasingly used to reduce conflict between pastoral farmers and cheetahs.
 
-Livestock guardian dogs are bred to be alone and out in the elements for weeks at a time, and to be hostile towards other [[dogs|dog attributes#dog aggression]] and [[strange people|dog attributes#human aggression]]. It's no wonder that they aren't good pets, and can be destructive in an indoor setting. Since most Guardian breeds were bred to kill other large predators, their attacks are incredibly damaging, and an attack caused by irresponsible ownership can be fatal.
+Livestock guardian dogs are bred to be alone and out in the elements for weeks at a time, and to be hostile towards other [[dogs|dog attributes#dog aggression]] and [[strange people|dog attributes#human aggression]]. It's no wonder that they aren't good pets, and can be destructive in an indoor setting. Since most Guardian breeds were bred to kill other large predators, their bites are incredibly damaging, and an attack caused by irresponsible ownership can easily kill a person or another dog.
 
 Guardian breeds are the only dogs able to equip the [[wolf collar]].
 
 As of version 1.0, the guardian group goes unused by any dogs.
 
 ### Working behavior
+
+In [[Working Mode|dog behavior#work]], Guardian-type dogs follow the player until they find a passive entity. They will seek out livestock animals, villagers, as well as tamed pet cats and parrots. Once the dog sees a target to protect within 16 blocks, it will move away from the player and begin to passively follow, and stay near, its target.
+
+If a hostile mob, wolf, fox or Working Dogs [[wolf]] comes within 16 blocks of a Guardian dog or its charge, it will begin to [[growl|dog behavior#barking]]. Foxes, wolves and creepers are repelled by this, but Working Dogs [[wolves|wolf]] and other hostile mobs are not. If that distance decreases to 8 blocks, the dog will rush down the target and attack it. Guardian-breed dogs that display [[human aggression|dog attributes#human aggression]] will also display their aggressive behavior towards other players holding weapons, or who attack a charge animal in their range.
+
+Because they may be dealing with [[wolves|wolf]] and other hostile entities in a livestock pasture, players are strongly recommended to equip Guardian dogs with a [[wolf collar]].
 
 ## Personal protection
 
