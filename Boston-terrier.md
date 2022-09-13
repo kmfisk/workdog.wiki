@@ -74,7 +74,7 @@ Unlike French bulldogs, unusual coats like [[merle|coat colors and patterns#merl
   <tr>
     <th colspan="2" width="25%"> (5) Jade black </th>
     <th colspan="2" width="50%"> Black, white </th>
-    <th colspan="2" width="25%"> White base with graying "tuxedo" markings, brown eyes, and pale grey "age" markings on face. Based on, and named after, Lysaell's late companion dog. </th>
+    <th colspan="2" width="25%"> Aged version of Black and white variant, with graying markings. Based on Lysaell's late dog. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (6) Lilac </th>
