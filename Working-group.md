@@ -151,10 +151,13 @@ Terrier group dogs can deal high damage in a short period of time, and have a ve
 ## Toy
 **Toy** breed dogs have a vital job: to keep players company. They cannot enter [[Work Mode|dog behavior#work mode]] or perform tasks, but they can still [[sit|dog behavior#Sitting and laying down]], [[lay down|dog behavior#Sitting and laying down]] and [[play|dog behavior#play]]. Toy dogs can be commanded to [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]].
 
-Since ancient times, some dogs have been bred for the express purpose of keeping people company. Certain breeds of toy dog were used as living hot water bottles, or to alert larger dogs to the presence of an intruder, but ultimately, just to look cute and keep people happy - and that's ok! Part of the human relationship with domestic dogs is an emotional bond between two friends in different social species, and providing support to a sad, anxious or tired person is just as vital a task as herding sheep or hunting rats.
+Since ancient times, some dogs have been bred for the express purpose of keeping people company. Certain breeds of toy dog were used as living hot water bottles, or to alert larger dogs to the presence of an intruder, but ultimately, just to look cute and keep people happy - and that's ok! Part of the human relationship with domestic dogs is an emotional bond between two friends in different social species, and providing support to a sad, anxious or tired person is just as vital a task as herding sheep or hunting rats. Breeds that once had a working history, but are primarily kept as companion dogs, are also considered Toy group.
 
 Toy breed dogs are often maligned, to the point that treating them poorly is often considered comedic. No matter how small, dogs are dogs, and they need firm training, personal space, and the ability to set their own boundaries and feel safe. Constantly picking dogs up, touching them when they don't want to be touched, and violating their personal space to get a growl out of them would be considered abuse for a larger animal, but is tolerated and even encouraged for small breeds. Jokes about "satanic" or "evil" toy breeds do nothing but normalize animal cruelty and neglect.
 
 Many small companion dog breeds are also bred carelessly, and are prone to health problems when they get too small. Toy breeds often have deformed mouths and teeth, eyes and fragile internal anatomy, made worse by a lack of basic care. It's important for enthusiasts to only buy from a responsible breeder, and to remember: despite the name, you are buying a dog, not a toy.
 
 Toy breed dogs use a light pink spawn egg.
+
+As of version 1.0, there is one Toy breed dog.
+* [[Boston terrier]] (Toy, Temperate)
