@@ -68,7 +68,7 @@ In future updates, dog size will factor in to speed and hauling capacity of cart
 When traded from a [[shelter]] or from villagers, large dog spawn eggs cost 64 emeralds.
 
 The base model breed for large dogs is the [[akita]].
-* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
+* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddlebags]].
 * Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas|akita]], rottweilers and mastiffs.
 * Large dogs are the only size that is not targeted by [[wolves|wolf]].
 * Large dogs can carry 24 item stacks if equipped with [[saddlebags]].
@@ -80,7 +80,7 @@ The base model breed for large dogs is the [[akita]].
 When traded from a [[shelter]] or from villagers, medium dog spawn eggs cost 32 emeralds.
 
 The base model breed for medium dogs is the [[border collie]].
-* Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
+* Medium-sized dogs can, regardless of work group, equip the regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddlebags]].
 * Medium-sized dogs have moderately pitched barks and howls. Their noises are taken from Labrador and Australian cattle dog mixes.
 * Medium dogs can carry 15 item stacks if equipped with [[saddlebags]].
 
@@ -91,7 +91,7 @@ The base model breed for medium dogs is the [[border collie]].
 When traded from a [[shelter]] and from villagers, small dog spawn eggs cost 16 emeralds.
 
 The base model breed for small dogs is the [[Jack russell terrier]].
-* Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddle bags]].
+* Small-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddlebags]].
 * Small dogs have high-pitched barks and growls. Their noises are taken from Labrador and Australian cattle dog mixes.
 * Small dogs can carry 9 item stacks if equipped with [[saddlebags]].
 
@@ -108,7 +108,7 @@ The base model breed for toy dogs is the [[Boston terrier]].
 
 ## Speed
 
-**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
+**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player|dog behavior#come]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
 
 Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [[breed|Dog-breeding]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
 
