@@ -34,7 +34,7 @@ Did you know? A border collie named Chaser could recognize 1,022 words and categ
 
 ### Coats
 
-Border collies have 14 standard [[coats|Dog-attributes#coat-color]]. All coat types come in [[long and short haired|dog attributes#coat length]] variants, for a total of 28 obtainable coats.
+Border collies have 15 standard [[coats|Dog-attributes#coat-color]]. All coat types come in [[long and short haired|dog attributes#coat length]] variants, for a total of 30 regular coats.
 
 Border collies are most common in bicolor black and white, but are bred primarily for their working ability, not conformation. Other colors, coat patterns and even eye colors are possible and not considered a fault. As long as the dog is able to herd sheep, take commands and move around with ease, any appearance is allowed. 
 
