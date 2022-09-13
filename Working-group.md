@@ -11,6 +11,8 @@ They take advantage of herbivorous animals' instinctive fear of canine carnivore
 
 Herding dogs are usually extremely intelligent with great problem solving skills, and tend to be small-to-medium sized. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive.
 
+Herding dog breeds use a green spawn egg.
+
 As of version 1.0, there is one breed of Herding dog.
 * [[Border collie]] (Medium, Temperate/Cold)
 
@@ -28,6 +30,8 @@ Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) t
 Using dogs for hunting has several distinct advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of suffering slowly. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a 100% fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death.
 
 Many cultures and locations have developed their own hunting dogs for their own local quarry. Hunting dogs' physical and behavioral traits vary widely, depending on their role in a hunt, the animal they were bred to hunt, and the terrain and culture of the people who bred them. Almost all dog breeds have some foundation in hunting, but the ones that are specialized for it can often go after [[prey their owner doesn't want them to|dog attributes#aggression]]. Uncontrolled hunting dogs with too high of a prey drive can also post a risk to [[people|dog-attributes#human aggression]].
+
+Hunting dog breeds use a red spawn egg.
 
 As of version 1.0, there are 2 Hunting breed dogs.
 * [[Akita]] (Large, Cold)
@@ -53,6 +57,8 @@ Livestock guardian dogs are bred to be alone and out in the elements for weeks a
 
 Guardian breeds are the only dogs able to equip the [[wolf collar]].
 
+Guardian breeds use a yellow spawn egg.
+
 As of version 1.0, the guardian group goes unused by any dogs.
 
 ### Working behavior
@@ -71,6 +77,8 @@ Both historically and in the modern day, people are always at risk in certain pl
 
 Many protection breeds look "cool" and "tough," and people buy them without understanding the work that goes into socializing them and teaching them right and wrong. Badly bred, badly socialized dobermans, rottweilers and [[German shepherds|german shepherd]] regularly paint entire breeds in a bad light, and get them banned from places where they could be well-behaved, useful working animals.
 
+Protection breed dogs use a dark blue spawn egg.
+
 As of version 1.0, there is one Protection breed dog.
 * [[German shepherd]] (Large, Cold/Temperate)
 
@@ -87,12 +95,31 @@ Unlike [[hunting|working group#hunting]] dogs, Protection dogs do not get a loot
 Protection-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
 
 ## Retriever
+**Retriever** dogs are bred to locate and retrieve hunted game, fishing nets, or drowning people from water. These friendly, amicable, stranger-loving dogs were bred to fill roles where they needed to learn fast and listen well. Retriever dogs also have famously "soft mouths," and enjoy picking things up and carrying them around, even outside of a job. 
+
+While sometimes still used in duck hunting, retrievers' love for learning and making new friends makes them amazing multipurpose working dogs. Most dogs used as disability assistance animals are retrievers, as well as lots of therapy dogs, search and rescue dogs, and crime scene and contraband sniffers. Larger retriever breeds are used in lifeguard rescues, and derivative breeds are trained as trick performers or cute, calm comfort dogs for school children or hospital patients.
+
+Retriever dogs' easy trainability and eagerness to please means they give good, consistent results in detection work, and they make equally trusty family pets. Some are good starter dogs, or pets for people with young children (but not always pets) who can't handle the trials of training a ore stubborn breed. Retrievers are popular for a reason, and with responsible breeding and basic handling, they're fantastic friends.
+
+Retriever breed dogs use a purple spawn egg.
 
 As of version 1.0, the retriever group goes unused by any dogs.
 
 ### Working behavior
 
+When in [[Working Mode|dog behavior#work]], Retriever-group dogs follow the player until they are activated by an object nearby.
+
+Retrievers will run towards dropped items, arrows or tridents, pick them up, and sprint back to the player to drop them. Retriever dogs can go up to 16 blocks away, and can dive up to 8 blocks underwater without drowning, to pick things up for their owner. 
+
+If equipped with [[saddlebags]], instead of running items one by one to the player, they will pick up items either until their inventory is full, or they run out of drops to pick up. If their [[saddlebag]] inventory is full and needs to be emptied, dogs will return to the player and [[happy bark|dog behavior#barking]]. 
+
+A Retriever dog with full equipment is one of the most helpful, versatile dogs in the game, especially considering their lack of [[aggression|dog attributes#aggression]] to distract them from a job. Combined with the [[Go Here|dog behavior#go here]] command, players can use a retriever dog to help pick up deforested wood drops, exploded dirt and cobblestone, or mined items that don't fit in their own inventory. They can also salvage arrows from missed shots.
+
 ## Sled
+
+Sled dogs are a work in progress, and currently, none of their behavior is known or functional.
+
+Sled breed dogs use a light blue spawn egg.
 
 As of version 1.0, the sled group goes unused by any dogs.
 
@@ -100,7 +127,11 @@ As of version 1.0, the sled group goes unused by any dogs.
 
 ## Terrier
 
+Terrier breed dogs use an orange spawn egg.
+
 ### Working behavior
 
 ## Toy
+
+Toy breed dogs use a light pink spawn egg.
 
