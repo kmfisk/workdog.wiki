@@ -16,7 +16,7 @@ They are only able to equip a [[collar]], [[harness]], [[muzzle]] and [[sweatshi
 
 All Boston terrier variants are considered [[short coated|Dog-attributes#coat-length]], and are considered [[temperate-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in extreme heat or cold.
 
-Boston terriers are an amicable companion breed, and are not prone to [[aggression|dog attributes@aggression]]. However, if attacked, they will defend themselves.
+Boston terriers are an amicable companion breed, and are not prone to [[aggression|dog attributes#aggression]]. However, if attacked, they will defend themselves.
 
 ### Breed information
 
@@ -34,4 +34,56 @@ Did you know? Boston terriers and French bulldogs are two different breeds. Fren
 
 ### Coats
 
-Boston terriers have 8 standard [[coats|Dog-attributes#coat-color]]. 
+Boston terriers have 8 standard [[coats|Dog-attributes#coat-color]]. Most Boston terrier coats are a bicolor with white, and the most common is a black and white "tuxedo."
+
+Unlike French bulldogs, unusual coats like [[merle|coat colors and patterns#merle]] and full-body dilutes like [[blue|coat colors and patterns#blue]] and [[chocolate|coat colors and patterns#liver]] are considered faults and are not allowed in registration. Breeders who market these colors as rare or special are deliberately breeding coats that can cause even more health issues from the dog, and should not be supported.
+
+[[Melanistic|Coat-colors-and-patterns#melanistic]] Bostons are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] Bostons are white with red eyes.
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th colspan="2" width="25%">Coat name</th>
+    <th colspan="2" width="50%">Carried coats</th>
+    <th colspan="2" width="25%">Notes</th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (0) Black </th>
+    <th colspan="2" width="50%"> Jade black, brindle. </th>
+    <th colspan="2" width="25%"> All-black dog with brown eyes and pink ears. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (1) Black and white </th>
+    <th colspan="2" width="50%"> Jade black, black </th>
+    <th colspan="2" width="25%"> White base with black "tuxedo" over shoulders, legs and rump, with black mask and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (2) Blue </th>
+    <th colspan="2" width="50%"> Black, lilac </th>
+    <th colspan="2" width="25%"> White base with blue tuxedo markings, blue nose and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (3) Brindle </th>
+    <th colspan="2" width="50%"> Black, brown </th>
+    <th colspan="2" width="25%"> White base with black and brown brindle stripes, and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (4) Brown </th>
+    <th colspan="2" width="50%"> Lilac, white </th>
+    <th colspan="2" width="25%"> White base with liver "tuxedo" markings, pink face spots, liver nose and green eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (5) Jade black </th>
+    <th colspan="2" width="50%"> Black, white </th>
+    <th colspan="2" width="25%"> White base with graying "tuxedo" markings, brown eyes, and pale grey "age" markings on face. Based on, and named after, Lysaell's late companion dog. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (6) Lilac </th>
+    <th colspan="2" width="50%"> Blue, white </th>
+    <th colspan="2" width="25%"> White base with feint tan-gray markings, liver nose and pale blue eyes. Lethal variant. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (7) White </th>
+    <th colspan="2" width="50%"> None (white) </th>
+    <th colspan="2" width="25%"> All-white dog with liver nose, dark nose spots, and brown eyes. Lethal variant. </th>
+  </tr>
+</table>
