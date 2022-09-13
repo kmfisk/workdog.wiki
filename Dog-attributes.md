@@ -42,6 +42,14 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 ## Coat length
 
+**Coat length** is a per-dog variable. It cannot be changed, and even [[trimmable]] breeds retain their coat length value after being cut.
+
+Some breeds have a variable coat length, which is influenced by their parents' [[genetics|dog breeding#coat color and length genetics]]. Breeds such as the [[akita]] and [[Boston terrier]] that do not have variable coats still have a coat length value, which can influence their offspring during [[cross breeding|dog breeding#cross breeding]]
+
+Long-coated dogs have thick, long fur, or dense double coats. Most long-coated dogs are [[cold-weather|dog attributes#heat tolerance]] or temperate-weather dogs, and get debuffs in warm or hot places. It is common for long-coated dogs in variant breeds to have cheek tufts, long belly fur, long tail fur or even beards or longer eyebrows.
+
+Short-coated dogs have sleek, smooth appearances, and are usually single-coated in real life. Short-coated dogs can have a variety of [[heat tolerances|dog attributes#heat tolerance]] but most short-haired dogs usually get [[climate debuffs|dog attributes#climate debuffs]] in extreme cold. Extremely short-haired dogs are [[hot climate|dog attributes#heat tolerance]] only, and struggle in temperate weather.
+
 ## Heat tolerance
 
 ### Climate debuffs
