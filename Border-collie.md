@@ -36,7 +36,9 @@ Did you know? A border collie named Chaser could recognize 1,022 words and categ
 
 Border collies have 14 standard [[coats|Dog-attributes#coat-color]]. All coat types come in [[long and short haired|dog attributes#coat length]] variants, for a total of 28 obtainable coats.
 
-Border collies are most common in bicolor black and white, but are bred primarily for their working ability, not conformation. Other colors, coat patterns and even eye colors are possible and not considered a fault. As long as the dog is able to herd sheep, take commands and move around with ease, any appearance is allowed. Border collies are one of the few breeds where [[merle|coat colors and patterns#merle]] is not considered a fault, but it is still a [[lethal]] color and cannot be bred back onto itself.
+Border collies are most common in bicolor black and white, but are bred primarily for their working ability, not conformation. Other colors, coat patterns and even eye colors are possible and not considered a fault. As long as the dog is able to herd sheep, take commands and move around with ease, any appearance is allowed. 
+
+Border collies are one of the few breeds where [[merle|coat colors and patterns#merle]] is not considered a fault, but it is still a [[lethal]] color and cannot be bred back onto itself.
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] border collies are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] border collies are white with blue eyes.
 
