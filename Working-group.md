@@ -111,7 +111,7 @@ When in [[Working Mode|dog behavior#work]], Retriever-group dogs follow the play
 
 Retrievers will run towards dropped items, arrows or tridents, pick them up, and sprint back to the player to drop them. Retriever dogs can go up to 16 blocks away, and can dive up to 8 blocks underwater without drowning, to pick things up for their owner. 
 
-If equipped with [[saddlebags]], instead of running items one by one to the player, they will pick up items either until their inventory is full, or they run out of drops to pick up. If their [[saddlebag]] inventory is full and needs to be emptied, dogs will return to the player and [[happy bark|dog behavior#barking]]. 
+If equipped with [[saddlebags]], instead of running items one by one to the player, they will pick up items either until their inventory is full, or they run out of drops to pick up. If their [[saddlebags]] inventory is full and needs to be emptied, dogs will return to the player and [[happy bark|dog behavior#barking]]. 
 
 A Retriever dog with full equipment is one of the most helpful, versatile dogs in the game, especially considering their lack of [[aggression|dog attributes#aggression]] to distract them from a job. Combined with the [[Go Here|dog behavior#go here]] command, players can use a retriever dog to help pick up deforested wood drops, exploded dirt and cobblestone, or mined items that don't fit in their own inventory. They can also salvage arrows from missed shots.
 
@@ -146,7 +146,7 @@ Interestingly, terriers are immune to [Invisibility](https://minecraft.fandom.co
 
 Terrier-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
 
-Terrier group dogs can deal high damage in a short period of time, and have a very fast movement speed, but have relatively low HP. If players are using them, it is strongly recommended they equip their dog with a [[hog vest]]. If the player is actively pursuing mobs for drops, or looking for backup protection against hostiles, Terrier-group dogs are inferior: they are good for exterminating large groups of mobs, but lack a Looting bonus or higher health means they can be risky.
+Terrier group dogs can deal high damage in a short period of time, and have a very fast movement speed, but have relatively low HP. If players are using them, it is strongly recommended they equip their dog with a [[hog vest]]. If the player is actively pursuing mobs for drops, or looking for backup protection against hostiles, Terrier-group dogs are inferior. They are good for exterminating large groups of mobs, but the lack of a Looting bonus or higher health means they can be a risky choice. 
 
 ## Toy
 **Toy** breed dogs have a vital job: to keep players company. They cannot enter [[Work Mode|dog behavior#work mode]] or perform tasks, but they can still [[sit|dog behavior#Sitting and laying down]], [[lay down|dog behavior#Sitting and laying down]] and [[play|dog behavior#play]]. Toy dogs can be commanded to [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]].
