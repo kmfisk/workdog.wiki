@@ -97,9 +97,9 @@ Protection-group dogs have a unique ability to jump 1.5 block tall barriers when
 ## Retriever
 **Retriever** dogs are bred to locate and retrieve hunted game, fishing nets, or drowning people from water. These friendly, amicable, stranger-loving dogs were bred to fill roles where they needed to learn fast and listen well. Retriever dogs also have famously "soft mouths," and enjoy picking things up and carrying them around, even outside of a job. 
 
-While sometimes still used in duck hunting, retrievers' love for learning and making new friends makes them amazing multipurpose working dogs. Most dogs used as disability assistance animals are retrievers, as well as lots of therapy dogs, search and rescue dogs, and crime scene and contraband sniffers. Larger retriever breeds are used in lifeguard rescues, and derivative breeds are trained as trick performers or cute, calm comfort dogs for school children or hospital patients.
+While sometimes still used in duck hunting, retrievers' love for learning and making new friends makes them amazing multipurpose working dogs. Most dogs used as disability assistance animals are retrievers, as well as lots of therapy dogs, search and rescue dogs, and crime scene and contraband sniffers. Larger retriever breeds are used in lifeguard rescues, and smaller breeds are trained as trick performers or calm, approachable comfort dogs for school children or hospital patients.
 
-Retriever dogs' easy trainability and eagerness to please means they give good, consistent results in detection work, and they make equally trusty family pets. Some are good starter dogs, or pets for people with young children (but not always pets) who can't handle the trials of training a ore stubborn breed. Retrievers are popular for a reason, and with responsible breeding and basic handling, they're fantastic friends.
+Retriever dogs' easy trainability and eagerness to please means they give good, consistent results in detection work, and they make equally trusty family pets. Some are good starter dogs, or pets for people with young children (but not always pets) who can't handle the trials of training a nore stubborn breed. Retrievers are popular for a reason, and with responsible breeding and basic handling, they're fantastic companion dogs.
 
 Retriever breed dogs use a purple spawn egg.
 
