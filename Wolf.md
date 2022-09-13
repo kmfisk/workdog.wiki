@@ -2,6 +2,8 @@
 
 Wolves were added in Working Dogs 1.0.
 
+Unless configured, Working Dogs wolves do not replace vanilla wolves.
+
 ### Gameplay information
 
 Wild wolves spawn occasionally in forest, dark forest, taiga and snowy biomes. They require low light levels to spawn, and generally appear under the same conditions as hostile vanilla mobs. Packs of wolves range from 1-5 members. There is a 10% chance for a wolf to spawn as a puppy.
@@ -14,7 +16,7 @@ Wild wolves will attempt to prey on many mobs, including livestock, tamed cats, 
 
 While wolves can be tamed as puppies, they are not effective pet or working dogs. They will attack entities that the player targets, but lack a Looting bonus like a Hunting dog. They also retain their aggression towards livestock and other pets, and stray dogs, or those owned by other players. Wolves can equip a [[collar]], [[harness]] or [[muzzle]], but can't use the [[service vest]] or [[hog vest]] to protect them in a fight. They are also unable to carry [[saddlebags]] for their owners.
 
-Tamed wolves cannot take [[Come|dog behavior#come]] or [[Go Here|dog behavior#go here]] commands from the player, and can only go into [[Follow|dog behavior#follow]] or [[Wander|#wander]] mode. They do not have a [[working group]] and cannot perform any work tasks. 
+Tamed wolves cannot take [[Come|dog behavior#come]] or [[Go Here|dog behavior#go here]] commands from the player, and can only go into [[Follow|dog behavior#follow]] or [[Wander|dog behavior#wander]] mode. They do not have a [[working group]] and cannot perform any work tasks. 
 
 ### Wolf breeding
 
