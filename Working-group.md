@@ -2,7 +2,7 @@
 
 Working group is decided per-[[breed|breeds]], and cannot be changed by crossbreeding or training. Dogs within a work group will always be inclined to behave a certain way, because they have been bred specifically for that job. Some dogs, because of their origins, are also prone to negative consequences, such as [[aggression towards other animals|dog attributes#small prey drive]] and [[fear of strangers|dog attributes#human aggression]].
 
-As of Workdog 1.0, there are eight separate working groups that dogs are placed into with their own unique behavior.
+As of Workdog 1.0, there are eight working groups, though not all are currently used.
 
 ## Herding
 **Herding dogs** are bred to help farmers move and control livestock. Whether it's by staring and intimidating flighty animals such as sheep to run in a certain direction, or harassing and biting at the heels of stubborn stock like cattle or pigs, they are meant to reduce stress and risk on both the animals and the people involved in caring for them.
