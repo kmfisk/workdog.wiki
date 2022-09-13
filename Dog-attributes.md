@@ -50,9 +50,27 @@ Long-coated dogs have thick, long fur, or dense double coats. Most long-coated d
 
 Short-coated dogs have sleek, smooth appearances, and are usually single-coated in real life. Short-coated dogs can have a variety of [[heat tolerances|dog attributes#heat tolerance]] but most short-haired dogs usually get [[climate debuffs|dog attributes#climate debuffs]] in extreme cold. Extremely short-haired dogs are [[hot climate|dog attributes#heat tolerance]] only, and struggle in temperate weather.
 
+While coat length has a large aesthetic difference, players should be careful to consider the working conditions of a future dog before deciding on an ideal coat. 
+
 ## Heat tolerance
 
+**Heat tolerance** is a per-breed attribute. Dogs in Working Dogs are suited to work in specific Minecraft [biomes,](https://minecraft.fandom.com/wiki/Biome) and outside of their comfort zone, can struggle.
+
+Heat tolerance is sometimes dependent on [[coat length|dog attributes#coat length]], and one breed can have two different heat tolerances depending on its coat. Not all short coated dogs are hot-weather dogs, and not all long-coated dogs are cold-weather, however.
+
+A dog's heat tolerance is usually described as hot-weather, temperate-weather or cold-weather. Hot-weather dogs are at their best in desert, jungle and savanna biomes. Cold-weather dogs function best in cool and cold climates, such as taiga, mountain and ice plains biomes. Temperate-weather dogs are a good medium, and excel in moderate climates: when they incur debuffs from hot or cold weather, their stat drop is also not as severe as hot-weather or cold-weather dogs.
+
 ### Climate debuffs
+
+When different climates of dog are in an unsuitable climate, they [[pant|dog behavior#panting]] in distress to indicate their discomfort to their owner.
+
+Hot weather dogs are best suited to biomes with a temperature of **0.6 and up.** Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Hot weather dogs lose 4 hearts (8 points) of health, 2 hearts (4 points) of bite damage, and -4 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
+
+Temperate dogs have a comfort zone between temperatures of **0.6-0.9**. Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Temperate dogs lose 2 hearts (4 points) of health, 1 heart (2 points) of bite damage, and -2 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
+
+Cold weather dogs are best suited to biomes with a temperature of **0.7 and below.** Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Cold weather dogs lose 4 hearts (8 points) of health, 2 hearts (4 points) of bite damage, and -4 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
+
+While cold and hot weather dogs' climate debuffs are much harsher, they are ultimately suited to higher extremes than temperate dogs. Temperate-weather breeds are a good general choice, but for players who are mostly working and building in hot or cold climates, hot and cold-weather dogs may be a better investment.
 
 ## Sex
 
