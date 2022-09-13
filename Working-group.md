@@ -7,7 +7,7 @@ As of Workdog 1.0, there are eight separate working groups that dogs are placed 
 ## Herding
 **Herding dogs** are bred to help farmers move and control livestock. Whether it's by staring and intimidating flighty animals such as sheep to run in a certain direction, or harassing and biting at the heels of stubborn stock like cattle or pigs, they are meant to reduce stress and risk on both the animals and the people involved in caring for them.
 
-They take advantage of herbivorous animals' instinctive fear of canine carnivores to move them without hurting them. Unlike media portrayals, herding dogs don't hang out with farm animals all day: instead, being strange and scary to the animals around them is vital to their job. If cows or sheep get too used to the dog, then a threatening stare or bite won't be able to get them to move.
+They take advantage of herbivorous animals' instinctive fear of predators to move them without hurting them. Unlike media portrayals, herding dogs don't hang out with farm animals all day: instead, being strange and scary to the animals around them is vital to their job. If cows or sheep get too used to the dog, then a threatening stare or bite won't be able to get them to move. [[Livestock guardian|working group#livestock guardian]] dogs are better companions for farm animals, and will stay and protect them, rain or shine.
 
 Herding dogs are usually extremely intelligent with great problem solving skills, and tend to be small-to-medium sized. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive.
 
@@ -65,7 +65,7 @@ As of version 1.0, the guardian group goes unused by any dogs.
 
 In [[Working Mode|dog behavior#work]], Guardian-type dogs follow the player until they find a passive entity. They will seek out livestock animals, villagers, as well as tamed pet cats and parrots. Once the dog sees a target to protect within 16 blocks, it will move away from the player and begin to passively follow, and stay near, its target.
 
-If a hostile mob, wolf, fox or Working Dogs [[wolf]] comes within 16 blocks of a Guardian dog or its charge, it will begin to [[growl|dog behavior#barking]]. Foxes, wolves and creepers are repelled by this, but Working Dogs [[wolves|wolf]] and other hostile mobs are not. If that distance decreases to 8 blocks, the dog will rush down the target and attack it. Guardian-breed dogs that display [[human aggression|dog attributes#human aggression]] will also display their aggressive behavior towards other players holding weapons, or who attack a charge animal in their range.
+If a hostile mob, wolf, fox or Working Dogs [[wolf]] comes within 16 blocks of a Guardian dog, it will begin to [[growl|dog behavior#barking]]. Foxes, wolves and creepers are repelled by this, but Working Dogs [[wolves|wolf]] and other hostile mobs are not. If that distance decreases to 8 blocks, the dog will rush down the target and attack it. Guardian-breed dogs that display [[human aggression|dog attributes#human aggression]] will also display their aggressive behavior towards other players holding weapons, or who attack a charge animal in their range.
 
 Because they may be dealing with [[wolves|wolf]] and other hostile entities in a livestock pasture, players are strongly recommended to equip Guardian dogs with a [[wolf collar]].
 
@@ -88,7 +88,7 @@ In [[Working Mode|dog behavior#work]], Protection group dogs loosely follow the 
 
 Protection-group dogs are "activated" when a hostile mob enters a 16-block radius. They will [[growl|dog behavior#barking]] at this stage, and progress to a [[warning bark|dog behavior#barking]] at 12 blocks. The warning bark is enough to keep creepers, witches and illagers away, but not enough for other hostiles. Once a hostile creature gets within 10 blocks, a Protection dog will rush it down and attempt to kill it. 
 
-All dogs alert through transparent blocks, so if a monster is outside a house, the player can wait for the creature to trigger the Protection dog and send it outside to take care of the threat. Combined with the [[Go Here|dog behavior#go here]] command, the player can deliberately send their dog after entities, even out of range, since the dog will be triggered once it gets near them. If the player attacks an entity, a Protection dog will also back them up and attempt to kill it. 
+All dogs alert through transparent blocks, so if a monster is outside a house, the player can wait for the creature to trigger the Protection dog and send it outside to take care of the threat. Combined with the [[Go Here|dog behavior#go here]] command, the player can also deliberately send their dog after entities, even out of range, since the dog will be triggered once it gets near them. If the player attacks an entity, a Protection dog will also back them up and attempt to kill it. 
 
 Unlike [[hunting|working group#hunting]] dogs, Protection dogs do not get a looting bonus on entities they kill. Their purpose is to alert players to and dispatch, hostile mobs that they may have missed. For this reason, if the player is actively hunting hostile entities, it is recommended they use a Hunting dog instead. Players are recommended to use a [[service vest]] or [[hog vest]] for any Protection dog who could encounter a hostile target, to preserve their health.
 
@@ -127,6 +127,12 @@ As of version 1.0, the sled group goes unused by any dogs.
 
 ## Terrier
 
+**Terrier** dogs are small, tenacious hunting dogs bred to go after aggressive small game. Most terriers were either fox hunting dogs, or pest control farm dogs meant to go after rats and mice. Terriers get their name from their habit of digging and jumping into animal burrows.
+
+Terrier dogs are tough enough to withstand bites to the face, and most are fearless to a fault. Energetic, intelligent and devilishly destructive, they were bred to rip, tear, dig and kill and they never forget it. In times before modern science, we didn't understand the mechanisms of disease, but we did know that rats and mice got into food, and the more rodents there were, the sicker people got. Terriers were bred to squeeze into places people couldn't reach to kill pests, and as they got good at it, to compete in events to find and alert to rats in complicated mazes and courses.
+
+While cute, courageous and bold, terriers are a large dog in a small body. They don't just kill small animals on an owner's command, and tend to attack [[other pets|dog attributes#small prey drive]], and can play too rough with small children. Their stocky legs and small body also don't stop them from digging under or jumping over fences to cause more mayhem. Without a job to do, terriers are truly a terror, and probably aren't the best pets.
+
 Terrier breed dogs use an orange spawn egg.
 
 As of Version 1.0, there is one Terrier breed dog.
@@ -143,6 +149,12 @@ Terrier-group dogs have a unique ability to jump 1.5 block tall barriers when in
 Terrier group dogs can deal high damage in a short period of time, and have a very fast movement speed, but have relatively low HP. If players are using them, it is strongly recommended they equip their dog with a [[hog vest]]. If the player is actively pursuing mobs for drops, or looking for backup protection against hostiles, Terrier-group dogs are inferior: they are good for exterminating large groups of mobs, but lack a Looting bonus or higher health means they can be risky.
 
 ## Toy
+**Toy** breed dogs have a vital job: to keep players company. They cannot enter [[Work Mode|dog behavior#work mode]] or perform tasks, but they can still [[sit|dog behavior#Sitting and laying down]], [[lay down|dog behavior#Sitting and laying down]] and [[play|dog behavior#play]]. Toy dogs can be commanded to [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]].
+
+Since ancient times, some dogs have been bred for the express purpose of keeping people company. Certain breeds of toy dog were used as living hot water bottles, or to alert larger dogs to the presence of an intruder, but ultimately, just to look cute and keep people happy - and that's ok! Part of the human relationship with domestic dogs is an emotional bond between two friends in different social species, and providing support to a sad, anxious or tired person is just as vital a task as herding sheep or hunting rats.
+
+Toy breed dogs are often maligned, to the point that treating them poorly is often considered comedic. No matter how small, dogs are dogs, and they need firm training, personal space, and the ability to set their own boundaries and feel safe. Constantly picking dogs up, touching them when they don't want to be touched, and violating their personal space to get a growl out of them would be considered abuse for a larger animal, but is tolerated and even encouraged for small breeds. Jokes about "satanic" or "evil" toy breeds do nothing but normalize animal cruelty, and neglecting these dogs' need for play, proper grooming, vet care, proper diets and grass on their feet.
+
+Many small companion dog breeds are also bred carelessly, and are prone to health problems when they get too small. Toy breeds often have deformed mouths and teeth, eyes and fragile internal anatomy, made worse by a lack of basic care and swinging them around like dolls. It's important for enthusiasts to only buy from a responsible breeder, and to remember: despite the name, you are buying a dog, not a toy.
 
 Toy breed dogs use a light pink spawn egg.
-
