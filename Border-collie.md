@@ -16,7 +16,7 @@ They are able to equip all general dog items: all border collies can wear the [[
 
 Border collies come in both [[long and short coat|dog attributes#coat length]] varieties. Long coated border collies are cold weather dogs, while short coated dogs are temperate weather dogs. Long coated border collies get a significant [[debuff|dog attributes#climate debuff]] to their health, speed and bite damage in hot climates, while short coated border collies get a debuff in extremely hot or cold climates.
 
-Border collies are amicable with other dogs, pets and livestock, as well as players. They are not prone to [[aggression|dog attributes#aggression]] and can safely be kept with other friendly dogs.
+Border collies are amicable with other dogs, pets and livestock, as well as players. They are not prone to [[aggression|dog attributes#aggression]] and can safely be kept with other friendly dogs. However, if attacked, border collies will defend themselves.
 
 ### Breed information
 
