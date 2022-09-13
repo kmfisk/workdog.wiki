@@ -41,7 +41,7 @@ As of version 1.0, there are 2 Hunting breed dogs.
 
 In [[Working Mode|dog behavior#work]], Hunting-group dogs patiently follow their owner. They wait for their owner to injure an entity: while intended for animals, this can also be a passive mob, a monster, or another player. Hunting dogs will rush down and attack anything that their owner hits with a weapon or a bow and arrow, and attempt to kill it. 
 
-On making a kill, the dog will return to their owner. If the dog is equipped with [[saddlebags]] it will automatically pick up drops from a kill without the player having to collect them. Other than saddlebags, players should consider equipping their Hunting dogs with a [[hog vest]], which proves them armor against prey that fights back.
+On making a kill, the dog will return to their owner. If the dog is equipped with [[saddlebags]] it will automatically pick up drops from a kill without the player having to collect them. Other than saddlebags, players should consider equipping their Hunting dogs with a [[hog vest]], which provides them protection against prey that fights back.
 
 Depending on the breed, Hunting-group dogs incur a [Looting](https://minecraft.fandom.com/wiki/Looting) bonus on kills that they make. For this reason, if it is safe, it is advised that players allow their dog to kill a mob. 
 
