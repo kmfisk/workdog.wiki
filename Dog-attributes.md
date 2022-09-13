@@ -66,7 +66,7 @@ When different climates of dog are in an unsuitable climate, they [[pant|dog beh
 
 Hot weather dogs are best suited to biomes with a temperature of **0.6 and up.** Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Hot weather dogs lose 4 hearts (8 points) of health, 2 hearts (4 points) of bite damage, and -4 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
 
-Temperate dogs have a comfort zone between temperatures of **0.6-0.9**. Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Temperate dogs lose 2 hearts (4 points) of health, 1 heart (2 points) of bite damage, and -2 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
+Temperate dogs have a comfort zone between temperatures of **0.5-0.9**. Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Temperate dogs lose 2 hearts (4 points) of health, 1 heart (2 points) of bite damage, and -2 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
 
 Cold weather dogs are best suited to biomes with a temperature of **0.7 and below.** Outside of this range, they display [[panting|dog behavior#panting]] distress behavior and incur a debuff. Cold weather dogs lose 4 hearts (8 points) of health, 2 hearts (4 points) of bite damage, and -4 m/s sprinting [[speed|dog attributes#speed]] in temperature distress.
 
