@@ -49,3 +49,31 @@ Akitas have 4 standard [[coats|Dog-attributes#coat-color]]. All four of their co
 Wolves always spawn [[white]] in snowy biomes.
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] wolves are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] wolves are white with red eyes. 
+
+<table style="table-layout:fixed;">
+<tr>
+    <th colspan="2" width="25%">Coat name</th>
+    <th colspan="2" width="50%">Carried coats</th>
+    <th colspan="2" width="25%">Notes</th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (0) Black </th>
+    <th colspan="2" width="50%"> Gray </th>
+    <th colspan="2" width="25%"> Black wolf with silver ticking and yellow eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (1) Brown </th>
+    <th colspan="2" width="50%"> Gray </th>
+    <th colspan="2" width="25%"> Gray timber wolf with gray sable and ticking, brown accents, and green eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (2) Gray </th>
+    <th colspan="2" width="50%"> Brown </th>
+    <th colspan="2" width="25%"> Red-brown wolf with brown sable and ticking, cream-white underbelly, and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (3) White </th>
+    <th colspan="2" width="50%"> White </th>
+    <th colspan="2" width="25%"> All-white wolf with dark face markings and yellow eyes. </th>
+  </tr>
+</table>
