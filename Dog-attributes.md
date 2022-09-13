@@ -102,7 +102,7 @@ The base model breed for small dogs is the [[Jack russell terrier]].
 When traded from a [[shelter]] and from villagers, medium dog spawn eggs cost 8 emeralds.
 
 The base model breed for toy dogs is the [[Boston terrier]].
-* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]] and the exclusive [[sweatshirt]]. They cannot carry [[saddle bags]] or vests.
+* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]], [[muzzle]] and the exclusive [[sweatshirt]]. They cannot carry [[saddle bags]] or vests.
 * Toy dogs have sharp, high-pitched and often rapid fire barks and growls. Their noises are taken from chihuahuas.
 * Toy dogs are in danger from [[small animal aggressive|Dog-attributes#small-prey-drive]] dogs, as well as from [[wolves|wolf]].
 
