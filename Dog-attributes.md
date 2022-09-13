@@ -68,7 +68,7 @@ In future updates, dog size will factor in to speed and hauling capacity of cart
 When traded from a [[shelter]] or from villagers, large dog spawn eggs cost 64 emeralds.
 
 The base model breed for large dogs is the [[akita]].
-* * Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddlebags]].
+* Large-sized dogs can, regardless of work group, equip the [[collar]], [[harness]], [[muzzle]], [[hog vest]], [[service vest]] and [[saddlebags]].
 * Large dogs have deep, intimidating barks and growls that are easily distinguished from smaller dogs. Their noises are taken from [[akitas|akita]], rottweilers and mastiffs.
 * Large dogs are the only size that is not targeted by [[wolves|wolf]].
 * Large dogs can carry 24 item stacks if equipped with [[saddlebags]].
