@@ -39,7 +39,7 @@ All breeds of dog, including [[wild dogs|Wild-dog]], can generate as melanistic.
 
 ### Merle
 
-In real life, the genes that cause merling are dominant. Dogs with one copy of the merle gene are prone to deafness and to eye issues. When a dog ha two copies of the dominant merle gene, it is called a double merle: these dogs are extremely prone to eye and ear deformities, and many are both blind and deaf. Double merle dogs are banned in many breed organizations, so those that exist are often inbred or bred recklessly, causing other health complications. Merle is considered a [[lethal gene]] in many breeds, and cannot be bred back into itself.
+In real life, the genes that cause merling are dominant. Dogs with one copy of the merle gene are prone to deafness and to eye issues. When a dog has two copies of the dominant merle gene, it is called a double merle: these dogs are extremely prone to eye and ear deformities, and many are both blind and deaf. Double merle dogs are banned in many breed organizations, so those that exist are often inbred or bred recklessly, causing other health complications. Merle is considered a [[lethal gene]] in many breeds, and cannot be bred back into itself.
 
 ### Pinto
 
