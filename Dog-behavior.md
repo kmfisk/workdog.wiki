@@ -24,7 +24,7 @@ Dogs in **Working Mode** are ready to assist the player by performing a unique t
 
 Working mode dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if at work, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
 
-Dogs automatically exit Working Mode after about 3 minutes (1800 ticks) of sitting.  
+Dogs automatically exit Working Mode after about 2 minutes (1200 ticks) of sitting.  
 
 ## "Come" and "Go here"
 
