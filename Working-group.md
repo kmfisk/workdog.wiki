@@ -131,7 +131,7 @@ As of version 1.0, the sled group goes unused by any dogs.
 
 Terrier dogs are tough enough to withstand bites to the face, and most are fearless to a fault. Energetic, intelligent and devilishly destructive, they were bred to rip, tear, dig and kill and they never forget it. In times before modern science, we didn't understand the mechanisms of disease, but we did know that rats and mice got into food, and the more rodents there were, the sicker people got. Terriers were bred to squeeze into places people couldn't reach to kill pests, and as they got good at it, to compete in events to find and alert to rats in complicated mazes and courses.
 
-While cute, courageous and bold, terriers are a large dog in a small body. They don't just kill small animals on an owner's command, and tend to attack [[other pets|dog attributes#small prey drive]], and can play too rough with small children. Their stocky legs and small body also don't stop them from digging under or jumping over fences to cause more mayhem. Without a job to do, terriers are truly a terror, and probably aren't the best pets.
+While cute, courageous and bold, terriers are a large dog in a small body. They don't just kill small animals on an owner's command, and tend to attack [[other pets|dog attributes#small prey drive]]. Terriers can play too rough with small children and often jump and bite faces. Their stocky legs and small body also don't stop them from digging under or jumping over fences to cause more mayhem. Even terrier breeds usually kept as pets have a stubborn streak, and can be difficult with strangers, vets or groomers. Without a job to do, terriers are truly a terror, and probably aren't the best casual dogs.
 
 Terrier breed dogs use an orange spawn egg.
 
