@@ -24,7 +24,7 @@ Wolves are not [[domestic dogs|breeds]], but can crossbreed with them, or breed 
 
 Breeding wolves requires the player to tame a wolf puppy and wait for it to grow up. Female wolves enter heat immediately upon growing up.
 
-Adult tamed wolves can go into heat and be [[bred|dog breeding]] in the same way as domestic breeds. A breeding between two tamed wolves has a 10% chance of generating a [[domestic breed|breed]], which is decided by the biome the breeding occurs in. This is the only way, other than [[shelter]] chances, to acquire certain high-value breeds like the [[akita]]. 
+Adult tamed wolves can go into heat and be [[bred|dog breeding]] in the same way as domestic breeds. A breeding between two tamed wolves has a 10% chance of generating a [[domestic breed|breeds]], which is decided by the biome the breeding occurs in. This is the only way, other than [[shelter]] chances, to acquire certain high-value breeds like the [[akita]]. 
 
 Crossing a wolf with a domestic dog breed has a chance to generate a random dog in the same [[working group]], which is a good way to obtain new breeds without trading or finding a [[shelter]]. 
 
