@@ -6,6 +6,10 @@ The shelter is a large building made of sandstone, terracotta and clay. It has a
 
 The front of the shelter has two laying dog statues in the front, as well as picture windows into the dog kennels. Entering the shelter building brings the player to the adoption area, and they can then access the kennels through the door to the right. Around the back of the building, there is a small area with a dumpster and compost bins, as well as a quiet garden with memorial markers and flowers. 
 
+### Contents
+
 Shelters always generate with a [[kennel hand|shelter#kennel hand]] villager. In the front kennel area, one dog can generate in each individual kennel. Up to three dogs can spawn. Against the back wall, two cat cages spawn, and contain 1-2 cats each. If the [Simply Cats](https://github.com/Mnesikos/SimplyCats/wiki) mod is installed, the cats that spawn in the shelter will be from the mod instead of vanilla. 
 
 While shelters can generate any dog breed, all dogs that spawn naturally in a shelter will be [[neutered|dog breeding#neutering]]. 
+
+### Kennel hand
