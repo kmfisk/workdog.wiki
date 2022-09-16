@@ -6,7 +6,7 @@ Dogs with albinism are incredibly rare, and only 1% of dogs spawned in or [[born
 
 In real life, albinism is a recessive gene that is directly harmful to dogs. Breeding albino dogs together can cause health issues due to the lack of pigment, including vision and hearing loss. It can also cause joint and connective tissue weakness, as well as sensitive skin and an increased risk of cancer. Albino is considered a [[lethal gene]] in many breeds, and cannot be bred back into itself.
 
-Albino is considered a special variable, and not a [[coat color|dog attributes#coat color]], so albino dogs retain their normal coat color genetics and will pass them on to puppies.
+Albino is considered a special variable, and not a [[coat color|dog attributes#coat color]], so albino dogs retain their normal coat color genetics and will pass them on to puppies. 
 
 All breeds of dog, including [[wild dogs|wild dog]], can generate as albino.
 
@@ -31,7 +31,7 @@ Black dogs can usually be distinguished from dogs with [[melanism|Coat-colors-an
 
 **Melanism** is a rare special coat color caused by an overproduction of dark pigment in a dog's body. Melanistic dogs can usually be differentiated from [[black|Coat-colors-and-patterns#black]] dogs because their eyes, tongue and the bare skin on their ears and belly is always purple or dark black.
 
-Dogs with melanism are incredibly rare, and only 1% of dogs spawned in or [[born|Dog-breeding]] have the mutation. 
+Dogs with melanism are incredibly rare, and only 1% of dogs spawned in or [[born|Dog-breeding]] have the mutation. Unlike [[albino|coat colors and patterns#albino]], hyperpigmentation doesn't have many health drawbacks, and is not considered [[lethal]]. 
 
 Melanistic is considered a special variable, and not a [[coat color|Dog-attributes#coat-color]], so melanistic dogs retain their normal coat color genetics and will pass them on to puppies.
 
