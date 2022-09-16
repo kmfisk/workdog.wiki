@@ -4,7 +4,7 @@
 
 Dogs in **Wander Mode** will aimlessly wander, exploring the space they are left in. This is a good option for dogs left in pens, runs or kennels, or guard dogs who are simply left on a property to deter other players.
 
-Wandering dogs are, like dogs in other modes, able to [[attack|dog attributes#aggression]] other dogs, players and animals, and run off and get lost trying to find prey. They can also cause an [[unwanted litter|dog breeding]] if left with other intact dogs. Players should only let their dogs wander in a safe, familiar space. 
+Wandering dogs are able to [[attack|dog attributes#aggression]] other dogs, players and animals, and run off and get lost chasing mobs. They can also cause an [[unwanted litter|dog breeding]] if left with other intact dogs. Players should only let their dogs wander in a safe, familiar space. 
 
 ### Follow
 
@@ -52,11 +52,11 @@ Dogs bark, whine and growl to communicate with each other, and with the player. 
 
 While all dogs have idle noises, most of their sounds are situational and dynamic. Each dog noise is used to indicate danger, distress, or other cues to the player. 
 
-Players should pay attention and learn the sounds their dogs make, because they often alert to hostile mobs, strange dogs, or when they are hurt or [[in heat|dog breeding#heat and cycles]]. Dogs notice hostile mobs long before players may be able to see or hear them, and a hurt dog means that a player's farms may be under attack by a [[wolf]].
+Players should pay attention and learn the sounds their dogs make, because they often alert to hostile mobs, strange dogs, or when they are hurt or [[in heat|dog breeding#heat and cycles]]. Dogs notice hostile mobs long before players may be able to see or hear them, and a hurt dog means that a player's farm or house may be under attack.
 
-* Each dog has two **idle** noises. This is usually panting, licking, or some other quiet, soothing dog noise.
+* Each dog has two **idle** noises. This is usually panting, licking, or some other quiet noise that can be ignored.
 * Dogs make a **happy bark** when their owner approaches them and gets within 4 blocks. This is a single, short, upbeat bark.
-* Dogs make one of two **warning noises** when they sense a hostile entity. They have two noises: **growling**, which they make on sensing a hostile entity, and **warning bark**, which they make if it gets within 8 blocks of them. [[Hunting|working group#hunting]] and [[Terrier-group|working group#terrier]] dogs also growl when they sense a passive entity to kill.
+* Dogs make one of two **warning noises** when they sense a hostile entity. They have two noises: **growling**, which they make on detecting a hostile entity, and **warning bark**, which they make if it gets within 8 blocks of them. [[Hunting|working group#hunting]] and [[Terrier-group|working group#terrier]] dogs also growl when they sense a passive entity to kill.
 * Dogs make a vicious, chaotic, **attacking** noise when going after another entity. This is usually a mix of barks, snaps and growls.
 * When **hurt**, dogs make short, sharp yelps. Female dogs also occasionally yelp when [[in heat|dog breeding#heat and cycles]].
 
