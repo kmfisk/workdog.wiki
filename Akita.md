@@ -16,7 +16,7 @@ They are able to equip all general dog items: all akitas can wear the [[collar]]
 
 All akita variants are considered [[long coated|Dog-attributes#coat-length]], and are considered [[cold-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in warm and hot biomes.
 
-Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [[dog aggression|Dog-attributes#aggression]], [[small|Dog-attributes#aggression]] and [[large|Dog-attributes#aggression]] prey driven aggression, and [[human aggression|Dog-attributes#aggression]].
+Akitas are a breed with roots in hunting, guarding and dog fighting. They are prone to [[dog aggression|Dog-attributes#aggression]], [[large|Dog-attributes#aggression]] prey aggression, and [[human aggression|Dog-attributes#aggression]].
 
 ### Breed information
 
