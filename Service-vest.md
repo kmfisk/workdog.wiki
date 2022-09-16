@@ -1,8 +1,8 @@
 **Service vests** are a piece of [[dog equipment]]. They take up the [[vest]] slot in the [[dog GUI]]. Like other equipment, service vests require a [[collar]] to be worn first.
 
-All colors of service vest can be worn by all dog [[breeds]], excluding the [[toy]] group.
+All colors of service vest can be worn by all dog [[breeds]], excluding the [[toy]] group. Equipping a service vest on a [[pit bull]] will unlock the [[Emotional support animal]] advancement.
 
-Service vests can be crafted with **x**. The default service vest is white. The first time a player crafts a service vest, they will earn the [["Dress for the job..."]] advancement.
+Service vests can be crafted with **x**. The default service vest is white. 
 
 Unlike [[collars]], [[harnesses]], [[muzzles]], [[saddlebags]] and [[hogvests]], service vests can only be dyed in specific colors. 
 
@@ -18,6 +18,7 @@ Unlike [[collars]], [[harnesses]], [[muzzles]], [[saddlebags]] and [[hogvests]],
 * **Magenta** service vests are pinkish-purple with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a cyan service vest will unlock [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
 * **Orange** service vests are day-glo orange with black straps for high visibility.
 * **Pink** service vests are bright pink with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a pink service vest will unlock [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
+* **Purple** service vests are bright purple with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a purple service vest will unluck [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
 * **Red** service vests are day-glo red with black straps for high visibility.
 * **Yellow** service vests are day-glo yellow with black straps for high visibility.
 * **White** service vests are white with black straps and a red patch on the back. Thy are meant to resemble medical alert service dogs.
