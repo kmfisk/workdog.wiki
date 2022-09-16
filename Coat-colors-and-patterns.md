@@ -4,7 +4,7 @@
 
 Dogs with albinism are incredibly rare, and only 1% of dogs spawned in or [[born|dog breeding]] have the mutation.
 
-In real life, albinism is a recessive gene that is directly harmful to dogs. Breeding albino dogs together can cause health issues due to the lack of pigment, including vision and hearing loss. It can also cause joint and connective tissue weakness, as well as sensitive skin and an increased risk of cancer. Albino is considered a [[lethal gene]] in many breeds, and cannot be bred back into itself.
+In real life, albinism is a recessive gene that is directly harmful to dogs. Breeding albino dogs together can cause health issues due to the lack of pigment, including vision and hearing loss. It can also cause joint and connective tissue weakness, as well as sensitive skin and an increased risk of cancer. Albino is considered a [[lethal gene]], and cannot be bred back into itself.
 
 Albino is considered a special variable, and not a [[coat color|dog attributes#coat color]], so albino dogs retain their normal coat color genetics and will pass them on to puppies. 
 
