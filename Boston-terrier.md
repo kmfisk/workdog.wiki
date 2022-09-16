@@ -36,7 +36,7 @@ Did you know? Boston terriers and French bulldogs are two different breeds. Fren
 
 Boston terriers have 8 standard [[coats|Dog-attributes#coat-color]]. Most Boston terrier coats are a bicolor with white, and the most common is a black and white "tuxedo."
 
-Unlike French bulldogs, unusual coats like [[merle|coat colors and patterns#merle]] and full-body dilutes like [[blue|coat colors and patterns#blue]] and [[chocolate|coat colors and patterns#liver]] are considered faults and are not allowed in registration. Breeders who market these colors as rare or special are deliberately breeding coats that can cause even more health issues from the dog, and should not be supported.
+Unlike French bulldogs, unusual coats like [[merle|coat colors and patterns#merle]] and full-body dilutes like [[blue|coat colors and patterns#blue]] and [[chocolate|coat colors and patterns#liver]] are considered faults and are not allowed in registration. Breeders who advertise these colors as rare, special or unique are risking the health of the dogs by breeding them, and probably aren't prioritizing longer faces or better temperaments.
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] Bostons are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] Bostons are white with red eyes.
 
