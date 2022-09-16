@@ -23,9 +23,29 @@ Black dogs can usually be distinguished from dogs with [[melanism|Coat-colors-an
 
 ### Brindle
 
+**Brindle** is a coat pattern that gives a dog multi-colored vertical stripes. It can come in any color, but brown, blue and tan are common. Brindle is easiest to see on short-coated dogs, but is also seen on long-coated dogs where it is more blended. 
+
+Brindle isn't seen naturally in very many breeds, but its unique appearance makes it a highly desirable color. Dog enthusiasts should be wary of breeders who advertise brindle in dogs who don't usually have it, or who charge more for brindle dogs over others. Brindle, like [[merle|coat colors and patterns#merle]], in dog breeds where it isn't common, can be a sign of irresponsible backyard breeding.
+
+Brindle is seen in several Workdog breeds:
+* Both American and Japanese [[akita]] types have brindle variants. 
+* [[Boston terriers|boston terrier]] have a brown brindle coat.
+* [[Pit bulls|pit bull]] have two brindle coats.
+
 ### Fawn
 
+**Fawn** is a term for a dog with a single-colored coat with a dark face mask. Both parts of the dog can be any color, but the body is usually tan or brown, while the mask is usually a dark brown or black. White paws, bellies, and nose markings are common.
+
+Fawn is usually seen in mastiff-type breeds, and breeds with mastiff heritage. 
+
+Several dog breeds have fawn colors:
+* [[Akitas|akita]] have three fawn variants, with pinto and brindle.
+* The [[pit bull]] has one fawn variant, with a blue mask instead of black.
+
 ### Liver
+**Liver** is a term used to describe usually-black dogs with a brown coat, light nose and gums. It can be combined with other markings, such as [[black and tan|coat colors and patterns#black and tan]]. 
+
+Very few breeds have a fully brown or liver coat naturally. There is mounting evidence that some dogs with liver coats may have eye, joint and connective tissue weakness that may impact their long-term health. If a breeder advertises liver coats in a breed where it's not standard, it is a strong red flag they are inbreeding dogs to produce a "rare" coat instead of focusing on health and temperament.
 
 ### Melanistic
 
@@ -70,7 +90,7 @@ Sable markings are seen on several wild dog species, including [[wolves]]. Dogs 
 
 Sable markings are seen on several breeds:
 * All variants of [[wolf]] have some degree of sable markings.
-* [[Akitas]] have multiple variants with sable. Black overlay akitas (such as Black and Black and white socks) have some of the shoulder cuts, light rear and light neck, while Red and Gold Sesame have a similar pattern.
+* [[Akitas|akita]] have multiple variants with sable. Black overlay akitas (such as Black and Black and white socks) have some of the shoulder cuts, light rear and light neck, while Red and Gold Sesame have a similar pattern.
 * [[German shepherds|german shepherd]] have some sable marking traits on most variants. They also have three specific Sable variants.
 
 ### Saddle
