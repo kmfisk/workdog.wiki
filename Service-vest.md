@@ -1,6 +1,6 @@
 **Service vests** are a piece of [[dog equipment]]. They take up the vest slot in the [[GUI]]. Like other equipment, service vests require a [[collar]] to be worn first.
 
-All colors of service vest can be worn by all dog [[breeds]], excluding the [[working group#toy]] group. Equipping a service vest on a [[pit bull]] will unlock the [["Emotional Support Animal"|Advancements#emotional support animal]] advancement.
+All colors of service vest can be worn by all dog [[breeds]], excluding the [[toy|working group#toy]] group. Equipping a service vest on a [[pit bull]] will unlock the [["Emotional Support Animal"|Advancements#emotional support animal]] advancement.
 
 Service vests can be crafted with **x**. The default service vest is white. 
 
