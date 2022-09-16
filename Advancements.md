@@ -7,15 +7,15 @@ Workdog adds many specific **advancements** for hitting breeding milestones, obt
 
 ### Hunt Like A Hound
 
-"Hunt Like A Hound" is obtained the first time a player's dog kills a [[wild wolf]] This advancement is a reference to the [Prodigy](https://en.wikipedia.org/wiki/The_Prodigy) song, Run With The Wolves. 
+"Hunt Like A Hound" is obtained the first time a player's dog kills a [[wolf]]. This advancement is a reference to the [Prodigy](https://en.wikipedia.org/wiki/The_Prodigy) song, Run With The Wolves. 
 
 ### I Don't Know How He Got Out
 
 "I Don't Know How He Got Out" is obtained the first time a player's dog kills a passive mob. It will not be triggered by the dog killing a hostile entity or other player, or if the dog kills an entity the player targets. This advancement is a joke about irresponsible owners distancing themselves from their dogs after fatal injuries.
 
-### Look At Me, Dad!
+### Emotional support animal
 
-"Look At Me, Dad!" is earned by putting a dog into working mode for the first time. The dog does not need to actually complete any tasks, only enter working mode. 
+"Emotional support animal" can be obtained by equipping a [[service vest]] on a [[pit bull]]. This can be any color of service vest, and any coat or gender of pit bull.
 
 ### Michael Vick?
 
