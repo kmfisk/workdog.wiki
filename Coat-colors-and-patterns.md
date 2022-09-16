@@ -38,10 +38,29 @@ Melanistic is considered a special variable, and not a [[coat color|Dog-attribut
 All breeds of dog, including [[wild dogs|Wild-dog]], can generate as melanistic.
 
 ### Merle
+**Merle** is a term used for small, mixed patches of color on a dog's coat. The gene for merle causes partial dilution of pigments across the body. Dogs with merle sometimes have a pink and black "snow nose" and mixed paw pads and nails. Many dogs with merle also have blue eyes or [[ocular heterochromia|coat colors and patterns#ocular heterochromia]] with one blue and one brown eye. 
 
 In real life, the genes that cause merling are dominant. Dogs with one copy of the merle gene are prone to deafness and to eye issues. When a dog has two copies of the dominant merle gene, it is called a double merle: these dogs are extremely prone to eye and ear deformities, and many are both blind and deaf. Double merle dogs are banned in many breed organizations, so those that exist are often inbred or bred recklessly, causing other health complications. Merle is considered a [[lethal gene]] in many breeds, and cannot be bred back into itself.
 
+Merle can theoretically be found in any breed, but is not common or healthy outside of a select few. Merle generally doesn't show up randomly in new breeds, and instead results from ethically dubious crossing with breeds that already have it. People who breed for off-standard colors in dogs usually don't care about the health or temperament of a dog, so seeing merle outside of breeds where it is in-standard is a red flag.
+
+Merle is seen on just a few breeds:
+* [[Border collies|border collie]] get Red and Blue merle.
+
+### Ocular heterochromia
+
 ### Pinto
+
+**Pinto** is a term used for white dogs with broken areas of color across their bodies. Other terms for this pattern are harlequin, patch, or blanket. Generally, pinto is used to describe patched variants of normally solid-colored dogs, but it can describe any dog with sparse colored patches on white.
+
+Pinto usually describes dogs with markings over less than half of their body, as opposed to white paws, tail tip, and belly. Pinto dogs can be any one color (or multiple) on white, as well as having some [[brindling|coat colors and patterns#brindle]] or [[sable|coat colors and patterns#brindle]]. 
+
+Pinto is seen on several breeds:
+* The American [[akita]] has genes from the Saint Bernard and Boxer, which mean many of them have pinto markings. 
+* [[Border collies|border collie]] are usually white with broken markings on the head, back and tail.
+* [[Boston terriers|boston terrier]] have a Lilac variant with small tan patches.
+* While not called Pinto, the [[Jack Russell terrier]]'s coats are mostly broken brown and white. 
+* [[Pit bull]] dogs have a pinto variant for every color.
 
 ### Sable
 
