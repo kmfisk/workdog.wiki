@@ -64,7 +64,23 @@ Pinto is seen on several breeds:
 
 ### Sable
 
+**Sable** is a term for soft, blended, ticked markings in a distinct pattern on a dog. Sable markings usually have distinct "cuts" around the shoulders, neck and rump, with a light neck, belly, paws and thighs. The darkest parts of a sable dog are the head, tail and shoulderblades, which have dark outer guard hairs.
+
+Sable markings are seen on several wild dog species, including [[wolves]]. Dogs with sable markings are often described as wolf-like, and very sought-after for this reason. Some breeders and enthusiasts even call the pattern "wolf sable." 
+
+Sable markings are seen on several breeds:
+* All variants of [[wolf]] have some degree of sable markings.
+* [[Akitas]] have multiple variants with sable. Black overlay akitas (such as Black and Black and white socks) have some of the shoulder cuts, light rear and light neck, while Red and Gold Sesame have a similar pattern.
+* [[German shepherds|german shepherd]] have some sable marking traits on most variants. They also have three specific Sable variants.
+
 ### Saddle
+
+**Saddle** is a distinct marking seen on some breeds of dog. A saddle is a large black or brown patch covering from a dog's shoulders down to its tail, though it can go further or be shorter. A saddle may be combined with a mask on the head.
+
+Saddles are often seen on hound dogs, as well as German shepherds. Mixed breed dogs with saddle markings don't always have one of these breeds, but it's a likely possibility.
+
+Saddle markings are seen on several breeds:
+* [[German shepherd]] dogs are the best example of saddle markings, and their most iconic coats have them.
 
 ### Tan
 
