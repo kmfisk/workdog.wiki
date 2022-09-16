@@ -15,7 +15,7 @@ Workdog adds many specific **advancements** for hitting breeding milestones, obt
 
 ### Emotional support animal
 
-"Emotional support animal" can be obtained by equipping a [[service vest]] on a [[pit bull]]. This can be any color of service vest, and any coat or gender of pit bull.
+"Emotional support animal" can be obtained by equipping a [[service vest]] on a [[pit bull]]. This can be any color of service vest, and any coat or gender of pit bull. This advancement is a reference to pet owners falsely claiming that untrained, anxious, aggressive dogs are allowed in public spaces by abusing disability accommodations. 
 
 ### Michael Vick?
 
