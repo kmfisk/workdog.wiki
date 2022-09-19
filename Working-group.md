@@ -9,7 +9,7 @@ As of Workdog 1.0, there are eight working groups, though not all are currently 
 
 Using dogs to herd takes advantage of herbivorous animals' instinctive fear of predators, and can help to move them without having to hit them, kick them, or strike them with a weapon. Unlike media portrayals, herding dogs don't hang out with farm animals all day: instead, being strange and scary to the animals around them is vital to their job. If cows or sheep get too used to the dog, then a threatening stare or bite won't be able to spook them into motion. [[Livestock guardian|working group#livestock guardian]] dogs are better companions for farm animals, and will stay and protect them, rain or shine.
 
-Herding dogs are usually extremely intelligent with great problem solving skills, and tend to be small-to-medium sized. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive. Without something to do and somewhere to run, many herding breeds get nippy, anxious and destructive.
+Herding dogs are extremely intelligent with great problem solving skills, and both learn and respond to human commands very quickly. They need to be fast-moving, and tend to be small-to-medium sized. Some herding dogs have short, stubby legs to avoid being kicked by cattle, and some traditionally have docked tails for the same reason. They are generally social with other dogs and by nature have to be gentle around other animals. However, they can make difficult pets because of their high energy and work drive. Without something to do and somewhere to run, many herding breeds get nippy, anxious and destructive.
 
 Herding dog breeds use a green spawn egg.
 
