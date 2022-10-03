@@ -40,6 +40,8 @@ Unlike French bulldogs, unusual coats like [[merle|coat colors and patterns#merl
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] Bostons are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] Bostons are white with red eyes.
 
+The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
+
 <table style="table-layout:fixed;">
   <tr>
     <th colspan="2" width="25%">Coat name</th>
