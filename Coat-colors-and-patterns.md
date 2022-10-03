@@ -136,8 +136,6 @@ Saddles are often seen on hound dogs, as well as German shepherds. Mixed breed d
 Saddle markings are seen on several breeds:
 * [[German shepherd]] dogs are the best example of saddle markings, and their most iconic coats have them.
 
-### Tan
-
 ### White
 
 **White** is a term used for dogs that primarily lack pigment across their bodies. White dogs can have black or liver colored noses, lighter colored gums, and sometimes have dark spots on their mouth, nose, belly or paws.
