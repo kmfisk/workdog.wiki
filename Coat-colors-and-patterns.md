@@ -1,3 +1,5 @@
+The Working Dogs mod does not aim to simulate realistic dog genetics, but has some features to simulate the consequences of inbreeding and the breeding of off-standard dogs. It also does not use official names for colors or patterns as dictated by breed organizations, in order to make arrogant annoying dog nerds on the internet as angry as possible.
+
 ### Albino
 
 **Albinism** is a rare special coat color caused by an absence of pigment in a dog. Albino dogs can usually be differentiated from [[white|coat colors and patterns#white]] dogs because their eyes are always pale blue or bright red. White dogs may also have dark spots on their nose or belly, while albino dogs will not.
@@ -13,13 +15,30 @@ All breeds of dog, including [[wild dogs|wild dog]], can generate as albino.
 ### Black
 **Black** describes dogs with a mostly, or completely, dark colored coat. 
 
-All dog [[breeds]] have a black variant, even if it is considered a fault or illegal for the breed.
+All dog [[breeds]] have a black variant, even if it is considered a fault or illegal for the breed. Not all breeds carry black, however, so it is a rare occurrence either by finding a stray, using a spawn egg, or by extremely rare mutations.  
 
 Black dogs can usually be distinguished from dogs with [[melanism|Coat-colors-and-patterns#melanistic]]: they often have white markings, light eyes, or a pink belly or paws, which melanistic dogs cannot. The easiest way to tell them apart is black dogs' pink tongues.
 
 ### Black and tan
 
+**Black and tan** is a marking pattern seen on some dogs. It gives a black-colored dog tan markings on its muzzle, throat, belly and paws, as well as distinct pectoral patches and eyebrows. Black and tan is sometimes called "points," and doesn't always have to be a black base with tan markings: it can occur on liver or blue dogs, and the points on a black dog can also be dark brown or white.
+
+Black and tan is a common pattern in several breeds, especially in pastoral breeds and pinschers. Unfortunately, because of dangerous dog stigma, many dogs with this coat pattern are considered scary or inherently aggressive, which is not always the case. Many breeds have different variants with lighter or darker point markings. 
+
+Black and tan is seen in several workdog breeds:
+*[[Jack russell terriers|jack russell terrier] have a black and tan variant.
+*[[German shepherd]] dogs have black and tan as a marking option, which is possible in red, tan and silver colors on a black base.
+
 ### Blue
+**Blue** is a term used for a cool gray coloration on a dog. Blue is usually a result of a diluted black coat, meaning that some of the darker pigments on the dog don't show up. Because it results from a modification of black coats, it can be combined with other colors and patterns, such as white points, or [[brindle|coat colors and patterns#brindle]]. Blue dogs usually have a light gray nose and paler gums and paws.
+
+Blue is common in some breeds, but is a novelty coat that results from inbreeding for a recessive trait in many others. While healthy dogs like [[pit bulls|pit bull]] and [[border collies|border collie]] are often seen with blue markings, blue is not a natural color in others such as [[German shepherds]]. 
+
+Dogs with blue coats may be prone to health issues, especially if they are deliberately inbred. Breeders who market blue dogs as a rare, special novelty should be scrutinized heavily, since they may not be considering the dog's health and temperament over a rare coat. 
+
+Several workdog breeds have a blue, or partially blue, coat variant:
+* [[Border collies|border collie]] are allowed in blue coats, as well as blue [[merle|coat colors and patterns#blue merle]].
+* [[Boston terriers|boston terrier]] can come in a blue [[pinto|coat colors and patterns#pinto]], but solid blue is not allowed.
 
 ### Brindle
 
@@ -39,7 +58,7 @@ Brindle is seen in several Workdog breeds:
 Fawn is usually seen in mastiff-type breeds, and breeds with mastiff heritage. 
 
 Several dog breeds have fawn colors:
-* [[Akitas|akita]] have three fawn variants, with pinto and brindle.
+* [[Akitas|akita]] have three fawn variants, with pinto and brindle as well as solid.
 * The [[pit bull]] has one fawn variant, with a blue mask instead of black.
 
 ### Liver
@@ -68,6 +87,15 @@ Merle is seen on just a few breeds:
 * [[Border collies|border collie]] get Red and Blue merle.
 
 ### Ocular heterochromia
+**Ocular heterochromia** is a quirk in some dogs. Sometimes called "odd eyes," heterochromia gives a dog two different colored eyes. This is usually one blue and one brown eye, but can also partially affect each eye: a dog can have brown spots in a blue eye, or one solid brown eye with a half blue one.
+
+In most breeds, ocular heterochromia is considered a fault, but it is allowed in other breeds. It is very common with [[merled|coat colors and patterns#merle]] dogs, as well as in specific working breeds where it is common without health effects. Dog breeds with a long history of non-standardized work breeding, such as [[border collies|border collie]], huskies and Catahoula leopard dogs, are known for heterochromia.
+
+Because the genes that cause ocular heterochromia affect the eyes, dogs with it may be prone to congenital blindness, as well as ear issues - especially in [[merle|coat colors and patterns#merle]] . It may not be an immediate health issue, but owners should be aware that it may cause problems. 
+
+Several workdog breeds have variants with odd eyes:
+* [[Border collies|border collie]] are not only known for ocular heterochromia, but it is allowed by most breeding organizations.
+* [[Pit bull]] dogs occasionally have odd-eyes: the brown pinto variant has one brown, and one blue.
 
 ### Pinto
 
@@ -76,10 +104,10 @@ Merle is seen on just a few breeds:
 Pinto usually describes dogs with markings over less than half of their body, as opposed to white paws, tail tip, and belly. Pinto dogs can be any one color (or multiple) on white, as well as having some [[brindling|coat colors and patterns#brindle]] or [[sable|coat colors and patterns#brindle]]. 
 
 Pinto is seen on several breeds:
-* The American [[akita]] has genes from the Saint Bernard and Boxer, which mean many of them have pinto markings. 
+* The American [[akita]] has genes from the Saint Bernard and boxer, which mean many of them have pinto markings. 
 * [[Border collies|border collie]] are usually white with broken markings on the head, back and tail.
 * [[Boston terriers|boston terrier]] have a Lilac variant with small tan patches.
-* While not called Pinto, the [[Jack Russell terrier]]'s coats are mostly broken brown and white. 
+* While not called Pinto, the [[jack Russell terrier]]'s coats are mostly broken brown and white. 
 * [[Pit bull]] dogs have a pinto variant for every color.
 
 ### Sable
