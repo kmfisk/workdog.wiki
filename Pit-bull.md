@@ -44,6 +44,8 @@ Coat color in pit bulls is often used to argue they are a mix of other breeds, a
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] pit bulls are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] pit bulls are white with red eyes. 
 
+
+
 <table style="table-layout:fixed;">
   <tr>
     <th colspan="2" width="25%">Coat name</th>
