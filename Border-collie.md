@@ -42,6 +42,8 @@ Border collies are one of the few breeds where [[merle|coat colors and patterns#
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] border collies are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] border collies are white with blue eyes.
 
+The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
+
 <table style="table-layout:fixed;">
   <tr>
     <th colspan="2" width="25%">Coat name</th>
