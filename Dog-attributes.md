@@ -45,13 +45,13 @@ Instances of dogs attacking other entities can be stopped by housing them separa
 
 **Coat length** is a per-dog variable. It cannot be changed, and even [[trimmable]] breeds retain their coat length value after being cut.
 
-Some breeds have a variable coat length, which is influenced by their parents' [[genetics|dog breeding#coat color and length genetics]]. Breeds such as the [[akita]] and [[Boston terrier]] that do not have variable coats still have a coat length value, which can influence their offspring during [[cross breeding|dog breeding#cross breeding]]
+Some breeds have a variable coat length, which is influenced by their parents' [[genetics|dog breeding#coat color and length genetics]]. Breeds such as the [[akita]] and [[Boston terrier]] that do not have variable coats still have a coat length value, which can influence their offspring during [[cross breeding|dog breeding#cross breeding]].
 
-Long-coated dogs have thick, long fur, or dense double coats. Most long-coated dogs are [[cold-weather|dog attributes#heat tolerance]] or temperate-weather dogs, and get debuffs in warm or hot places. It is common for long-coated dogs in variant breeds to have cheek tufts, long belly fur, long tail fur or even beards or longer eyebrows.
+Long-coated dogs have thick, long fur, or dense double coats. Most long-coated dogs are [[cold-weather|dog attributes#heat tolerance]] or temperate-weather dogs, and get debuffs in warm or hot places. It is common for long-coated dogs in variant breeds to have cheek tufts, long belly fur, long tail fur or even beards or long eyebrows.
 
 Short-coated dogs have sleek, smooth appearances, and are usually single-coated in real life. Short-coated dogs can have a variety of [[heat tolerances|dog attributes#heat tolerance]] but most short-haired dogs usually get [[climate debuffs|dog attributes#climate debuffs]] in extreme cold. Extremely short-haired dogs are [[hot climate|dog attributes#heat tolerance]] only, and struggle in temperate weather.
 
-While coat length has a large aesthetic difference, players should be careful to consider the working conditions of a future dog before deciding on an ideal coat. 
+While coat length has an aesthetic aspect, players should be careful to consider the working conditions of a future dog before deciding on an ideal coat. 
 
 ## Heat tolerance
 
@@ -59,7 +59,9 @@ While coat length has a large aesthetic difference, players should be careful to
 
 Heat tolerance is sometimes dependent on [[coat length|dog attributes#coat length]], and one breed can have two different heat tolerances depending on its coat. Not all short coated dogs are hot-weather dogs, and not all long-coated dogs are cold-weather, however.
 
-A dog's heat tolerance is usually described as hot-weather, temperate-weather or cold-weather. Hot-weather dogs are at their best in desert, jungle and savanna biomes. Cold-weather dogs function best in cool and cold climates, such as taiga, mountain and ice plains biomes. Temperate-weather dogs are a good medium, and excel in moderate climates: when they incur debuffs from hot or cold weather, their stat drop is also not as severe as hot-weather or cold-weather dogs.
+A dog's heat tolerance is usually described as hot-weather, temperate-weather or cold-weather. Hot-weather dogs are at their best in desert, jungle and savanna biomes. Cold-weather dogs function best in cool and cold climates, such as taiga, mountain and ice plains biomes. 
+
+Temperate-weather dogs are a good medium, and excel in moderate climates: when they incur debuffs from hot or cold weather, their stat drop is also not as severe as hot-weather or cold-weather dogs.
 
 ### Climate debuffs
 
