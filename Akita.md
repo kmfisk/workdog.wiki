@@ -41,6 +41,8 @@ Because they have a breed foundation in [[German shepherds|German-shepherd]], Sa
 Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [[white]], [[brindle]] or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] akitas are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] akitas are white with red eyes. 
+
+The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
  
 
 <table style="table-layout:fixed;">
