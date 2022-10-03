@@ -32,3 +32,11 @@ Did you know? Only two German shepherds have ever won Best In Show at Westminste
 
 ### Coats
 
+German shepherds have 11 standard [[coats|Dog-attributes#coat-color]]. All coat types come in [[long and short haired|dog attributes#coat length]] variants, for a total of 22 regular coats.
+
+Standard German shepherds come in three base colors: red, gold and silver. They can have several different marking patterns in these colors, and still be considered legal by breed standard. They can come in [[sable|coat colors and patterns#sable]], [[black and tan points|coat colors and patterns#black and tan]], and others. German shepherds, along with beagles, are the most recognizable dog with the [[saddle|coat colors and patterns]] marking. Black German shepherds are also a possible, healthy coat color, while [[white|coat colors and patterns#white]] is no longer considered valid and is instead its own breed.
+
+Long-coated German shepherds are not common, especially in working dogs, and while they're permitted in many clubs, breeders that mostly have them may be neglecting more important health and temperament issues in favor of the longer hair. [[Liver|coat colors and patterns#liver]], [[panda|coat colors and patterns#pinto]] and [[blue|coat colors and patterns#blue]] are not natural colors in the breed and are fad colors that result from inbreeding.
+
+[[Melanistic|coat colors and patterns#melanistic]] German shepherds are black with a blue tongue and dark eyes. [[Albino|coat colors and patterns#albino]] shepherds are all white with a pale pink nose and red eyes.
+
