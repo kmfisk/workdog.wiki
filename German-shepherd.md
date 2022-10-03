@@ -40,3 +40,65 @@ Long-coated German shepherds are not common, especially in working dogs, and whi
 
 [[Melanistic|coat colors and patterns#melanistic]] German shepherds are black with a blue tongue and dark eyes. [[Albino|coat colors and patterns#albino]] shepherds are all white with a pale pink nose and red eyes.
 
+<table style="table-layout:fixed;">
+  <tr>
+    <th colspan="2" width="25%">Coat name</th>
+    <th colspan="2" width="50%">Carried coats</th>
+    <th colspan="2" width="25%">Notes</th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (0) Black </th>
+    <th colspan="2" width="50%"> Black and red, red sable </th>
+    <th colspan="2" width="25%"> All-black dog with pink ears and dark brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (1) Black and red </th>
+    <th colspan="2" width="50%"> Red sable, black and tan </th>
+    <th colspan="2" width="25%"> Black dog with red points on face, chest, paws, belly and rump, with yellow eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (2) Black and silver </th>
+    <th colspan="2" width="50%"> Silver sable, black and red </th>
+    <th colspan="2" width="25%"> Black dog with silver points on face, chest, paws, belly and rump, with dark brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (3) Black and tan </th>
+    <th colspan="2" width="50%"> Tan sable, black and silver </th>
+    <th colspan="2" width="25%"> Black dog with tan points on face, chest, paws, belly and rump, with light brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (4) Red sable </th>
+    <th colspan="2" width="50%"> Red saddleback, tan saddleback </th>
+    <th colspan="2" width="25%"> Black dog with soft, ticked red and tan "wolf sable" markings and green eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (5) Red saddleback </th>
+    <th colspan="2" width="50%"> Black and red, tan saddleback </th>
+    <th colspan="2" width="25%"> Rusty red dog with tan belly, black mask and saddle, with brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (6) Silver sable </th>
+    <th colspan="2" width="50%"> Tan saddleback, silver saddleback </th>
+    <th colspan="2" width="25%"> Black dog with soft, ticked white "wolf sable" markings and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (7) Silver saddleback </th>
+    <th colspan="2" width="50%"> Black and silver, tan saddleback </th>
+    <th colspan="2" width="25%"> Light gray dog with black mask and saddle, with golden brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (8) Tan sable </th>
+    <th colspan="2" width="50%"> Tan saddleback, silver saddleback </th>
+    <th colspan="2" width="25%"> Sandy brown dog with soft, ticked black and gray "wolf sable" markings and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (9) Tan saddleback </th>
+    <th colspan="2" width="50%"> Black and tan, red saddleback </th>
+    <th colspan="2" width="25%"> The classic German shepherd look: a tan dog with a light cream-colored belly and paws, dark mask and saddle, with brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (10) White </th>
+    <th colspan="2" width="50%"> None (white) </th>
+    <th colspan="2" width="25%"> Fully white dog with dark nose and brown eyes. Lethal variant. </th>
+  </tr>
+</table>
