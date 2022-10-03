@@ -23,10 +23,11 @@ Aggression is not implemented as of Workdog 1.0, but is planned for a future upd
 
 **Dog aggression** is common in [[hunting|Working-group#hunting]], [[protection|working-group#personal-protection]] and [[guardian|working-group#livestock-guardian]] breeds. Dog-aggressive dogs will potentially attack and kill other dogs if left in an unsafe situation. 
 * If within 8 blocks of a female dog in [[heat|Dog-breeding#heat-and-cycles]], male dogs will attempt to fight and kill other male dogs.
+* Pregnant female dogs will attempt to fight other intact female dogs that get within 2 blocks of them.
 * Female dogs will attempt to fight and kill other dogs that get within 4 blocks of their puppies.
 * Intact dogs of [[either sex|Dog-attributes#sex]] display alert behavior towards other [[intact dogs|Dog-breeding#neutering]], but will not attack them. 
 
-Many, but not all, risks of dog aggression can be circumvented by [[neutering|Dog-breeding#neutering]] dogs the player does not plan to breed. 
+Many, but not all, risks of dog aggression can be circumvented by [[neutering|Dog-breeding#neutering]] dogs the player does not plan to breed. Players can also prevent deaths by dog aggression by separating dogs that must stay intact with solid blocks and fences. They should also remove dogs that are in heat, pregnant or nursing puppies from common spaces.
 
 ### Human aggression
 
@@ -36,7 +37,7 @@ Many, but not all, risks of dog aggression can be circumvented by [[neutering|Do
 * [[Guardian|working-group#livestock-guardian]] breed dogs in working mode will target and attack weapon-wielding players in their "hostile" range.
 * Dogs will attack humanoid hostile mobs (zombies, zombie villagers, skeletons, wither skeletons, husks, drowned) without a player prompt in Wander or Work Mode.
 
-Instances of dogs attacking other entities can be stopped by housing them separately or using a [[muzzle]]: however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so prevention may be the best option.
+Instances of dogs attacking other entities can be stopped by housing them separately or using a [[muzzle]]: however, muzzled dogs cannot defend themselves if attacked by another dog or entity, so separating aggressive dogs from other players or only stationing them where they are needed to attack intruders is the smartest choice.
 
 ## Coat color
 
