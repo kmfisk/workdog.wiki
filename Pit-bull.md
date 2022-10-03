@@ -121,7 +121,7 @@ Coat color in pit bulls is often used to argue they are a mix of other breeds, a
     <th colspan="2" width="25%"> White dog with heavy red patches, liver nose, and brown eyes.. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (20) White </th>
+    <th colspan="2" width="25%"> (14) White </th>
     <th colspan="2" width="50%"> None (white) </th>
     <th colspan="2" width="25%"> Fully white dog with pale pink nose, brown muzzle spots, and brown eyes. Lethal variant. </th>
   </tr>
