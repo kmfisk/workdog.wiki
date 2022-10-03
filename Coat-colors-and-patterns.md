@@ -1,4 +1,10 @@
+All dogs in Working Dogs come in multiple coat colors. This page is a guide to some of the common colors, patterns and terms used.
+
+Coat color in dogs, unlike [[coat length|dog attributes#coat length]], is purely aesthetic. Behavior, working group and aggression is dictated by breed, not the color of a dog's fur, and all dogs are equally capable of doing their job as long as they are bred well. However, some dog coats are considered [[lethal variants]], and need to be bred carefully in order to avoid stillborn pups.
+
 The Working Dogs mod does not aim to simulate realistic dog genetics, but has some features to simulate the consequences of inbreeding and the breeding of off-standard dogs. It also does not use official names for colors or patterns as dictated by breed organizations, in order to make arrogant annoying dog nerds on the internet as angry as possible.
+
+Some coats in Working Dogs are based on the pets, current and past, of staff members and supporters. Each reference is listed on the individual [[breed|breeds]] page.
 
 ### Albino
 
@@ -32,7 +38,7 @@ Black and tan is seen in several workdog breeds:
 ### Blue
 **Blue** is a term used for a cool gray coloration on a dog. Blue is usually a result of a diluted black coat, meaning that some of the darker pigments on the dog don't show up. Because it results from a modification of black coats, it can be combined with other colors and patterns, such as white points, or [[brindle|coat colors and patterns#brindle]]. Blue dogs usually have a light gray nose and paler gums and paws.
 
-Blue is common in some breeds, but is a novelty coat that results from inbreeding for a recessive trait in many others. While healthy dogs like [[pit bulls|pit bull]] and [[border collies|border collie]] are often seen with blue markings, blue is not a natural color in others such as [[German shepherds]]. 
+Blue is common in some breeds, but is a novelty coat that results from inbreeding for a recessive trait in many others. While healthy dogs like [[pit bulls|pit bull]] and [[border collies|border collie]] are often seen with blue markings, blue is not a natural color in others such as [[German shepherds|german shepherd]]. 
 
 Dogs with blue coats may be prone to health issues, especially if they are deliberately inbred. Breeders who market blue dogs as a rare, special novelty should be scrutinized heavily, since they may not be considering the dog's health and temperament over a rare coat. 
 
