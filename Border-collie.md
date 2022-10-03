@@ -44,56 +44,81 @@ Border collies are one of the few breeds where [[merle|coat colors and patterns#
 
 The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
 
-<table style="table-layout:fixed;">
-  <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
-  </tr>
+</tr>
   <tr>
     <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black and tan </th>
-    <th colspan="2" width="25%"> Solid black dog with brown eyes. </th>
+    <th colspan="2" width="50%"> Black heavy, black tri </th>
+    <th colspan="2" width="25%"> Black dog with white chest patch and brown eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black and tan </th>
-    <th colspan="2" width="50%"> Black, heavy tri </th>
-    <th colspan="2" width="25%"> Black dog with tan pointed markings and dark brown eyes. </th>
+    <th colspan="2" width="25%"> (1) Black skim </th>
+    <th colspan="2" width="50%"> White, black light </th>
+    <th colspan="2" width="25%"> White base with sparse black markings on head and rear, with brown eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Brown ears </th>
-    <th colspan="2" width="50%"> Brown face, brown saddle </th>
-    <th colspan="2" width="25%"> White base with brown ears, rump, eyebrows and half mask, with dark brown eyes. </th>
+    <th colspan="2" width="25%"> (2) Black light </th>
+    <th colspan="2" width="50%"> Black skim, blue skim </th>
+    <th colspan="2" width="25%"> White base with black blanket over body, black head, and brown eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Brown face </th>
-    <th colspan="2" width="50%"> Brown ears, light tri </th>
-    <th colspan="2" width="25%"> White base with brown face and tail, white nose snip, and yellow eyes. </th>
+    <th colspan="2" width="25%"> (3) Black heavy </th>
+    <th colspan="2" width="50%"> Black, black tri </th>
+    <th colspan="2" width="25%"> White base with black markings over most of body, black mask and brown eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Brown saddle </th>
-    <th colspan="2" width="50%"> Heavy tri, light tri </th>
-    <th colspan="2" width="25%"> White dog with pale brown face, tail and back saddle marking, with brown eyes. </th>
+    <th colspan="2" width="25%"> (4) Black tri </th>
+    <th colspan="2" width="50%"> Black heavy, blue merle </th>
+    <th colspan="2" width="25%"> Black base with white points, nose stripe and tan accents. Long hair has brown eyes, while short has blue. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Heavy tri </th>
-    <th colspan="2" width="50%"> Black and tan, light tri </th>
-    <th colspan="2" width="25%"> White base with black and tan saddle over most of body, neck and head, with brown eyes. </th>
+    <th colspan="2" width="25%"> (5) Blue skim </th>
+    <th colspan="2" width="50%"> White, blue light </th>
+    <th colspan="2" width="25%"> White base with sparse blue patches on side of face, rump and shoulder, with dark blue eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Mid tri </th>
-    <th colspan="2" width="50%"> Heavy tri, light tri </th>
-    <th colspan="2" width="25%"> White base with black and golden brown markings over head, back and rump with brown eyes. </th>
+    <th colspan="2" width="25%"> (6) Blue light </th>
+    <th colspan="2" width="50%"> Blue skim, chocolate light </th>
+    <th colspan="2" width="25%"> White base with moderate blue patching over body and face, with blue eyes. </th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Light tri </th>
-    <th colspan="2" width="50%"> White, heavy tri </th>
-    <th colspan="2" width="25%"> White base black and tan mask, and small patch on back with brown eyes. </th>
+    <th colspan="2" width="25%"> (7) Blue heavy </th>
+    <th colspan="2" width="50%"> Blue merle, black heavy </th>
+    <th colspan="2" width="25%"> White base with blue blanket over body, blue face mask, and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (8) Blue merle </th>
+    <th colspan="2" width="50%"> Blue heavy, red merle </th>
+    <th colspan="2" width="25%"> Blue base with black and tan merled markings, brown eyes. Lethal variant. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (9) Chocolate skim </th>
+    <th colspan="2" width="50%"> White, chocolate light </th>
+    <th colspan="2" width="25%"> White base with small brown patches on face and tail, with liver nose and gold eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (10) Chocolate light </th>
+    <th colspan="2" width="50%"> Chocolate skim, tan </th>
+    <th colspan="2" width="25%"> White base with brown saddle and mask, with liver nose and brown eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (11) Chocolate heavy </th>
+    <th colspan="2" width="50%"> Red merle, blue heavy </th>
+    <th colspan="2" width="25%"> White base with brown marking over most of body, neck and head, with liver nose and green eyes. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (12) Red merle </th>
+    <th colspan="2" width="50%"> Chocolate heavy, tan </th>
+    <th colspan="2" width="25%"> Tan base with brown and cream merled markings, liver nose and green eyes. Lethal variant. </th>
+  </tr>
+  <tr>
+    <th colspan="2" width="25%"> (13) Tan </th>
+    <th colspan="2" width="50%"> White, red merle </th>
+    <th colspan="2" width="25%"> White base with tan blanket, half mask, liver nose and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (14) White </th>
     <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> All-white dog with brown eyes. Lethal variant. </th>
+    <th colspan="2" width="25%"> All-white dog with blue-brown ocular heterochromia. Lethal variant. </th>
   </tr>
   <tr>
 </table>
