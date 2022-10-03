@@ -120,7 +120,7 @@ Pinto is seen on several breeds:
 
 **Sable** is a term for soft, blended, ticked markings in a distinct pattern on a dog. Sable markings usually have distinct "cuts" around the shoulders, neck and rump, with a light neck, belly, paws and thighs. The darkest parts of a sable dog are the head, tail and shoulderblades, which have dark outer guard hairs.
 
-Sable markings are seen on several wild dog species, including [[wolves]]. Dogs with sable markings are often described as wolf-like, and very sought-after for this reason. Some breeders and enthusiasts even call the pattern "wolf sable." 
+Sable markings are seen on several wild dog species, including [[wolves|wolf]]. Dogs with sable markings are often described as wolf-like, and very sought-after for this reason. Some breeders and enthusiasts even call the pattern "wolf sable." 
 
 Sable markings are seen on several breeds:
 * All variants of [[wolf]] have some degree of sable markings.
