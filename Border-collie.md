@@ -44,7 +44,12 @@ Border collies are one of the few breeds where [[merle|coat colors and patterns#
 
 The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
 
-</tr>
+<table style="table-layout:fixed;">
+  <tr>
+    <th colspan="2" width="25%">Coat name</th>
+    <th colspan="2" width="50%">Carried coats</th>
+    <th colspan="2" width="25%">Notes</th>
+  </tr>
   <tr>
     <th colspan="2" width="25%"> (0) Black </th>
     <th colspan="2" width="50%"> Black heavy, black tri </th>
