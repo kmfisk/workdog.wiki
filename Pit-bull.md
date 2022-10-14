@@ -105,22 +105,22 @@ Coat color in pit bulls is often used to argue they are a mix of other breeds, a
   <tr>
     <th colspan="2" width="25%"> (10) Light blue </th>
     <th colspan="2" width="50%"> Dark blue, blue pinto </th>
-    <th colspan="2" width="25%"> Pale blue dog with white chest, paws, belly, with liver nose and green eyes. </th>
+    <th colspan="2" width="25%"> Pale blue dog with white chest, paws, belly, with liver nose and green eyes. Lethal variant. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (11) Light brown </th>
     <th colspan="2" width="50%"> Dark brown, brown pinto </th>
-    <th colspan="2" width="25%"> Light brown dog with white face, neck, paws and belly with liver nose and brown eyes. </th>
+    <th colspan="2" width="25%"> Light brown dog with white face, neck, paws and belly with liver nose and brown eyes. Lethal variant. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (12) Light red </th>
     <th colspan="2" width="50%"> Fawn, dark red </th>
-    <th colspan="2" width="25%"> Pale red dog with white chest patch, liver nose and brown eyes. Base on Mnesikos's dog Duke. </th>
+    <th colspan="2" width="25%"> Pale red dog with white chest patch, liver nose and brown eyes. Base on Mnesikos's dog Duke. Lethal variant. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (13) Red pinto </th>
     <th colspan="2" width="50%"> Dark red, white </th>
-    <th colspan="2" width="25%"> White dog with heavy red patches, liver nose, and brown eyes.. </th>
+    <th colspan="2" width="25%"> White dog with heavy red patches, liver nose, and brown eyes. </th>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (14) White </th>
