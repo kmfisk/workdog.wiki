@@ -4,6 +4,20 @@ Working group is decided per-[[breed|breeds]], and cannot be changed by crossbre
 
 As of Workdog 1.0, there are eight working groups, though not all are currently used.
 
+## Baying
+**Bay dogs** are bred to help humans find and track things. Whether they're hound dogs sniffing out the trail of an escaped criminal, or a pointer showing a hunter exactly where to shoot, these dogs lend their senses to their trainers to track down and complete a task.
+
+A bay dog's job is to indicate the presence of a target, either by barking (or howling, with a distinct noise called "baying" used to name the work type), pointing, or by performing a trained behavior, like sitting or laying down. Unlike [[Hunting|working group#hunting]] dogs, bay dogs are not used to kill prey. In fact, for several breeds, allowing a dog to kill quarry is considered a fault of the trainer, and may be penalized in competitions. When they aren't on a backwoods trail, many bay breeds are also used in law enforcement, to find missing people and to sniff for chemical residues from bombs or arson.
+
+Bay dogs are extremely intelligent, but can be independent and strong-willed. They always have very strong instincts, and not even the best trainer can get rid of their instinct to follow a trail and chase down something interesting. While their job is to show, not kill, some of them may go after [[small pets|dog attributes#aggression]], or even take off after much [[bigger animals|dog attributes#aggression]]. 
+
+### Working behavior
+Bay dogs are a work in progress, and currently, none of their behavior is known or functional.
+
+Bay group dogs use a red-orange spawn egg.
+
+As of version 1.0, the bay group goes unused by any dogs.
+
 ## Herding
 **Herding dogs** are bred to help farmers move and control livestock. Whether it's by staring and intimidating flighty animals such as sheep to run in a certain direction, or harassing and biting at the heels of stubborn stock like cattle or pigs, they are meant to reduce stress and risk on both the animals and the people involved in caring for them.
 
@@ -25,7 +39,7 @@ The player can use this ability, in combination with the [[Come|dog behavior#com
 Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) that run from the player do not fear herding dogs, so using them can also be a hassle-free way to move flighty animals. 
 
 ## Hunting
-**Hunting dogs** are one of the oldest, most ubiquitous types of working dog. Dogs have stronger senses, sharper teeth and faster feet than people, and they are an incredible asset in catching very strong or very fast prey. There are several subtypes of hunting dog with different behavior: bay dogs, which find and make sounds to alert a hunter to prey, catch dogs, who hold it down for dispatch, and pointers and setters, who find hiding animals and show the hunter exactly where they are. In Working Dogs, these are all condensed into the Hunting type.
+**Hunting dogs** are one of the oldest, most ubiquitous types of working dog. Dogs have stronger senses, sharper teeth and faster feet than people, and they are an incredible asset in catching very strong or very fast prey. There are several subtypes of hunting dog with different behavior: only catch dogs are grouped under "hunting" in working dogs, and hounds and pointers are considered [[bay group|working group#baying]].
 
 Using dogs for hunting has several advantages. They can find a prey animal faster than most people can, and if a hunter misses a shot, they can track down a bleeding animal to ensure it is dispatched humanely instead of bleeding out. Using catch dogs for extremely large, tough animals like boar and bear guarantees that the hunter can get close and get a fatal strike, reducing stress and suffering on the animal. Using dogs to hunt smaller game is also considerably more humane, since they kill rodents and rabbits by instantly breaking the neck, instead of a gunshot or arrow which may cause a prolonged death if misplaced. Good hunting dogs also give up the chase when the game is over, and pose no bite risk to a hunter handling their catch.
 
