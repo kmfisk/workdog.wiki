@@ -10,7 +10,7 @@ They are obtained occasionally through [[wolf breeding|Wolf]] in Desert biomes. 
 
 Pit bulls have a base health of 10 hearts (20 points), with a bite damage of 3 hearts (6 points.) Pit bulls have a [[low|Dog-attributes#speed]] movement speed, which can vary per dog. 
 
-They are able to equip all general dog items: all pit bulls can wear the [[collar]], [[harness]] and [[muzzle]]. Working pit bulls can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a pit bull can carry 24 stacks of items.
+They are able to equip all general dog items: all pit bulls can wear the [[collar]], [[harness]] and [[muzzle]]. Working pit bulls can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a pit bull can carry 27 stacks of items.
 
 All pit bull variants are considered [[short coated|Dog-attributes#coat-length]], and are considered [[temperate-weather|Dog-attributes#heat-tolerance]] dogs. They get a debuff to max HP, attack damage and speed in overly hot and cold biomes.
 
