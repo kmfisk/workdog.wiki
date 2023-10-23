@@ -12,7 +12,7 @@ Jack russells have a base health of 5 hearts (10 points), with a bite damage of 
 
 They are able to equip all general dog items: all jack russells can wear the [[collar]], [[harness]] and [[muzzle]]. Working jacks can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a jack russell can carry 9 stacks of items.
 
-Jack russell terriers come in both [[long and short coat|dog attributes#coat length]] varieties. Long coated shepherds are temperate weather dogs, while short coated dogs are hot weather dogs. Long coated jacks get a significant [[debuff|dog attributes#climate debuff]] to their health, speed and bite damage in extremely hot or cold climates, while short coated jacks get a debuff in cool or cold places.
+Jack russell terriers come in both [[long and short coat|dog attributes#coat length]] varieties. Long coated jacks are temperate weather dogs, while short coated dogs are hot weather dogs. Long coated jacks get a significant [[debuff|dog attributes#climate debuff]] to their health, speed and bite damage in extremely hot or cold climates, while short coated jacks get a debuff in cool or cold places.
 
 Jack russell terriers are bred to be tenacious, fast-moving and aggressive, and have an incredibly high prey drive. They are prone to [[small prey aggression|dog attributes#aggression]] and pose a serious threat to other small pets. 
 
