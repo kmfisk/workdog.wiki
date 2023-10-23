@@ -169,7 +169,7 @@ Since ancient times, some dogs have been bred for the express purpose of keeping
 
 Toy breed dogs are often maligned, to the point that teasing them or hurting them is often considered funny. No matter how small, dogs are dogs, and they need firm training, personal space, and the ability to set their own boundaries and feel safe. Constantly picking dogs up, touching them when they don't want to be touched, and violating their personal space to get a growl out of them would be considered abuse for a larger animal, but is tolerated and even encouraged for small breeds. Jokes about "satanic" or "evil" toy breeds do nothing but normalize animal cruelty and neglect. If it would be a bad idea to do to a rottweiler, why would you do it to a chihuahua who can't fight back?
 
-Many small companion dog breeds are also bred carelessly, and are prone to health problems when they get too small. Toy breeds often have deformed mouths and teeth, eyes and fragile internal anatomy, made worse by a lack of basic care. It's important for enthusiasts to only buy from a responsible breeder, and to remember: despite the name, you are buying a dog, not a toy.
+Many small companion dog breeds are also bred carelessly, and are prone to health problems when they get too small. Toy breeds often have deformed mouths and teeth, eyes and fragile internal anatomy, made worse by a lack of basic care. It's important for enthusiasts to only buy from a responsible breeder. Remember: despite the name, you are buying a dog, not a toy.
 
 Toy breed dogs use a light pink spawn egg.
 
