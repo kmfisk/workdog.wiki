@@ -8,7 +8,7 @@ Jack russell terriers are a [[small|dog-attributes#size]] [[terrier-group|Workin
 
 They occasionally spawn as strays in Swamp biomes. They are also occasionally obtainable at [[shelters|Shelter]].
 
-Jack russells have a base health of 5 hearts (10 points), with a bite damage of 3 hearts (6 points.) Jacks have a [[high|Dog-attributes#speed]] movement speed, which can vary per dog. 
+Jack russells have a base health of 5 hearts (10 points), with a bite damage of 3 hearts (6 points.) Jacks have a [[high|Dog-attributes#speed]] average movement speed, which can vary per dog. 
 
 They are able to equip all general dog items: all jack russells can wear the [[collar]], [[harness]] and [[muzzle]]. Working jacks can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a jack russell can carry 9 stacks of items.
 
@@ -34,13 +34,13 @@ Did you know? A famous Jack russell in media, Wishbone, was played by the dog So
 
 Jack russells have 9 standard [[coats|Dog-attributes#coat-color]]. All coat colors come in [[long and short haired|dog attributes#coat length]] variants, for a total of 18 regular coats.
 
-The archetypal jack russell terrier is white with a cute brown eye patch and [[saddle|coat colors and patterns#saddle]], which is very common. Jack russells can come in brown [[pinto|coat colors and patterns#pinto]] types like this, as well as [[black and tan|coat colors and patterns#black and tan]] and black tricolor. Solid black and white dogs are also common, especially in working crosses that have genetics from other terriers.
+The archetypal jack russell terrier is white with a cute brown eye patch and [[saddle|coat colors and patterns#saddle]], which is very common. Jack russells can come in brown [[pinto|coat colors and patterns#pinto]] types like this, as well as [[black and tan|coat colors and patterns#black and tan]] and black tricolor. Solid black and white dogs are also common, especially in working mixes that have genetics from other terriers.
 
 Like [[border collies|border collie]], many jack russells are simply bred for their working ability, so many coat colors and lengths are accepted. 
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] jacks are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] jack russells are white with blue eyes.
 
-The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
+The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]].
 
 <table style="table-layout:fixed;">
   <tr>
