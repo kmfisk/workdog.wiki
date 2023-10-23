@@ -10,7 +10,7 @@ They spawn occasionally as strays in Plains biomes. They are also occasionally o
 
 German shepherds have a base health of 9 hearts (18 points), with a bite damage of 2.5 hearts (5 points.) German shepherds have a [[moderate|Dog-attributes#speed]] movement speed, which can vary per dog.
 
-They are able to equip all general dog items: all German shepherds can wear the [[collar]], [[harness]] and [[muzzle]]. Working shepherds can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a German shepherd can carry 24 stacks of items.
+They are able to equip all general dog items: all German shepherds can wear the [[collar]], [[harness]] and [[muzzle]]. Working shepherds can be further protected with a [[hog vest]] and a [[service vest]]. If equipped with [[saddlebags]], a German shepherd can carry 27 stacks of items.
 
 German shepherds come in both [[long and short coat|dog attributes#coat length]] varieties. Long coated shepherds are cold weather dogs, while short coated dogs are temperate weather dogs. Long coated German shepherds get a significant [[debuff|dog attributes#climate debuff]] to their health, speed and bite damage in hot climates, while short coated shepherds get a debuff in extremely hot or cold climates.
 
