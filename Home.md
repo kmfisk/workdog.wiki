@@ -8,4 +8,18 @@ Workdog has a simulated genetics system, which you can read about [[here|dog bre
 
 To see if your favorite breed is in the mod, and how it works with other dogs and animals, see the [[breed list|breeds]]. If you're a completionist and want to make sure you get every advancement, [[check this page|advancements]].
 
+## How to download
+What you need:
+* Minecraft 1.16.5
+* Forge [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
+* Working Dogs' latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/working-dogs) or [Modrinth](https://modrinth.com/mod/working-dogs)
+
+Drop the mod file directly in your minecraft instance's `/mods` folder along with any [[addons]] of your choice. Alternatively, you can import Working Dogs through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
+
+NEVER download Working Dogs from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
+
+## Modpacks
+You are permitted to add Working Dogs to your modpack; however, all public modpacks must be through Curseforge or Modrinth. Public redistribution of Working Dogs is **not** permitted. Support our team by downloading our mod from Curseforge or Modrinth!
+
+## Credits
 This mod is the brainchild of fisk, with ample help from [Mnesikos](https://github.com/Mnesikos), NonAlcoholic, RaliaTheWolf, Lysaell, Jug, Coda and a bunch of other people. Sounds for dogs were contributed by electricfurret, RaliaTheWolf and Jug. These people are more important than they could ever know in making things happen.
