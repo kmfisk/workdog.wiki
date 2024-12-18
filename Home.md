@@ -14,7 +14,7 @@ What you need:
 * Forge [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
 * Working Dogs' latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/working-dogs) or [Modrinth](https://modrinth.com/mod/working-dogs)
 
-Drop the mod file directly in your minecraft instance's `/mods` folder along with any [[addons]] of your choice. Alternatively, you can import Working Dogs through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
+Drop the mod file directly in your minecraft instance's `/mods` folder. Alternatively, you can import Working Dogs through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
 
 NEVER download Working Dogs from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
 
