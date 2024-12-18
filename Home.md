@@ -1,3 +1,5 @@
+# Working Dogs Wiki
+
 ![](https://github.com/user-attachments/assets/9eaa4deb-a781-40c3-a759-3cb6f122fb0e)
 
 **Working Dogs** is that one dog mod everyone has wanted for years, but nobody has ever made... until now, when one sad sap who lives on cheap cinnamon whiskey, Adderall and frozen fish cakes got bored enough to do it.
