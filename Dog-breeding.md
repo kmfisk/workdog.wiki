@@ -1,8 +1,31 @@
-### Heat and cycles
+## Simulated Genetics
+* When breeding dogs, each parent factors 50% into a breeding.
+  * 30% of that 50% is the parent’s SHOWN COAT.
+  * 20% is the parent's carried coat(s).
+* When breeding dogs with LONG AND SHORT COATS (German shepherds and Border collies), long is a simulated recessive:
+  * Long x Long should always produce long coated puppies (100%)
+  * Long x Short is 25% long
+  * Short x Short is 8% long
+* All breedings have a 1% chance to create either albinistic or melanistic pup equally.
+  * Parent inheritance is the same, so an albinisitc or melanistic parent is more likely to have matching pups according to regular breeding rules.
+* Mixed breedings should work and should still use these rules.
+* Purebred breedings have a 2% chance of randomly generating another breed within the parents’ work group. (Currently only akitas and pits share a work group)
+* Mixed breedings have a 5% chance of a random dog from either parent’s group. Randomly generated dogs use “spawning” mechanics and generate with a random coat.
+* Wolves and dogs can crossbreed:
+  * Wolf x Wolf will be 95% WOLF, and 5% BIOME-BASED DOG BREED
+  * Wolf x Dog will be 45% PARENT DOG, 5% RANDOM BREED IN DOG PARENT GROUP, 45% WOLF and 5% BIOME-BASED DOG BREED
 
-### Pregnancy
+## Heat and cycles
+Female dogs go into heat automatically. Female dogs in heat become pregnant when the first intact male dog touches them.
 
-### Neutering
+## Pregnancy
+Gestation should take 72000 ticks (configurable), and once there are less than 10% pregnancy ticks left until birth, the mother dog will lay down and refuse to move.
+
+Females track the amount of litters they have (updated after birth) and after 5 litters there is a 25% chance (50% in pedigree mode) the female becomes infertile.
+
+Litters can be 1-4 puppies. There is a 10% chance for a false pregnancy, where the female goes into a heat cooldown instead of pregnancy. Male and female puppies are equally as likely to be born.
+
+## Neutering
 **Neutering** is permanently sterilizing a dog to prevent unwanted puppies and hormonal behavior.
 
 Dogs can be neutered with a [[Potion of Sterility]]. 
@@ -13,9 +36,9 @@ Neutering dogs that are not going to be used for breeding has several advantages
 
 All dogs that spawn naturally in [[shelter]] structures are already neutered. Stray dogs may also randomly spawn neutered. 
 
-### Coat color and length genetics
+## Coat color and length genetics
 
-### Lethal genes
+## Lethal genes
 **Lethal genes** are coat colors that, in real life, are known to be overbred, unnatural, or associated with severe health issues that would impact the working ability of a dog. While health issues associated with recessive genes may not be fatal in real life, recessive coat colors which are associated with deafness, blindness, bone and muscle or digestive issues are considered lethal, as well as dogs who would throw lethal homozygous pups.
 
 Breeding together two dogs with a lethal marker means there is a 75% chance their puppies will be stillborn. These puppies are never born at all, and simply do not ever appear when the birth timer is up. Remaining puppies from a litter with two lethal colored parents will always be born [[neutered|dog breeding#neutering]].
@@ -26,4 +49,4 @@ Lethal coat colors are defined per-breed, but crossbreeding cannot prevent letha
 
 Which variants are lethal, and which are normal, are listed on the [[breed|breeds]] page. 
 
-### Cross breeding
+## Cross breeding
