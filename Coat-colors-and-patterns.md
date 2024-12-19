@@ -1,22 +1,23 @@
 All dogs in Working Dogs come in multiple coat colors. This page is a guide to some of the common colors, patterns and terms used.
 
-Coat color in dogs, unlike [[coat length|dog attributes#coat length]], is purely aesthetic. Behavior, working group and aggression is dictated by breed, not the color of a dog's fur, and all dogs are equally capable of doing their job as long as they are bred well. However, some dog coats are considered [[lethal variants]], and need to be bred carefully in order to avoid stillborn pups.
+Coat color in dogs, unlike [[coat length|dog attributes#coat length]], is purely aesthetic. Behavior, working group and aggression is dictated by breed, not the color of a dog's fur, and all dogs are equally capable of doing their job as long as they are bred well. However, some dog coats are considered [[lethal variants]]*, and need to be bred carefully in order to avoid stillborn pups.  
+> PLEASE NOTE: In the "Lite" beta version, lethal variants are not-yet implemented!
 
 The Working Dogs mod does not aim to simulate realistic dog genetics, but has some features to simulate the consequences of inbreeding and the breeding of off-standard dogs. It also does not use official names for colors or patterns as dictated by breed organizations, in order to make arrogant annoying dog nerds on the internet as angry as possible.
 
 Some coats in Working Dogs are based on the pets, current and past, of staff members and supporters. Each reference is listed on the individual [[breed|breeds]] page.
 
-### Albino
+### Albinistic
 
-**Albinism** is a rare special coat color caused by an absence of pigment in a dog. Albino dogs can usually be differentiated from [[white|coat colors and patterns#white]] dogs because their eyes are always pale blue or bright red. White dogs may also have dark spots on their nose or belly, while albino dogs will not.
+**Albinism** is a rare special coat color caused by an absence of pigment in a dog. Albinistic dogs can usually be differentiated from [[white|coat colors and patterns#white]] dogs because their eyes are always pale blue or bright red. White dogs may also have dark spots on their nose or belly, while albinistic dogs will not.
 
 Dogs with albinism are incredibly rare, and only 1% of dogs spawned in or [[born|dog breeding]] have the mutation.
 
-In real life, albinism is a recessive gene that is directly harmful to dogs. Breeding albino dogs together can cause health issues due to the lack of pigment, including vision and hearing loss. It can also cause joint and connective tissue weakness, as well as sensitive skin and an increased risk of cancer. Albino is considered a [[lethal gene]], and cannot be bred back into itself.
+In real life, albinism is a recessive gene that is directly harmful to dogs. Breeding albinistic dogs together can cause health issues due to the lack of pigment, including vision and hearing loss. It can also cause joint and connective tissue weakness, as well as sensitive skin and an increased risk of cancer. Albinistic is considered a [[lethal gene]], and cannot be bred back into itself.
 
-Albino is considered a special variable, and not a [[coat color|dog attributes#coat color]], so albino dogs retain their normal coat color genetics and will pass them on to puppies. 
+Albinistic is considered a special variable, and not a [[coat color|dog attributes#coat color]], so albinistic dogs retain their normal coat color genetics and will pass them on to puppies. 
 
-All breeds of dog, including [[wild dogs|wild dog]], can generate as albino.
+All breeds of dog, including [[wild dogs|wild dog]], can generate as albinistic.
 
 ### Black
 **Black** describes dogs with a mostly, or completely, dark colored coat. 
@@ -76,7 +77,7 @@ Very few breeds have a fully brown or liver coat naturally. There is mounting ev
 
 **Melanism** is a rare special coat color caused by an overproduction of dark pigment in a dog's body. Melanistic dogs can usually be differentiated from [[black|Coat-colors-and-patterns#black]] dogs because their eyes, tongue and the bare skin on their ears and belly is always purple or dark black.
 
-Dogs with melanism are incredibly rare, and only 1% of dogs spawned in or [[born|Dog-breeding]] have the mutation. Unlike [[albino|coat colors and patterns#albino]], hyperpigmentation doesn't have many health drawbacks, and is not considered [[lethal]]. 
+Dogs with melanism are incredibly rare, and only 1% of dogs spawned in or [[born|Dog-breeding]] have the mutation. Unlike [[albinistic|coat colors and patterns#albinistic]], hyperpigmentation doesn't have many health drawbacks, and is not considered [[lethal]]. 
 
 Melanistic is considered a special variable, and not a [[coat color|Dog-attributes#coat-color]], so melanistic dogs retain their normal coat color genetics and will pass them on to puppies.
 
