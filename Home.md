@@ -10,6 +10,8 @@ Workdog has a simulated genetics system, which you can read about [[here|dog bre
 
 To see if your favorite breed is in the mod, and how it works with other dogs and animals, see the [[breed list|breeds]]. If you're a completionist and want to make sure you get every advancement, [[check this page|advancements]].
 
+> PLEASE NOTE: **Working Dogs is currently released as a "Lite" beta version!** The wiki has been written with the entire scope of the mod in mind, meaning it is not currently 1:1 accurate with what you will experience in-game. We will do our best to edit in necessary information, but we are only a few people and might miss some things. Please bear with us!
+
 ## How to download
 What you need:
 * Minecraft 1.16.5
