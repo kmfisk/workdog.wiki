@@ -7,7 +7,7 @@
  - [[Dog breeding]]
  - [[Working group]]
 
-### **[[Shelter]]**
+### **[[Shelter]]**, **[[Kennel Hand]]**
 
 ### **[[Blocks]]**
 
