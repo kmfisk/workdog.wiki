@@ -48,5 +48,3 @@ All [[white|coat colors and patterns#white]] dogs are considered lethal variants
 Lethal coat colors are defined per-breed, but crossbreeding cannot prevent lethal gene stillbirths. The only way to prevent lethal gene stillbirths is to pick parents carefully, and pick non-lethal coat colors to cross white or merle dogs with.
 
 Which variants are lethal, and which are normal, are listed on the [[breed|breeds]] page. 
-
-## Cross breeding
