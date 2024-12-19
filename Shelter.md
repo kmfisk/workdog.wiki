@@ -1,6 +1,8 @@
+> PLEASE NOTE: In the "Lite" beta version, the shelter structure is not-yet implemented!
+
 **Shelters** are structures that generate as part of the Working Dogs mod.
 
-Shelters occasionally appear in plains and savanna biomes. They do not generate as part of a village, and appear as standalone buildings. 
+Shelters occasionally appear in plains and savanna biomes. They do not generate as part of a village, and appear as standalone buildings.
 
 The shelter is a large building made of sandstone, terracotta and clay. It has an andesite roof with white quartz accents, and uses wood and trapdoors for furniture and decorations. Shelters generate with lots of planters, potted plants and vines made of dark oak leaves on the outside. The shelter building is large, bright and modern, and is unmistakable for any other structure.
 
