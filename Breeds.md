@@ -12,7 +12,7 @@ Dog-loving players should consider the biome they're building in, the biomes aro
 
 Each dog breed has its own unique model, [[GUI]] portraits, and set of [[coat colors and patterns]]. Each breed has static, per-breed [[attributes|dog attributes]] such as size, heat tolerance and potential aggressions. [[Working group]] is also defined per breed, and gives each breed a set of helpful behaviors to assist the player.
 
-[[Cross breeding|dog breeding#cross breeding]] is possible, but can only result in more purebred dogs. There are no "averaged" mixed breed or mutt dogs that combine both traits of the parents.
+[[Cross breeding|dog breeding#simulated genetics]] is possible, but can only result in more purebred dogs. There are no "averaged" mixed breed or mutt dogs that combine both traits of the parents.
 
 Each breed in Working Dogs is obtained in a different way, but all breeds have a chance to generate in the [[shelter]], or be traded by the [[kennel hand]].
 
