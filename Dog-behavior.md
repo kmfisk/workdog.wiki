@@ -1,5 +1,7 @@
 ## Behavior modes
 
+> PLEASE NOTE: In the "Lite" beta version, behavior modes can be cycled through with a Stick!
+
 ### Wander
 
 Dogs in **Wander Mode** will aimlessly wander, exploring the space they are left in. This is a good option for dogs left in pens, runs or kennels, or guard dogs who are simply left on a property to deter other players.
@@ -12,23 +14,21 @@ Dogs in **Follow Mode** will attempt to follow their owner as closely as possibl
 
 Following dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if told to follow, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
 
-### Stay
-
-Dogs in **Stay Mode** will stand in place where their owner leaves them.
-
-Staying dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if told to stay in place, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
-
 ### Work
 
 Dogs in **Working Mode** are ready to assist the player by performing a unique task. The behavior of dogs in Working Mode is per-breed, and is dictated by [[working group]]. It cannot be changed by breeding or crossbreeding.
 
 Working mode dogs' behavior is overridden by potential [[aggressions|dog attributes#aggression]] and by [[breeding|dog breeding]] behavior. Even if at work, dogs may stray from the player to attack an entity, or to attempt to breed with another dog. 
 
-Dogs automatically exit Working Mode after about 2 minutes (1200 ticks) of sitting.  
+Dogs automatically exit Working Mode after about 2 minutes (1200 ticks) of sitting.
+
+> PLEASE NOTE: In the "Lite" beta version, work mode is not-yet FULLY implemented!
 
 ## "Come" and "Go here"
 
-Dogs in [[Wander|dog behavior#wander]], [[Follow|dog behavior#follow]] and [[Work|dog behavior#work]] mode can be called and commanded to go to specific blocks. Unlike vanilla wolves, dogs do NOT teleport and may need to be called across distances to follow the player.
+Dogs in [[Wander|dog behavior#wander]], [[Follow|dog behavior#follow]] and [[Work|dog behavior#work]] mode can be called and commanded to go to specific blocks. Unlike vanilla wolves, dogs do NOT teleport\* and may need to be called across distances to follow the player.
+
+> PLEASE NOTE: In the "Lite" beta version, dog commands are not-yet implemented! They will teleport to the player if in Follow mode.
 
 ### Come
 
@@ -42,11 +42,15 @@ If the length of time between the single-step first press and second command is 
 
 ## Crouching
 
+> PLEASE NOTE: In the "Lite" beta version, crouching is not-yet implemented!
+
 All dog breeds are able to crouch, and walk while doing so. Dogs can crouch to fit through 1-block tall spaces, or to hide from other players along with their owner.
 
 Dogs in [[Follow|dog behavior#follow]] or [[Work Mode|dog behavior#work]] will copy their owner in crouching/sneaking. 
 
 ## Barking
+
+> PLEASE NOTE: In the "Lite" beta version, barking (beyond vanilla ambience) is not-yet implemented!
 
 Dogs bark, whine and growl to communicate with each other, and with the player. Each [[size|dog attributes#size]] has a different sound set.
 
@@ -62,6 +66,8 @@ Players should pay attention and learn the sounds their dogs make, because they 
 
 ## Panting
 
+> PLEASE NOTE: In the "Lite" beta version, panting is not-yet implemented!
+
 Dogs **pant** by sticking their tongue out and breathing quickly. This is easy to notice: it replaces their usual calm, breathing idle animation.
 
 Dogs pant when they are in an uncomfortable [[climate|dog attributes#heat tolerance]]. Dogs that are both an overly hot, or overly cold climate will pant in distress. This is an indicator to the player that the dog is subject to [[climate debuffs|dog attributes#climate debuffs]] and may be at a disadvantage at work.
@@ -69,6 +75,9 @@ Dogs pant when they are in an uncomfortable [[climate|dog attributes#heat tolera
 Players should plan which [[breeds]] they take into different environments carefully to avoid climate debuffs.
 
 ## Play
+
+> PLEASE NOTE: In the "Lite" beta version, playing is not-yet implemented!
+
 All dogs can **play** with players if they are in [[Wander|dog behavior#wander]] or [[Follow|dog behavior#follow]] mode.
 
 Players can throw a [[toy|toys]] and all dogs in these modes will chase after it. The first dog to catch the toy will pick it up in its mouth and return it to whoever threw it. This does not need to be their owner.
@@ -77,6 +86,6 @@ As of version 1.0, play has not been implemented, but is planned for a future ve
 
 ## Sitting and laying down
 
-Dogs can be told to sit with the "use" button. When sitting, they will stay sitting until hurt, until their owner is attacked, or until they try to express [[aggression|dog attributes#aggression]] towards another entity independantly.
+Dogs can be told to sit with the "use" button. When sitting, they will stay sitting until hurt, until their owner is attacked, or until they try to express [[aggression|dog attributes#aggression]] towards another entity independantly. [[Pregnant|Dog-breeding#pregnancy]] dogs who were sitting will resume sitting once their puppies are birthed.
 
 Dogs cannot be told to lie down, but those in [[Wander|dog behavior#Wander]] or [[Stay|dog behavior#Stay]] mode will often lay down if left alone. Dogs will stand up if nudged by a player, or if they are hurt. Pregnant bitches will lie down in the late stages of [[pregnancy|dog breeding#pregnancy]] and cannot be roused until they give birth.
