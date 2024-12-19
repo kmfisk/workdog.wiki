@@ -1,3 +1,5 @@
+> PLEASE NOTE: In the "Lite" beta version, advancements are not-yet implemented!
+
 Workdog adds many specific **advancements** for hitting breeding milestones, obtaining certain dogs, or performing tasks with dogs.
 
 ## Husbandry advancements
