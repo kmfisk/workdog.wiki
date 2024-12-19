@@ -1,3 +1,5 @@
+> PLEASE NOTE: In the "Lite" beta version, some dog toys are in-game but not-yet functional!
+
 **Toys** are craftable items that let a player play with their dogs. 
 
 To throw a toy, hold and aim it like a bow and arrow. If a dog is playful, it will chase after it, pick it up, and bring it back to the player.
