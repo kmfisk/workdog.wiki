@@ -10,18 +10,10 @@ The front of the shelter has two laying dog statues in the front, as well as pic
 
 ### Contents
 
-Shelters always generate with a [[kennel hand|shelter#kennel hand]] villager. In the front kennel area, one dog can generate in each individual kennel. Up to three dogs can spawn. Against the back wall, two cat cages spawn, and contain 1-2 cats each. Larger shelter variants have a small animal room off to the left side which contains 3-4 [[parrots|https://minecraft.fandom.com/wiki/Parrot]] and 1-2 [[rabbits|https://minecraft.fandom.com/wiki/Rabbit]].
+Shelters always generate with a [[kennel hand]] villager. In the front kennel area, one dog can generate in each individual kennel. Up to three dogs can spawn. Against the back wall, two cat cages spawn, and contain 1-2 cats each. Larger shelter variants have a small animal room off to the left side which contains 3-4 [[parrots|https://minecraft.fandom.com/wiki/Parrot]] and 1-2 [[rabbits|https://minecraft.fandom.com/wiki/Rabbit]].
 
 If the [Simply Cats](https://github.com/Mnesikos/SimplyCats/wiki) mod is installed, the cats that spawn in the shelter will be from the mod instead of vanilla. The player can tame any of the animals in a shelter with food, and other than that, they are free to adopt.
 
-While shelters can generate any dog breed, all dogs that spawn naturally in a shelter will be [[neutered|dog breeding#neutering]]. 
-
-### Kennel hand
-
-The **kennel hand** is a [villager](https://minecraft.fandom.com/wiki/Villager) job type introduced in the Working Dogs mod. They wear a green apron and cap with a paw print logo on each. Kennel hand villagers use the [[kennel equipment|blocks#kennel equipment]] job block.
-
-Kennel hands are passionate about good pet care, whether it's dogs, cats, or anything else furred or feathered. One will spawn in each shelter structure, and they trade dog and cat supplies to the player. Feeding hungry mouths at the animal shelter is no easy task, so low-level kennel hands can be ranked up by trading them stacks of meat and fish to feed their animal friends.
-
-While kennel hands would love for players to adopt dogs and cats from the shelter, they understand that not every dog is for every person. High-level kennel hand villagers can also trade the player [[dog|breeds]] spawn eggs. Kennel hands know that a responsible breeder is just as valuable as a rescue worker - and they are happy to help you find the dog that is right for you.
+While shelters can generate any dog breed, all dogs that spawn naturally in a shelter will be [[neutered|dog breeding#neutering]].
 
 
