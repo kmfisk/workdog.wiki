@@ -4,6 +4,8 @@ Working group is decided per-[[breed|breeds]], and cannot be changed by crossbre
 
 As of Workdog 1.0, there are eight working groups, though not all are currently used.
 
+> PLEASE NOTE: In the "Lite" beta version, working modes are not-yet FULLY implemented! Certain work groups have more functionality than others, some may have zero functionality.
+
 ## Baying
 **Bay dogs** are bred to help humans find and track things. Whether they're hound dogs sniffing out the trail of an escaped criminal, or a pointer showing a hunter exactly where to shoot, these dogs lend their senses to their trainers to track down and complete a task.
 
@@ -36,7 +38,9 @@ In [[Working Mode|dog behavior#work]], Herding-group dogs attract passive livest
 
 The player can use this ability, in combination with the [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]] commands, to move the dog and its stock into pens, between bases, and across large stretches of the map without losing animals as they lose interest in following the player. If not given a "Come" or "Go Here" command, the dog will follow its owner, effectively leading along however many animals need to be moved.
 
-Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) that run from the player do not fear herding dogs, so using them can also be a hassle-free way to move flighty animals. 
+Skittish livestock such as [rabbits](https://minecraft.fandom.com/wiki/Rabbit) that run from the player do not fear herding dogs, so using them can also be a hassle-free way to move flighty animals.
+
+> PLEASE NOTE: In the "Lite" beta version, herding is not-yet implemented!
 
 ## Hunting
 **Hunting dogs** are one of the oldest, most ubiquitous types of working dog. Dogs have stronger senses, sharper teeth and faster feet than people, and they are an incredible asset in catching very strong or very fast prey. There are several subtypes of hunting dog with different behavior: only catch dogs are grouped under "hunting" in working dogs, and hounds and pointers are considered [[bay group|working group#baying]].
@@ -60,6 +64,8 @@ On making a kill, the dog will return to their owner. If the dog is equipped wit
 Depending on the breed, Hunting-group dogs incur a [Looting](https://minecraft.fandom.com/wiki/Looting) bonus on kills that they make. For this reason, if it is safe, it is advised that players allow their dog to kill a mob. 
 
 If a hunting dog has [[small|dog attributes#small prey drive]] or [[large prey drive|dog attributes#large prey drive]] it may become distracted from a hunt and run after another target. This can be dangerous in areas where there are farms, or in multiplayer when there are other players who keep their dogs or other pets outside. 
+
+> PLEASE NOTE: In the "Lite" beta version, prey drive is not-yet implemented! Otherwise, hunting dogs should work as intended excluding any equipment.
 
 ## Livestock guardian 
 
@@ -107,6 +113,8 @@ All dogs alert through transparent blocks, so if a monster is outside a house, t
 Unlike [[hunting|working group#hunting]] dogs, Protection dogs do not get a looting bonus on entities they kill. Their purpose is to alert players to and dispatch, hostile mobs that they may have missed. For this reason, if the player is actively hunting hostile entities, it is recommended they use a Hunting dog instead. Players are recommended to use a [[service vest]] or [[hog vest]] for any Protection dog who could encounter a hostile target, to preserve their health.
 
 Protection-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
+
+> PLEASE NOTE: In the "Lite" beta version, protection is not-yet FULLY implemented! Protection dogs will currently follow the player, defend the player from attacks, and attack nearby mobs.
 
 ## Retriever
 **Retriever** dogs are bred to locate and retrieve hunted game, fishing nets, or drowning people from water. These friendly, amicable, stranger-loving dogs were bred to fill roles where they needed to learn fast and listen well. Retriever dogs also have famously "soft mouths," and enjoy picking things up and carrying them around, even outside of a job. 
@@ -161,6 +169,8 @@ Interestingly, terriers are immune to [Invisibility](https://minecraft.fandom.co
 Terrier-group dogs have a unique ability to jump 1.5 block tall barriers when in pursuit of a target. This means they can clear fences, fence gates, block walls, as well as blocks with a slab on top that may keep other dogs contained.
 
 Terrier group dogs can deal high damage in a short period of time, and have a very fast movement speed, but have relatively low HP. If players are using them, it is strongly recommended they equip their dog with a [[hog vest]]. If the player is actively pursuing mobs for drops, or looking for backup protection against hostiles, Terrier-group dogs are inferior. They are good for exterminating large groups of mobs, but the lack of a Looting bonus or higher health means they can be a risky choice. 
+
+> PLEASE NOTE: In the "Lite" beta version, terriers are not-yet FULLY implemented! Terrier dogs will currently attack hostiles and the player's targets.
 
 ## Toy
 **Toy** breed dogs have a vital job: to keep people company. They cannot enter [[Work Mode|dog behavior#work mode]] or perform tasks, but they can still [[sit|dog behavior#Sitting and laying down]], [[lay down|dog behavior#Sitting and laying down]] and [[play|dog behavior#play]]. Toy dogs can be commanded to [[Come|dog behavior#come]] and [[Go Here|dog behavior#go here]].
