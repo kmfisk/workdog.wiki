@@ -111,7 +111,6 @@ Coat color in pit bulls is often used to argue they are a mix of other breeds, a
 	<th>(9) Fawn </th>
 	<td> Light red, red pinto </td>
 	<td><img src="https://github.com/user-attachments/assets/0a785e2e-dbe2-47ad-8692-84976cbe2afb"></td>
-
 	<td> Tan dog with dark blue markings on face, ears and paws, with white face snip, tail and dark brown eyes. </td>
   </tr>
   <tr>
