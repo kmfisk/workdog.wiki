@@ -56,9 +56,10 @@ Long-coated German shepherds are not common, especially in working dogs, and whi
   <tr>
 	<td> (1) Black and red </td>
 	<td> Red sable, black and tan </td>
-	<td><img src="https://github.com/user-attachments/assets/63148c6e-c536-482e-a300-f04d09aab37f"></td>
+	<td><img src="https://github.com/user-attachments/assets/e3036476-c36d-48ef-9d43-0ddb766f2e90"></td>
 	<td> Black dog with red points on face, chest, paws, belly and rump, with yellow eyes. </td>
   </tr>
+
   <tr>
 	<td> (2) Black and silver </td>
 	<td> Silver sable, black and red </td>
