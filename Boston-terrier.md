@@ -44,48 +44,57 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Jade black, brindle. </th>
-    <th colspan="2" width="25%"> All-black dog with brown eyes and pink ears. </th>
+	<th>(0) Black </th>
+	<td> Jade black, brindle. </td>
+	<td><img src="https://github.com/user-attachments/assets/e22903aa-0efa-43b2-bf5e-76924765f117"></td>
+	<td> All-black dog with brown eyes and pink ears. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black and white </th>
-    <th colspan="2" width="50%"> Jade black, black </th>
-    <th colspan="2" width="25%"> White base with black "tuxedo" over shoulders, legs and rump, with black mask and brown eyes. </th>
+	<th>(1) Black and white </th>
+	<td> Jade black, black </td>
+	<td><img src="https://github.com/user-attachments/assets/acdde381-5a81-4728-8416-b91b1d723cc8"></td>
+	<td> White base with black "tuxedo" over shoulders, legs and rump, with black mask and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Blue </th>
-    <th colspan="2" width="50%"> Black, lilac </th>
-    <th colspan="2" width="25%"> White base with blue tuxedo markings, blue nose and brown eyes. </th>
+	<th>(2) Blue </th>
+	<td> Black, lilac </td>
+	<td><img src="https://github.com/user-attachments/assets/db9ae94f-4a28-4251-be3d-dd543301a526"></td>
+	<td> White base with blue tuxedo markings, blue nose and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Brindle </th>
-    <th colspan="2" width="50%"> Black, brown </th>
-    <th colspan="2" width="25%"> White base with black and brown brindle stripes, and brown eyes. </th>
+	<th>(3) Brindle </th>
+	<td> Black, brown </td>
+	<td><img src="https://github.com/user-attachments/assets/13dc02fa-2432-45db-a966-c8c9f2095232"></td>
+	<td> White base with black and brown brindle stripes, and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Brown </th>
-    <th colspan="2" width="50%"> Lilac, white </th>
-    <th colspan="2" width="25%"> White base with liver "tuxedo" markings, pink face spots, liver nose and green eyes. </th>
+	<th>(4) Brown </th>
+	<td> Lilac, white </td>
+	<td><img src="https://github.com/user-attachments/assets/4c884810-816f-4d41-8bdb-fb5695490d32"></td>
+	<td> White base with liver "tuxedo" markings, pink face spots, liver nose and green eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Jade black </th>
-    <th colspan="2" width="50%"> Black, white </th>
-    <th colspan="2" width="25%"> Aged version of Black and white variant, with graying markings. Based on Lysaell's late dog. </th>
+	<th>(5) Jade black </th>
+	<td> Black, white </td>
+	<td><img src="https://github.com/user-attachments/assets/eb31dfef-db43-4183-a957-eba6a3157f55"></td>
+	<td> Aged version of Black and white variant, with graying markings. Based on Lysaell's late dog. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Lilac </th>
-    <th colspan="2" width="50%"> Blue, white </th>
-    <th colspan="2" width="25%"> White base with feint tan-gray markings, liver nose and pale blue eyes. Lethal variant. </th>
+	<th>(6) Lilac </th>
+	<td> Blue, white </td>
+	<td><img src="https://github.com/user-attachments/assets/d2d81e8f-9ade-4e2b-bc5a-3a9e75add4b9"></td>
+	<td> White base with feint tan-gray markings, liver nose and pale blue eyes. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> All-white dog with liver nose, dark nose spots, and brown eyes. Lethal variant. </th>
+	<th>(7) White </th>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/0bd2616e-d94d-469e-bd38-3b52bf78ad61"></td>
+	<td> All-white dog with liver nose, dark nose spots, and brown eyes. Lethal variant. </td>
   </tr>
 </table>
