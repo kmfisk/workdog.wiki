@@ -94,9 +94,10 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
   <tr>
 	<th>(7) Light tri </th>
 	<td> White, heavy tri </td>
-	<td><img src="https://github.com/user-attachments/assets/338d92fb-8cc7-46d4-9090-44e4c7225cf4"></td>
+	<td><img src="https://github.com/user-attachments/assets/51ca9cc0-36d8-4995-b870-772fdd6ac60c"></td>
 	<td> White base black and tan mask, and small patch on back with brown eyes. </td>
   </tr>
+
   <tr>
 	<th>(8) White </th>
 	<td> None (white) </td>
