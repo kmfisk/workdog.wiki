@@ -50,7 +50,7 @@ Wolves always spawn [[white|Coat-colors-and-patterns#white]] in snowy biomes.
 
 [[Melanistic|Coat-colors-and-patterns#melanistic]] wolves are all black with a purple belly, tongue and mouth. [[Albinistic|Coat-colors-and-patterns#albinistic]] wolves are white with red eyes. 
 
-<table style="table-layout:fixed; margin-left:auto; margin-right:auto;">
+<table style="table-layout:fixed;">
   <tr>
     <th>Coat name</th>
     <th>Carried coats</th>
