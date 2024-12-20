@@ -46,84 +46,100 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black heavy, black tri </th>
-    <th colspan="2" width="25%"> Black dog with white chest patch and brown eyes. </th>
+	<th>(0) Black </td>
+	<td> Black heavy, black tri </td>
+	<td><img src="https://github.com/user-attachments/assets/aed047bb-f7fd-460c-9df2-91045d12465f"></td>
+	<td> Black dog with white chest patch and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black skim </th>
-    <th colspan="2" width="50%"> White, black light </th>
-    <th colspan="2" width="25%"> White base with sparse black markings on head and rear, with brown eyes. </th>
+	<th>(1) Black skim </td>
+	<td> White, black light </td>
+	<td><img src="https://github.com/user-attachments/assets/60242fdc-8ce9-49e6-8581-b04636ead07a"></td>
+	<td> White base with sparse black markings on head and rear, with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Black light </th>
-    <th colspan="2" width="50%"> Black skim, blue skim </th>
-    <th colspan="2" width="25%"> White base with black blanket over body, black head, and brown eyes. </th>
+	<th>(2) Black light </td>
+	<td> Black skim, blue skim </td>
+	<td><img src="https://github.com/user-attachments/assets/20378f33-0552-4ab4-befc-9e61a6363d1e"></td>
+	<td> White base with black blanket over body, black head, and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Black heavy </th>
-    <th colspan="2" width="50%"> Black, black tri </th>
-    <th colspan="2" width="25%"> White base with black markings over most of body, black mask and brown eyes. </th>
+	<th>(3) Black heavy </td>
+	<td> Black, black tri </td>
+	<td><img src="https://github.com/user-attachments/assets/c97be19e-8e4c-4f3c-8e18-a431a904f744"></td>
+	<td> White base with black markings over most of body, black mask and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Black tri </th>
-    <th colspan="2" width="50%"> Black heavy, blue merle </th>
-    <th colspan="2" width="25%"> Black base with white points, nose stripe and tan accents. Long hair has brown eyes, while short has blue. </th>
+	<th>(4) Black tri </td>
+	<td> Black heavy, blue merle </td>
+	<td><img src="https://github.com/user-attachments/assets/f0713933-cc61-4a56-b558-db9ee3743ceb"></td>
+	<td> Black base with white points, nose stripe and tan accents. Long hair has brown eyes, while short has blue. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Blue skim </th>
-    <th colspan="2" width="50%"> White, blue light </th>
-    <th colspan="2" width="25%"> White base with sparse blue patches on side of face, rump and shoulder, with dark blue eyes. </th>
+	<th>(5) Blue skim </td>
+	<td> White, blue light </td>
+	<td><img src="https://github.com/user-attachments/assets/01896337-7495-497d-b0b8-5f8e9fa53b17"></td>
+	<td> White base with sparse blue patches on side of face, rump and shoulder, with dark blue eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Blue light </th>
-    <th colspan="2" width="50%"> Blue skim, chocolate light </th>
-    <th colspan="2" width="25%"> White base with moderate blue patching over body and face, with blue eyes. </th>
+	<th>(6) Blue light </td>
+	<td> Blue skim, chocolate light </td>
+	<td><img src="https://github.com/user-attachments/assets/f2b29e48-7d35-45f9-9c38-f8cdb9b4eeb3"></td>
+	<td> White base with moderate blue patching over body and face, with blue eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Blue heavy </th>
-    <th colspan="2" width="50%"> Blue merle, black heavy </th>
-    <th colspan="2" width="25%"> White base with blue blanket over body, blue face mask, and brown eyes. </th>
+	<th>(7) Blue heavy </td>
+	<td> Blue merle, black heavy </td>
+	<td><img src="https://github.com/user-attachments/assets/0eb8675f-51a4-44f6-97a2-5ecb13c08861"></td>
+	<td> White base with blue blanket over body, blue face mask, and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (8) Blue merle </th>
-    <th colspan="2" width="50%"> Blue heavy, red merle </th>
-    <th colspan="2" width="25%"> Blue base with black and tan merled markings, brown eyes. Lethal variant. </th>
+	<th>(8) Blue merle </td>
+	<td> Blue heavy, red merle </td>
+	<td><img src="https://github.com/user-attachments/assets/670b2cc7-021d-427e-93d2-59779313ce96"></td>
+	<td> Blue base with black and tan merled markings, brown eyes. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (9) Chocolate skim </th>
-    <th colspan="2" width="50%"> White, chocolate light </th>
-    <th colspan="2" width="25%"> White base with small brown patches on face and tail, with liver nose and gold eyes. </th>
+	<th>(9) Chocolate skim </td>
+	<td> White, chocolate light </td>
+	<td><img src="https://github.com/user-attachments/assets/c394ed58-f81d-4335-a73c-090c775bbb66"></td>
+	<td> White base with small brown patches on face and tail, with liver nose and gold eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (10) Chocolate light </th>
-    <th colspan="2" width="50%"> Chocolate skim, tan </th>
-    <th colspan="2" width="25%"> White base with brown saddle and mask, with liver nose and brown eyes. </th>
+	<th>(10) Chocolate light </td>
+	<td> Chocolate skim, tan </td>
+	<td><img src="https://github.com/user-attachments/assets/562ebdcb-99f3-4ea6-bad9-61415122fc0f"></td>
+	<td> White base with brown saddle and mask, with liver nose and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (11) Chocolate heavy </th>
-    <th colspan="2" width="50%"> Red merle, blue heavy </th>
-    <th colspan="2" width="25%"> White base with brown marking over most of body, neck and head, with liver nose and green eyes. </th>
+	<th>(11) Chocolate heavy </td>
+	<td> Red merle, blue heavy </td>
+	<td><img src="https://github.com/user-attachments/assets/896ceac8-4522-4f54-8fe6-d9e0a533f2dd"></td>
+	<td> White base with brown marking over most of body, neck and head, with liver nose and green eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (12) Red merle </th>
-    <th colspan="2" width="50%"> Chocolate heavy, tan </th>
-    <th colspan="2" width="25%"> Tan base with brown and cream merled markings, liver nose and green eyes. Lethal variant. </th>
+	<th>(12) Red merle </td>
+	<td> Chocolate heavy, tan </td>
+	<td><img src="https://github.com/user-attachments/assets/db9a31af-5ffb-4af5-8602-1af514f67c8d"></td>
+	<td> Tan base with brown and cream merled markings, liver nose and green eyes. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (13) Tan </th>
-    <th colspan="2" width="50%"> White, red merle </th>
-    <th colspan="2" width="25%"> White base with tan blanket, half mask, liver nose and brown eyes. </th>
+	<th>(13) Tan </td>
+	<td> White, red merle </td>
+	<td><img src="https://github.com/user-attachments/assets/9c76d72a-66df-42a3-942e-a2ed212cae30"></td>
+	<td> White base with tan blanket, half mask, liver nose and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (14) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> All-white dog with blue-brown ocular heterochromia. Lethal variant. </th>
+	<th>(14) White </td>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/8c4b2fa9-8b39-4f21-a31c-f45448699df2"></td>
+	<td> All-white dog with blue-brown ocular heterochromia. Lethal variant. </td>
   </tr>
   <tr>
 </table>
