@@ -44,54 +44,64 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black and tan </th>
-    <th colspan="2" width="25%"> Solid black dog with brown eyes. </th>
+	<th>(0) Black </th>
+	<td> Black and tan </td>
+	<td><img src="https://github.com/user-attachments/assets/97e5ed14-9ec0-4e8b-bec2-a02c06ec45fe"></td>
+	<td> Solid black dog with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black and tan </th>
-    <th colspan="2" width="50%"> Black, heavy tri </th>
-    <th colspan="2" width="25%"> Black dog with tan pointed markings and dark brown eyes. </th>
+	<th>(1) Black and tan </th>
+	<td> Black, heavy tri </td>
+	<td><img src="https://github.com/user-attachments/assets/1489191d-c7ca-48a2-ab3a-6976f38b0bb7"></td>
+	<td> Black dog with tan pointed markings and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Brown ears </th>
-    <th colspan="2" width="50%"> Brown face, brown saddle </th>
-    <th colspan="2" width="25%"> White base with brown ears, rump, eyebrows and half mask, with dark brown eyes. </th>
+	<th>(2) Brown ears </th>
+	<td> Brown face, brown saddle </td>
+	<td><img src="https://github.com/user-attachments/assets/7ab7414a-3114-4174-b0df-6b8e8107ccb4"></td>
+	<td> White base with brown ears, rump, eyebrows and half mask, with dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Brown face </th>
-    <th colspan="2" width="50%"> Brown ears, light tri </th>
-    <th colspan="2" width="25%"> White base with brown face and tail, white nose snip, and yellow eyes. </th>
+	<th>(3) Brown face </th>
+	<td> Brown ears, light tri </td>
+	<td><img src="https://github.com/user-attachments/assets/88646833-38b0-4649-86d0-f693a8dd387a"></td>
+	<td> White base with brown face and tail, white nose snip, and yellow eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Brown saddle </th>
-    <th colspan="2" width="50%"> Heavy tri, light tri </th>
-    <th colspan="2" width="25%"> White dog with pale brown face, tail and back saddle marking, with brown eyes. </th>
+	<th>(4) Brown saddle </th>
+	<td> Heavy tri, light tri </td>
+	<td><img src="https://github.com/user-attachments/assets/64c6d5fd-7545-4358-89a5-9d41dfa32dcd"></td>
+	<td> White dog with pale brown face, tail and back saddle marking, with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Heavy tri </th>
-    <th colspan="2" width="50%"> Black and tan, light tri </th>
-    <th colspan="2" width="25%"> White base with black and tan saddle over most of body, neck and head, with brown eyes. </th>
+	<th>(5) Heavy tri </th>
+	<td> Black and tan, light tri </td>
+	<td><img src="https://github.com/user-attachments/assets/c89582d1-a17b-4bb7-9d65-a1c2bcab247d"></td>
+	<td> White base with black and tan saddle over most of body, neck and head, with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Mid tri </th>
-    <th colspan="2" width="50%"> Heavy tri, light tri </th>
-    <th colspan="2" width="25%"> White base with black and golden brown markings over head, back and rump with brown eyes. </th>
+	<th>(6) Mid tri </th>
+	<td> Heavy tri, light tri </td>
+	<td><img src="https://github.com/user-attachments/assets/ba94afc1-a295-415a-a6bb-c601be9afa73"></td>
+	<td> White base with black and golden brown markings over head, back and rump with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Light tri </th>
-    <th colspan="2" width="50%"> White, heavy tri </th>
-    <th colspan="2" width="25%"> White base black and tan mask, and small patch on back with brown eyes. </th>
+	<th>(7) Light tri </th>
+	<td> White, heavy tri </td>
+	<td><img src="https://github.com/user-attachments/assets/338d92fb-8cc7-46d4-9090-44e4c7225cf4"></td>
+	<td> White base black and tan mask, and small patch on back with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (14) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> All-white dog with brown eyes. Lethal variant. </th>
+	<th>(8) White </th>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/dbd0af20-7a6a-4077-8f74-d24d5a00fe2c"></td>
+	<td> All-white dog with brown eyes. Lethal variant. </td>
   </tr>
   <tr>
 </table>
