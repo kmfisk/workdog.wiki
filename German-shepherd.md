@@ -42,63 +42,75 @@ Long-coated German shepherds are not common, especially in working dogs, and whi
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black and red, red sable </th>
-    <th colspan="2" width="25%"> All-black dog with pink ears and dark brown eyes. </th>
+	<td> (0) Black </td>
+	<td> Black and red, red sable </td>
+	<td><img src="https://github.com/user-attachments/assets/649d970b-8e91-4b9a-8748-5a01d7602872"></td>
+	<td> All-black dog with pink ears and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black and red </th>
-    <th colspan="2" width="50%"> Red sable, black and tan </th>
-    <th colspan="2" width="25%"> Black dog with red points on face, chest, paws, belly and rump, with yellow eyes. </th>
+	<td> (1) Black and red </td>
+	<td> Red sable, black and tan </td>
+	<td><img src="https://github.com/user-attachments/assets/63148c6e-c536-482e-a300-f04d09aab37f"></td>
+	<td> Black dog with red points on face, chest, paws, belly and rump, with yellow eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Black and silver </th>
-    <th colspan="2" width="50%"> Silver sable, black and red </th>
-    <th colspan="2" width="25%"> Black dog with silver points on face, chest, paws, belly and rump, with dark brown eyes. </th>
+	<td> (2) Black and silver </td>
+	<td> Silver sable, black and red </td>
+	<td><img src="https://github.com/user-attachments/assets/6b5107e6-db54-49af-8d56-dc4df7ffc2f8"></td>
+	<td> Black dog with silver points on face, chest, paws, belly and rump, with dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Black and tan </th>
-    <th colspan="2" width="50%"> Tan sable, black and silver </th>
-    <th colspan="2" width="25%"> Black dog with tan points on face, chest, paws, belly and rump, with light brown eyes. </th>
+	<td> (3) Black and tan </td>
+	<td> Tan sable, black and silver </td>
+	<td><img src="https://github.com/user-attachments/assets/d8bfc272-1e9d-4918-bfb4-448afdf0ddf1"></td>
+	<td> Black dog with tan points on face, chest, paws, belly and rump, with light brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Red sable </th>
-    <th colspan="2" width="50%"> Red saddleback, tan saddleback </th>
-    <th colspan="2" width="25%"> Black dog with soft, ticked red and tan "wolf sable" markings and green eyes. </th>
+	<td> (4) Red sable </td>
+	<td> Red saddleback, tan saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/15d467fd-6a4b-4b10-88b5-1d2ad167730e"></td>
+	<td> Black dog with soft, ticked red and tan "wolf sable" markings and green eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Red saddleback </th>
-    <th colspan="2" width="50%"> Black and red, tan saddleback </th>
-    <th colspan="2" width="25%"> Rusty red dog with tan belly, black mask and saddle, with brown eyes. </th>
+	<td> (5) Red saddleback </td>
+	<td> Black and red, tan saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/da1d987a-fead-4c98-b087-ca6211805f3d"></td>
+	<td> Rusty red dog with tan belly, black mask and saddle, with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Silver sable </th>
-    <th colspan="2" width="50%"> Tan saddleback, silver saddleback </th>
-    <th colspan="2" width="25%"> Black dog with soft, ticked white "wolf sable" markings and brown eyes. </th>
+	<td> (6) Silver sable </td>
+	<td> Tan saddleback, silver saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/2d8aaa4f-8169-4320-ba49-d0ae44fa9a1a"></td>
+	<td> Black dog with soft, ticked white "wolf sable" markings and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Silver saddleback </th>
-    <th colspan="2" width="50%"> Black and silver, tan saddleback </th>
-    <th colspan="2" width="25%"> Light gray dog with black mask and saddle, with golden brown eyes. </th>
+	<td> (7) Silver saddleback </td>
+	<td> Black and silver, tan saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/cc9affff-7134-43d1-9b0f-9017ca1682b9"></td>
+	<td> Light gray dog with black mask and saddle, with golden brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (8) Tan sable </th>
-    <th colspan="2" width="50%"> Tan saddleback, silver saddleback </th>
-    <th colspan="2" width="25%"> Sandy brown dog with soft, ticked black and gray "wolf sable" markings and brown eyes. </th>
+	<td> (8) Tan sable </td>
+	<td> Tan saddleback, silver saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/be6b5e4a-05d0-426d-a5a9-eac667b81ef7"></td>
+	<td> Sandy brown dog with soft, ticked black and gray "wolf sable" markings and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (9) Tan saddleback </th>
-    <th colspan="2" width="50%"> Black and tan, red saddleback </th>
-    <th colspan="2" width="25%"> The classic German shepherd look: a tan dog with a light cream-colored belly and paws, dark mask and saddle, with brown eyes. </th>
+	<td> (9) Tan saddleback </td>
+	<td> Black and tan, red saddleback </td>
+	<td><img src="https://github.com/user-attachments/assets/258d1591-589c-481e-849a-31df26d5ce59"></td>
+	<td> The classic German shepherd look: a tan dog with a light cream-colored belly and paws, dark mask and saddle, with brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (10) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> Fully white dog with dark nose and brown eyes. Lethal variant. </th>
+	<td> (10) White </td>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/50c876e3-552c-47a8-97d6-7ed33acea5eb"></td>
+	<td> Fully white dog with dark nose and brown eyes. Lethal variant. </td>
   </tr>
 </table>
