@@ -44,36 +44,41 @@ Did you know? Domestic dogs’ closest wolf relative is an extinct species from 
 
 ### Coats
 
-Akitas have 4 standard [[coats|Dog-attributes#coat-color]]. All four of their colors have an equal chance to spawn naturally.
+Wolves have 4 standard [[coats|Dog-attributes#coat-color]]. All four of their colors have an equal chance to spawn naturally.
 
-Wolves always spawn [[white]] in snowy biomes.
+Wolves always spawn [[white|Coat-colors-and-patterns#white]] in snowy biomes.
 
-[[Melanistic|Coat-colors-and-patterns#melanistic]] wolves are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] wolves are white with red eyes. 
+[[Melanistic|Coat-colors-and-patterns#melanistic]] wolves are all black with a purple belly, tongue and mouth. [[Albinistic|Coat-colors-and-patterns#albinistic]] wolves are white with red eyes. 
 
-<table style="table-layout:fixed;">
-<tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+<table style="table-layout:fixed; margin-left:auto; margin-right:auto;">
+  <tr>
+    <th>Coat name</th>
+    <th>Carried coats</th>
+    <th width="25%">Image</th>
+    <th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Gray </th>
-    <th colspan="2" width="25%"> Black wolf with silver ticking and yellow eyes. </th>
+    <th> (0) Black </th>
+    <td> Gray </td>
+    <td><img src="https://github.com/user-attachments/assets/a2c493c9-df8c-4978-aa6d-834b241df2a7"></td>
+    <td> Black wolf with silver ticking and yellow eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Brown </th>
-    <th colspan="2" width="50%"> Gray </th>
-    <th colspan="2" width="25%"> Gray timber wolf with gray sable and ticking, brown accents, and green eyes. </th>
+    <th>(1) Brown </th>
+    <td>Gray </td>
+    <td><img src="https://github.com/user-attachments/assets/9f2a76a2-d77a-405b-8169-e8615bdb1199"></td>
+    <td>Gray timber wolf with gray sable and ticking, brown accents, and green eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Gray </th>
-    <th colspan="2" width="50%"> Brown </th>
-    <th colspan="2" width="25%"> Red-brown wolf with brown sable and ticking, cream-white underbelly, and brown eyes. </th>
+    <th> (2) Gray </th>
+    <td>Brown </td>
+    <td><img src="https://github.com/user-attachments/assets/009f9fc3-7e4e-47ab-88ff-ad06363fcd59"></td>
+    <td>Red-brown wolf with brown sable and ticking, cream-white underbelly, and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) White </th>
-    <th colspan="2" width="50%"> White </th>
-    <th colspan="2" width="25%"> All-white wolf with dark face markings and yellow eyes. </th>
+    <th> (3) White </th>
+    <td>White </td>
+    <td><img src="https://github.com/user-attachments/assets/3929267d-b23d-4388-853f-a364312ab230"></td>
+    <td>All-white wolf with dark face markings and yellow eyes. </td>
   </tr>
 </table>
