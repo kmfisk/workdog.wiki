@@ -38,48 +38,55 @@ Akitas have 21 standard [[coats|Dog-attributes#coat-color]]. Both American and J
 
 Because they have a breed foundation in [[German shepherds|German-shepherd]], Saint Bernards, huskies and boxers, American akitas often show [[black and brown|Coat-colors-and-patterns#black-and-tan]], black and tan, [[pinto|Coat-colors-and-patterns#pinto]], [[fawn|Coat-colors-and-patterns#fawn]], and [[saddle|Coat-colors-and-patterns#saddle]] markings. Most American akitas have black noses, and [[liver|Coat-colors-and-patterns#liver]] is considered off-standard because it is only seen in poor-quality, backyard breeding lines.
 
-Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [[white]], [[brindle]] or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
+Japanese akitas are restricted in colors, because their foundation stock is primarily in other Japanese native breeds. They are usually only seen in [[white|coat colors and patterns#white]], [[brindle|coat colors and patterns#brindle]] or countershaded sesame coats. They have a unique red-and-gray brindle, sometimes called "tora," because it looks like tiger stripes. All other colors in Japanese akitas are considered a fault.
 
-[[Melanistic|Coat-colors-and-patterns#melanistic]] akitas are all black with a purple belly, tongue and mouth. [[Albino|Coat-colors-and-patterns#albino]] akitas are white with red eyes. 
+[[Melanistic|Coat-colors-and-patterns#melanistic]] akitas are all black with a purple belly, tongue and mouth. [[Albinistic|Coat-colors-and-patterns#albinistic]] akitas are white with red eyes. 
 
 The numbers listed on the table below are to use with the /summon command. Dogs exceeding the maximum value will always spawn as [[white|coat colors and patterns#white]] to avoid crashes.
  
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+    <th>Coat name</th>
+    <th>Carried coats</th>
+    <th width="25%">Image</th>
+    <th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black pinto, black brindle </th>
-    <th colspan="2" width="25%"> American-style heavy black overlay with brown eyes and silver ticking. </th>
+    <th>(0) Black </th>
+    <td>Black pinto, black brindle </td>
+    <td><img src="https://github.com/user-attachments/assets/a12a8bf8-20fc-4270-99b2-19fa0f0a05cc"></td>
+    <td>American-style heavy black overlay with brown eyes and silver ticking. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black and white socks </th>
-    <th colspan="2" width="50%"> Black pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> American-style heavy black overlay with dark brown eyes and white markings. Based on fisk's dog. </th>
+    <th>(1) Black and white socks </th>
+    <td>Black pinto, black and brown pinto </td>
+    <td><img src="https://github.com/user-attachments/assets/e5a64d47-731a-42d2-8572-eb0175944a57"></td>
+    <td>American-style heavy black overlay with dark brown eyes and white markings. Based on fisk's dog. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Black pinto </th>
-    <th colspan="2" width="50%"> Black and white socks, black and tan pinto </th>
-    <th colspan="2" width="25%"> American-style pinto with sparse black patches and brown eyes. </th>
+    <th>(2) Black pinto </th>
+    <td>Black and white socks, black and tan pinto </td>
+    <td><img src="https://github.com/user-attachments/assets/a2c87402-957d-4185-a492-5eefe9a0d3ea"></td>
+    <td>American-style pinto with sparse black patches and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Black and brown pinto </th>
-    <th colspan="2" width="50%"> Black and tan pinto, brown brindle </th>
-    <th colspan="2" width="25%"> American-style pinto with faint black and brown patches, leg spotting and brown eyes. </th>
+    <th>(3) Black and brown pinto </th>
+    <td>Black and tan pinto, brown brindle </td>
+    <td><img src="https://github.com/user-attachments/assets/1496576d-fc8c-4b0a-b8eb-1dfb18f2f1b1"></td>
+    <td>American-style pinto with faint black and brown patches, leg spotting and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Black and tan pinto </th>
-    <th colspan="2" width="50%"> Fawn, gray pinto </th>
-    <th colspan="2" width="25%"> American-style pinto with tan patches, dark face mask and dark brown eyes. </th>
+    <th>(4) Black and tan pinto </th>
+    <td>Fawn, gray pinto </td>
+    <td><img src="https://github.com/user-attachments/assets/b03cc98d-6b55-4572-82a3-795018345508"></td>
+    <td>American-style pinto with tan patches, dark face mask and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Black brindle </th>
-    <th colspan="2" width="50%"> Black, gray brindle </th>
-    <th colspan="2" width="25%"> American-style dark brindle with white points, dark mask and brown eyes. </th>
+    <th>(5) Black brindle </th>
+    <td>Black, gray brindle </td>
+    <td><img src="https://github.com/user-attachments/assets/3246d6fc-2a55-47fb-82da-b627d2332e79"></td>
+    <td>American-style dark brindle with white points, dark mask and brown eyes. </td>
   </tr>
   <tr>
     <th colspan="2" width="25%"> (6) Brown brindle </th>
