@@ -132,9 +132,10 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
   <tr>
 	<th>(13) Tan </td>
 	<td> White, red merle </td>
-	<td><img src="https://github.com/user-attachments/assets/9c76d72a-66df-42a3-942e-a2ed212cae30"></td>
+	<td><img src="https://github.com/user-attachments/assets/d382d115-1363-4418-9ff4-aa54bec5c9de"></td>
 	<td> White base with tan blanket, half mask, liver nose and brown eyes. </td>
   </tr>
+
   <tr>
 	<th>(14) White </td>
 	<td> None (white) </td>
