@@ -47,120 +47,135 @@ The numbers listed on the table below are to use with the /summon command. Dogs 
 
 <table style="table-layout:fixed;">
   <tr>
-    <th>Coat name</th>
-    <th>Carried coats</th>
-    <th width="25%">Image</th>
-    <th>Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th>(0) Black </th>
-    <td>Black pinto, black brindle </td>
-    <td><img src="https://github.com/user-attachments/assets/a12a8bf8-20fc-4270-99b2-19fa0f0a05cc"></td>
-    <td>American-style heavy black overlay with brown eyes and silver ticking. </td>
+	<th>(0) Black </th>
+	<td>Black pinto, black brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/a12a8bf8-20fc-4270-99b2-19fa0f0a05cc"></td>
+	<td>American-style heavy black overlay with brown eyes and silver ticking. </td>
   </tr>
   <tr>
-    <th>(1) Black and white socks </th>
-    <td>Black pinto, black and brown pinto </td>
-    <td><img src="https://github.com/user-attachments/assets/e5a64d47-731a-42d2-8572-eb0175944a57"></td>
-    <td>American-style heavy black overlay with dark brown eyes and white markings. Based on fisk's dog. </td>
+	<th>(1) Black and white socks </th>
+	<td>Black pinto, black and brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/e5a64d47-731a-42d2-8572-eb0175944a57"></td>
+	<td>American-style heavy black overlay with dark brown eyes and white markings. Based on fisk's dog. </td>
   </tr>
   <tr>
-    <th>(2) Black pinto </th>
-    <td>Black and white socks, black and tan pinto </td>
-    <td><img src="https://github.com/user-attachments/assets/a2c87402-957d-4185-a492-5eefe9a0d3ea"></td>
-    <td>American-style pinto with sparse black patches and brown eyes. </td>
+	<th>(2) Black pinto </th>
+	<td>Black and white socks, black and tan pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/a2c87402-957d-4185-a492-5eefe9a0d3ea"></td>
+	<td>American-style pinto with sparse black patches and brown eyes. </td>
   </tr>
   <tr>
-    <th>(3) Black and brown pinto </th>
-    <td>Black and tan pinto, brown brindle </td>
-    <td><img src="https://github.com/user-attachments/assets/1496576d-fc8c-4b0a-b8eb-1dfb18f2f1b1"></td>
-    <td>American-style pinto with faint black and brown patches, leg spotting and brown eyes. </td>
+	<th>(3) Black and brown pinto </th>
+	<td>Black and tan pinto, brown brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/1496576d-fc8c-4b0a-b8eb-1dfb18f2f1b1"></td>
+	<td>American-style pinto with faint black and brown patches, leg spotting and brown eyes. </td>
   </tr>
   <tr>
-    <th>(4) Black and tan pinto </th>
-    <td>Fawn, gray pinto </td>
-    <td><img src="https://github.com/user-attachments/assets/b03cc98d-6b55-4572-82a3-795018345508"></td>
-    <td>American-style pinto with tan patches, dark face mask and dark brown eyes. </td>
+	<th>(4) Black and tan pinto </th>
+	<td>Fawn, gray pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/b03cc98d-6b55-4572-82a3-795018345508"></td>
+	<td>American-style pinto with tan patches, dark face mask and dark brown eyes. </td>
   </tr>
   <tr>
-    <th>(5) Black brindle </th>
-    <td>Black, gray brindle </td>
-    <td><img src="https://github.com/user-attachments/assets/3246d6fc-2a55-47fb-82da-b627d2332e79"></td>
-    <td>American-style dark brindle with white points, dark mask and brown eyes. </td>
+	<th>(5) Black brindle </th>
+	<td>Black, gray brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/3246d6fc-2a55-47fb-82da-b627d2332e79"></td>
+	<td>American-style dark brindle with white points, dark mask and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Brown brindle </th>
-    <th colspan="2" width="50%"> Tiger brindle, brown pinto </th>
-    <th colspan="2" width="25%"> American-style broken brindle with white socks, dark face, and dark brown eyes. </th>
+	<th>(6) Brown brindle </th>
+	<td>Tiger brindle, brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/91ce00a5-6329-4779-8e64-5a791d2eb3d1"></td>
+	<td>American-style broken brindle with white socks, dark face, and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Brown pinto </th>
-    <th colspan="2" width="50%"> Black and brown pinto, black pinto </th>
-    <th colspan="2" width="25%"> American-style pinto with brown saddle, black ticking, dark face mask and brown eyes. </th>
+	<th>(7) Brown pinto </th>
+	<td>Black and brown pinto, black pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/cf03e8b7-c444-4c95-9f53-edfecb12e361"></td>
+	<td>American-style pinto with brown saddle, black ticking, dark face mask and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (8) Fawn </th>
-    <th colspan="2" width="50%"> Fawn brindle, fawn pinto </th>
-    <th colspan="2" width="25%"> American-style akita with gray-tan coat, black ticking, dark face mask and whisker spots, white points and brown eyes.</th>
+	<th>(8) Fawn </th>
+	<td>Fawn brindle, fawn pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/bfb7b50f-7ec7-482e-b266-707fd06c8e4a"></td>
+	<td>American-style akita with gray-tan coat, black ticking, dark face mask and whisker spots, white points and brown eyes.</td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (9) Fawn brindle </th>
-    <th colspan="2" width="50%"> Fawn pinto, tan brindle </th>
-    <th colspan="2" width="25%"> American-style broken brindle with gray-tan stripes, dark face mask and brown eyes. </th>
+	<th> (9) Fawn brindle </th>
+	<td> Fawn pinto, tan brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/34d49675-1278-4a29-ba30-59f829da9106"></td>
+	<td> American-style broken brindle with gray-tan stripes, dark face mask and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (10) Fawn pinto </th>
-    <th colspan="2" width="50%"> Black and tan pinto, tan pinto </th>
-    <th colspan="2" width="25%"> American-style broken fawn markings with sparse patches and dark eyes. </th>
+	<th> (10) Fawn pinto </th>
+	<td> Black and tan pinto, tan pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/5f784c29-9e90-40ea-a8ec-f59c637ce2ae"></td>
+	<td> American-style broken fawn markings with sparse patches and dark eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (11) Gray brindle </th>
-    <th colspan="2" width="50%"> Silver brindle, tiger brindle </th>
-    <th colspan="2" width="25%"> Japanese-style brindle with gray stripes and brown eyes. </th>
+	<th> (11) Gray brindle </th>
+	<td> Silver brindle, tiger brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/a521847a-b585-4968-b7f3-c4f0ee23bfcc"></td>
+	<td> Japanese-style brindle with gray stripes and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (12) Gray pinto </th>
-    <th colspan="2" width="50%"> Gray brindle </th>
-    <th colspan="2" width="25%"> American-style broken gray with dark mask and dark brown eyes. </th>
+	<th> (12) Gray pinto </th>
+	<td> Gray brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/9a90b0ab-9710-4f74-b5ec-dc268cb5478b"></td>
+	<td> American-style broken gray with dark mask and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (13) Silver brindle </th>
-    <th colspan="2" width="50%"> Silver pinto, tan brindle </th>
-    <th colspan="2" width="25%"> Japanese-style brindle with silver stripes and brown eyes. </th>
+	<th> (13) Silver brindle </th>
+	<td> Silver pinto, tan brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/f79c2b3f-e17a-44a0-a5ea-29f50e865852"></td>
+	<td> Japanese-style brindle with silver stripes and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (14) Silver pinto </th>
-    <th colspan="2" width="50%"> White, fawn pinto </th>
-    <th colspan="2" width="25%"> American-style pinto with silver patches, dark face mask, and dark brown eyes. </th>
+	<th> (14) Silver pinto </th>
+	<td> White, fawn pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/e05e1889-3175-406d-949e-9b1591d12b2c"></td>
+	<td> American-style pinto with silver patches, dark face mask, and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (15) Tan brindle </th>
-    <th colspan="2" width="50%"> Red sesame, gold sesame </th>
-    <th colspan="2" width="25%"> American-style broken brindle with tan saddle markings, dark stripes, dark mask, white nose stripe and brown eyes. </th>
+	<th> (15) Tan brindle </th>
+	<td> Red sesame, gold sesame </td>
+	<td><img src="https://github.com/user-attachments/assets/d768bbdc-cf6c-4837-b416-c8f614759233"></td>
+	<td> American-style broken brindle with tan saddle markings, dark stripes, dark mask, white nose stripe and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (16) Tan pinto </th>
-    <th colspan="2" width="50%"> Black and tan pinto, black and brown pinto </th>
-    <th colspan="2" width="25%"> American-style pinto with sparse tan markings, dark mask, white face stripe and brown eyes. </th>
+	<th> (16) Tan pinto </th>
+	<td> Black and tan pinto, black and brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/c0663947-cda5-4237-894f-03219a45e2f0"></td>
+	<td> American-style pinto with sparse tan markings, dark mask, white face stripe and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (17) Tiger brindle </th>
-    <th colspan="2" width="50%"> Gray brindle, tan brindle </th>
-    <th colspan="2" width="25%"> Japanese-style red and gray brindle with white points and dark eyes. </th>
+	<th> (17) Tiger brindle </th>
+	<td> Gray brindle, tan brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/9826924f-5e36-4ee4-9fe3-68e112dfcbdd"></td>
+	<td> Japanese-style red and gray brindle with white points and dark eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (18) Red sesame </th>
-    <th colspan="2" width="50%"> Gold sesame, tiger brindle </th>
-    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. Soft red markings with white face, eyebrows and underside. </th>
+	<th> (18) Red sesame </th>
+	<td> Gold sesame, tiger brindle </td>
+	<td><img src="https://github.com/user-attachments/assets/f77dc924-730c-4d3d-a602-86caa62bb0e2"></td>
+	<td> Japanese-style "urajiro" or tan. Soft red markings with white face, eyebrows and underside. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (19) Gold sesame </th>
-    <th colspan="2" width="50%"> Red sesame, tan pinto </th>
-    <th colspan="2" width="25%"> Japanese-style "urajiro" or tan. Soft gold markings with white face, eyebrows and underside. </th>
+	<th> (19) Gold sesame </th>
+	<td> Red sesame, tan pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/ad8fc517-5192-4287-822e-1723f9e0740a"></td>
+	<td> Japanese-style "urajiro" or tan. Soft gold markings with white face, eyebrows and underside. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (20) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> Fully white akita with pink spotted nose, light gums and paw pads, and dark eyes. Default variant. Lethal, incompatible with White. </th>
+	<th> (20) White </th>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/8a749410-37a5-45cb-b7e6-dff767b2d9b8"></td>
+	<td> Fully white akita with pink spotted nose, light gums and paw pads, and dark eyes. Default variant. Lethal, incompatible with White. </td>
   </tr>
 </table>
