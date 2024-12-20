@@ -48,83 +48,100 @@ Coat color in pit bulls is often used to argue they are a mix of other breeds, a
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat name</th>
-    <th colspan="2" width="50%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+	<th>Coat name</th>
+	<th>Carried coats</th>
+	<th width="25%">Image</th>
+	<th>Notes</th>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (0) Black </th>
-    <th colspan="2" width="50%"> Black pinto, dark blue </th>
-    <th colspan="2" width="25%"> Black dog with white chest patch and yellow eyes. </th>
+	<th>(0) Black </th>
+	<td> Black pinto, dark blue </td>
+	<td><img src="https://github.com/user-attachments/assets/d6bdda7a-95e6-4366-b8fd-551ed1a45cd5"></td>
+	<td> Black dog with white chest patch and yellow eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (1) Black pinto </th>
-    <th colspan="2" width="50%"> Black, blue pinto </th>
-    <th colspan="2" width="25%"> White dog with black patches on right side of face, back and sides, with liver nose and blue eyes. </th>
+	<th>(1) Black pinto </th>
+	<td> Black, blue pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/3ebde0c3-b0b5-4fc2-9f73-f85c9fbdabdc"></td>
+	<td> White dog with black patches on right side of face, back and sides, with liver nose and blue eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (2) Blue brindle </th>
-    <th colspan="2" width="50%"> Dark blue, blue pinto </th>
-    <th colspan="2" width="25%"> Dark blue brindle dog with white face snip and brown eyes. </th>
+	<th>(2) Blue brindle </th>
+	<td> Dark blue, blue pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/4c99aea9-ef13-4a0a-a325-e3583de51170"></td>
+	<td> Dark blue brindle dog with white face snip and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (3) Blue pinto </th>
-    <th colspan="2" width="50%"> Light blue, white </th>
-    <th colspan="2" width="25%"> White dog with blue patches on left side of face, rump and shoulder, with liver nose and dark brown eyes. </th>
+	<th>(3) Blue pinto </th>
+	<td> Light blue, white </td>
+	<td><img src="https://github.com/user-attachments/assets/9bfe3672-3f99-43a8-aa15-97bf305583ea"></td>
+	<td> White dog with blue patches on left side of face, rump and shoulder, with liver nose and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (4) Brown brindle </th>
-    <th colspan="2" width="50%"> Dark brown, brown pinto </th>
-    <th colspan="2" width="25%"> Brown brindle dog with white socks, throat and dark brown eyes. Based on Mnesikos's dog Boe. </th>
+	<th>(4) Brown brindle </th>
+	<td> Dark brown, brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/3a18fa23-23ed-419f-84cf-edd5248e5e69"></td>
+	<td> Brown brindle dog with white socks, throat and dark brown eyes. Based on Mnesikos's dog Boe. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (5) Brown pinto </th>
-    <th colspan="2" width="50%"> Light brown, white </th>
-    <th colspan="2" width="25%"> White dog with brown patches on left cheek, rump, liver nose and brown-blue ocular heterochromia. </th>
+	<th>(5) Brown pinto </th>
+	<td> Light brown, white </td>
+	<td><img src="https://github.com/user-attachments/assets/d038a06e-7a41-47a1-9452-0cdc681b3ec0"></td>
+	<td> White dog with brown patches on left cheek, rump, liver nose and brown-blue ocular heterochromia. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (6) Dark blue </th>
-    <th colspan="2" width="50%"> Light blue, blue pinto </th>
-    <th colspan="2" width="25%"> Deep blue dog with white muzzle, paws and belly, with dark blue eyes. </th>
+	<th>(6) Dark blue </th>
+	<td> Light blue, blue pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/dfcefcb7-773d-46fa-b144-1d7b88b7ac78"></td>
+	<td> Deep blue dog with white muzzle, paws and belly, with dark blue eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (7) Dark brown </th>
-    <th colspan="2" width="50%"> Light brown, brown pinto </th>
-    <th colspan="2" width="25%"> Chocolate brown dog with white muzzle, chest, belly and paws, and dark brown eyes. </th>
+	<th>(7) Dark brown </th>
+	<td> Light brown, brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/975ead46-18fd-4325-b4fd-38fbcf7dc45e"></td>
+	<td> Chocolate brown dog with white muzzle, chest, belly and paws, and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (8) Dark red </th>
-    <th colspan="2" width="50%"> Light red, red pinto </th>
-    <th colspan="2" width="25%"> Red-brown dog with white muzzle, chest, toes and tail tip, with liver nose and brown eyes. </th>
+	<th>(8) Dark red </th>
+	<td> Light red, red pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/c04bd36a-3ea0-4f1f-a6dc-ec88d6acc0e5"></td>
+	<td> Red-brown dog with white muzzle, chest, toes and tail tip, with liver nose and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (9) Fawn </th>
-    <th colspan="2" width="50%"> Light red, red pinto </th>
-    <th colspan="2" width="25%"> Tan dog with dark blue markings on face, ears and paws, with white face snip, tail and dark brown eyes. </th>
+	<th>(9) Fawn </th>
+	<td> Light red, red pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/0a785e2e-dbe2-47ad-8692-84976cbe2afb"></td>
+
+	<td> Tan dog with dark blue markings on face, ears and paws, with white face snip, tail and dark brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (10) Light blue </th>
-    <th colspan="2" width="50%"> Dark blue, blue pinto </th>
-    <th colspan="2" width="25%"> Pale blue dog with white chest, paws, belly, with liver nose and green eyes. Lethal variant. </th>
+	<th>(10) Light blue </th>
+	<td> Dark blue, blue pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/b8bbbad2-f125-4bf4-bcbe-8b4c0efee4e2"></td>
+	<td> Pale blue dog with white chest, paws, belly, with liver nose and green eyes. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (11) Light brown </th>
-    <th colspan="2" width="50%"> Dark brown, brown pinto </th>
-    <th colspan="2" width="25%"> Light brown dog with white face, neck, paws and belly with liver nose and brown eyes. Lethal variant. </th>
+	<th>(11) Light brown </th>
+	<td> Dark brown, brown pinto </td>
+	<td><img src="https://github.com/user-attachments/assets/3a6508ee-b21b-4d39-8e51-2563be7706b4"></td>
+	<td> Light brown dog with white face, neck, paws and belly with liver nose and brown eyes. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (12) Light red </th>
-    <th colspan="2" width="50%"> Fawn, dark red </th>
-    <th colspan="2" width="25%"> Pale red dog with white chest patch, liver nose and brown eyes. Base on Mnesikos's dog Duke. Lethal variant. </th>
+	<th>(12) Light red </th>
+	<td> Fawn, dark red </td>
+	<td><img src="https://github.com/user-attachments/assets/b34a05bd-a2bd-47ee-8c78-06c7adf890f8"></td>
+	<td> Pale red dog with white chest patch, liver nose and brown eyes. Base on Mnesikos's dog Duke. Lethal variant. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (13) Red pinto </th>
-    <th colspan="2" width="50%"> Dark red, white </th>
-    <th colspan="2" width="25%"> White dog with heavy red patches, liver nose, and brown eyes. </th>
+	<th>(13) Red pinto </th>
+	<td> Dark red, white </td>
+	<td><img src="https://github.com/user-attachments/assets/22403826-7c0f-486c-a59a-0013e15cf88a"></td>
+	<td> White dog with heavy red patches, liver nose, and brown eyes. </td>
   </tr>
   <tr>
-    <th colspan="2" width="25%"> (14) White </th>
-    <th colspan="2" width="50%"> None (white) </th>
-    <th colspan="2" width="25%"> Fully white dog with pale pink nose, brown muzzle spots, and brown eyes. Lethal variant. </th>
+	<th>(14) White </th>
+	<td> None (white) </td>
+	<td><img src="https://github.com/user-attachments/assets/e24bcb31-007e-47fc-9855-cfd3a6c2a738"></td>
+	<td> Fully white dog with pale pink nose, brown muzzle spots, and brown eyes. Lethal variant. </td>
   </tr>
 </table>
