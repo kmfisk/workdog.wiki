@@ -33,8 +33,8 @@ Black dogs can usually be distinguished from dogs with [[melanism|Coat-colors-an
 Black and tan is a common pattern in several breeds, especially in pastoral breeds and pinschers. Unfortunately, because of dangerous dog stigma, many dogs with this coat pattern are considered scary or inherently aggressive, which is not always the case. Many breeds have different variants with lighter or darker point markings. 
 
 Black and tan is seen in several workdog breeds:
-*[[Jack russell terriers|jack russell terrier] have a black and tan variant.
-*[[German shepherd]] dogs have black and tan as a marking option, which is possible in red, tan and silver colors on a black base.
+* [[Jack russell terriers|jack russell terrier]] have a black and tan variant.
+* [[German shepherd]] dogs have black and tan as a marking option, which is possible in red, tan and silver colors on a black base.
 
 ### Blue
 **Blue** is a term used for a cool gray coloration on a dog. Blue is usually a result of a diluted black coat, meaning that some of the darker pigments on the dog don't show up. Because it results from a modification of black coats, it can be combined with other colors and patterns, such as white points, or [[brindle|coat colors and patterns#brindle]]. Blue dogs usually have a light gray nose and paler gums and paws.
@@ -46,6 +46,7 @@ Dogs with blue coats may be prone to health issues, especially if they are delib
 Several workdog breeds have a blue, or partially blue, coat variant:
 * [[Border collies|border collie]] are allowed in blue coats, as well as blue [[merle|coat colors and patterns#blue merle]].
 * [[Boston terriers|boston terrier]] can come in a blue [[pinto|coat colors and patterns#pinto]], but solid blue is not allowed.
+* [[Pit bulls|pit bull]] have several blue coats, including [[brindle|coat colors and patterns#brindle]] and [[pinto|coat colors and patterns#pinto]] variations.
 
 ### Brindle
 
