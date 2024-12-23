@@ -1,1 +1,1 @@
-f
+> PLEASE NOTE: In the "Lite" beta version, hog vests are in-game but not-yet usable!
