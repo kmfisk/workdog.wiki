@@ -1,3 +1,5 @@
+> PLEASE NOTE: In the "Lite" beta version, collars are in-game but not-yet usable!
+
 **Service vests** are a piece of [[dog equipment]]. They take up the vest slot in the [[GUI]]. Like other equipment, service vests require a [[collar]] to be worn first.
 
 All colors of service vest can be worn by all dog [[breeds]], excluding the [[toy|working group#toy]] group. Equipping a service vest on a [[pit bull]] will unlock the [["Emotional Support Animal"|Advancements#emotional support animal]] advancement.
