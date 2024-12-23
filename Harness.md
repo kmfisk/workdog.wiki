@@ -1,1 +1,1 @@
-x
+> PLEASE NOTE: In the "Lite" beta version, harnesses are in-game but not-yet usable!
