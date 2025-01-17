@@ -1,1 +1,1 @@
-f
+> PLEASE NOTE: In the "Lite" beta version, the dog GUI and inventory are not-yet implemented!
