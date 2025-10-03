@@ -6,7 +6,7 @@ Pit bulls were added in Working Dogs 1.0.
 
 Pit bulls are a [[large|dog-attributes#size]] [[hunting-group|Working-group#hunting]] dog. When in working mode, they assist players by attacking quarry. If an entity is killed by a pit bull, any items it drops are multiplied, by way of a Looting I bonus.
 
-They are obtained occasionally through [[wolf breeding|Wolf]] in Desert biomes. They are also occasionally obtainable at [[shelters|Shelter]].
+They are obtained occasionally through [[wolf breeding|Wolf]] in Plains biomes. They are also occasionally obtainable at [[shelters|Shelter]].
 
 Pit bulls have a base health of 10 hearts (20 points), with a bite damage of 3 hearts (6 points.) Pit bulls have a [[low|Dog-attributes#speed]] movement speed, which can vary per dog. 
 
