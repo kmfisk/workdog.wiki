@@ -14,8 +14,8 @@ To see if your favorite breed is in the mod, and how it works with other dogs an
 
 ## How to download
 What you need:
-* Minecraft 1.16.5
-* Forge [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
+* Minecraft
+* Forge
 * Working Dogs' latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/working-dogs) or [Modrinth](https://modrinth.com/mod/working-dogs)
 
 Drop the mod file directly in your minecraft instance's `/mods` folder. Alternatively, you can import Working Dogs through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
