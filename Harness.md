@@ -1,5 +1,3 @@
-> PLEASE NOTE: In the "Lite" beta version, harnesses are in-game but not-yet usable!
-
 **Harnesses** are a dog equipment item.
 
 Harnesses are equipped in the [[GUI]] and have their own slot. 
