@@ -47,4 +47,17 @@ All [[white|coat colors and patterns#white]] dogs are considered lethal variants
 
 Lethal coat colors are defined per-breed, but crossbreeding cannot prevent lethal gene stillbirths. The only way to prevent lethal gene stillbirths is to pick parents carefully, and pick non-lethal coat colors to cross white or merle dogs with.
 
-Which variants are lethal, and which are normal, are listed on the [[breed|breeds]] page. 
+Which variants are lethal, and which are normal, are listed on the [[breed|breeds]] page.
+
+## Sprint Speed
+Upon breeding, the two parent dog's sprint speed multipliers are each averaged independently, and then a random deviation is applied. This random deviation is calculated by generating a number between -0.5 and 0.5 (biased towards 0) and multiplying it by the sum of the difference between the two parents and 5% of the total range. This means that the sprint speed multiplier in a dog produced by breeding can be up to 2.5% lower than their lowest parent, or 2.5% higher than the highest parent. However, the expected value is still the average of the two parents. When the value exceeds its' upper or lower limit, it gets lowered or raised according to the difference between it and the limit. This means that if the average of two parents is above the 85th percentile, it becomes more likely for the offspring dog to have a lower value as opposed to a higher one, and the opposite is true for dogs below the 15th percentile. Therefore, the chance of getting a better dog is 50% for any dog between the 15th and 85th percentiles, but worse dogs approach a 48% chance of improving while better dogs approach a 72% chance of being worse than their parents.
+
+When breeding two dogs, the baby's sprint speed multiplier is determined by the following formula:
+
+1. Get the absolute difference of the value of both parents
+2. Add 5% of the total value range to the result of step one
+3. Compute a value between -0.5 and 0.5 (the distribution is not equally likely)
+4. Multiply the result of step two with the random value from step three
+5. Add the average of the two parents' values to the result
+
+If the resulting value is greater than the allowed maximum, or smaller than the allowed minimum, the difference towards that allowed extreme is respectively subtracted/added from/to the value. 
