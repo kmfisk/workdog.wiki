@@ -1,6 +1,4 @@
-> PLEASE NOTE: In the "Lite" beta version, collars are in-game but not-yet usable!
-
-**Service vests** are a piece of [[dog equipment]]. They take up the vest slot in the [[GUI]]. Like other equipment, service vests require a [[collar]] to be worn first.
+**Service vests** are a piece of [[dog equipment]]. They take up the vest slot in the [[GUI]]. Like other equipment, service vests require a [[harness]] to be worn first.
 
 All colors of service vest can be worn by all dog [[breeds]], excluding the [[toy|working group#toy]] group. Equipping a service vest on a [[pit bull]] will unlock the [["Emotional Support Animal"|Advancements#emotional support animal]] advancement.
 
@@ -11,10 +9,10 @@ Unlike the [[collar]], [[harness]], [[muzzle]], [[saddlebags]] and [[hog vest]],
 * **Black** service vests are black with several white and gold patches. They are meant to resemble K-9 police dog coats. Crafting a black service vest will unlock the [["Fragile Masculinity"|Advancements#fragile-masculinity]] advancement.
 * **Blue** service vests are blue with black straps.
 * **Brown** service vests are a pale tan with black buckles and gray patches. They are meant to resemble a military dog vest. Crafting a brown service vest will unlock the [["Fragile Masculinity"|Advancements#fragile-masculinity]] advancement.
-* **Cyan** service vests are bright blue with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a cyan service vest will unlock [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
+* **Cyan** service vests are bright blue with white, orange and red accents for water visibility. This is meant to be a life jacket-style coat for water rescue and retrieval dogs.
 * **Gray** service vests are dark gray with black buckles and gray patches. They are meant to resemble a military dog vest. Crafting a gray service vest will unlock the [["Fragile Masculinity"|Advancements#fragile-masculinity]] advancement.
 * **Green** service vests are soft green with a plaid pattern. Unlike the outdoor working vests, this is meant to make a dog look like a therapy or reading dog that works with children or the disabled.
-* **Light blue** service vests are pale blue with white, orange and red accents for water visibility. This is meant to be a life jacket-style coat for water rescue and retrieval dogs.
+* **Light blue** service vests are pale blue with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a light blue service vest will unlock [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
 * **Light gray** service vests are pale gray with a medical alert symbol on the back.
 * **Lime** service vests are day-glo yellow with black straps for high visibility.
 * **Magenta** service vests are pinkish-purple with a rainbow pattern on the back. They have black straps and gold fastenings. Crafting a cyan service vest will unlock [["The Gay Agenda"|Advancements#the-gay-agenda]] advancement.
