@@ -1,4 +1,4 @@
-> PLEASE NOTE: In the "Lite" beta version, advancements are not-yet implemented!
+> PLEASE NOTE: In the "Lite" beta version, not all advancements are implemented yet!
 
 Workdog adds many specific **advancements** for hitting breeding milestones, obtaining certain dogs, or performing tasks with dogs.
 
@@ -41,8 +41,8 @@ This advancement is a reference to [Michael Vick](https://en.wikipedia.org/wiki/
 
 ### Fragile Masculinity
 
-"Fragile Masculinity" can be earned by crafting a black, gray or brown [[service dog vest|Service-vest]], which are "tactical" style military gear.
+"Fragile Masculinity" can be earned by crafting a black, gray, or brown [[service dog vest|Service-vest]], which are "tactical" style military gear.
 
 ### The Gay Agenda
 
-"The Gay Agenda" can be earned by crafting a cyan, pink or magenta [[service dog vest|Service-vest]], which are pastel colored with a rainbow pattern.
+"The Gay Agenda" can be earned by crafting a light blue, pink, magenta or purple [[service dog vest|Service-vest]], which are pastel colored with a rainbow pattern.
