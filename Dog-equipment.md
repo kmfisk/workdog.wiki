@@ -6,5 +6,5 @@
 - [[Muzzle]]
 - [[Saddlebags]]
 - [[Service vest]]
-- [[Sweatshirt]]
+- [[Sweaters]]
 - [[Wolf collar]] (not in-game)
