@@ -141,9 +141,9 @@ The base model breed for toy dogs is the [[Boston terrier]].
 
 **Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player|dog behavior#come]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is their base speed stat.
 
-Unlike other attributes, sprint speed is a multiplier decided per-dog with a breed-specific weight towards high, medium or low. It is possible to [[breed|Dog-breeding#Speed]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
+Unlike other attributes, sprint speed is a multiplier decided per-dog with a breed-specific weight towards high, medium or low. It is possible to [[breed|Dog-breeding#Sprint-Speed]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
 
-Dog sprint speed ranges from a hard low of 3.2 m/s (slightly slower than player sprint) to 14.57 m/s (equal to the fastest [horse](https://minecraft.fandom.com/wiki/Horse)), but extremes are rare and rarely show up naturally.
+Dog sprint speed ranges from a hard low of 3.2 m/s (slightly slower than player sprint) to 14.57 m/s (equal to the fastest [horse](https://minecraft.fandom.com/wiki/Horse)), but extremes are rare and rarely show up naturally. The internal value of the sprint multiplier can range from 1.25 to 2.35.
 
 Dogs have three base speed values, with a typical range of sprint speeds for each, but can exceed or subvert this.
 * **Slow** speed is 2.56 m/s, with a sprint speed weighted from 4.1-5.1 m/s.
