@@ -133,19 +133,19 @@ The base model breed for small dogs is the [[Jack russell terrier]].
 When traded from a [[shelter]] and from villagers, medium dog spawn eggs cost 8 emeralds.
 
 The base model breed for toy dogs is the [[Boston terrier]].
-* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]], [[muzzle]] and the exclusive [[sweatshirt]]. They cannot carry [[saddlebags]] or vests.
+* Toy dogs cannot use most working dog equipment. They can equip a [[collar]], [[harness]], [[muzzle]] and the exclusive [[sweater]]. They cannot carry [[saddlebags]] or vests.
 * Toy dogs have sharp, high-pitched and often rapid fire barks and growls. Their noises are taken from chihuahuas.
 * Toy dogs are in danger from [[small animal aggressive|Dog-attributes#small-prey-drive]] dogs, as well as from [[wolves|wolf]].
 
 ## Speed
 
-**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player|dog behavior#come]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is unaffected by their speed stat.
+**Speed** is a per-breed attribute that affects a dog's sprint speed. Dogs sprint when [[running to the player|dog behavior#come]], or when attacking or retrieving a target in Working Mode. The dog's normal walking speed is their base speed stat.
 
-Unlike other attributes which are decided by integers, speed is decided per-dog with a weight towards high, medium or low per breed. It is possible to [[breed|Dog-breeding]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
+Unlike other attributes, sprint speed is a multiplier decided per-dog with a breed-specific weight towards high, medium or low. It is possible to [[breed|Dog-breeding]] high sprint speeds into most dogs by crossbreeding. In multiplayer settings, players can attempt to breed the fastest dogs to win player-created races, hunting competitions, and other events.
 
 Dog sprint speed ranges from a hard low of 3.2 m/s (slightly slower than player sprint) to 14.57 m/s (equal to the fastest [horse](https://minecraft.fandom.com/wiki/Horse)), but extremes are rare and rarely show up naturally.
 
-Dogs have three general speed values, with ranges for each.
-* **Low** sprint speed is weighted from 4.3-5.8 m/s.
-* **Moderate** sprint speed is weighted from 5.8-7.2 m/s.
-* **High** sprint speed is weighted from 7.3-9.0 m/s.
+Dogs have three base speed values, with a typical range of sprint speeds for each, but can exceed or subvert this.
+* **Slow** speed is 2.56 m/s, with a sprint speed weighted from 4.1-5.1 m/s.
+* **Moderate** speed is 5 m/s, with a sprint speed weighted from 8.0-10.0 m/s.
+* **High** speed is 6.2 m/s, with a sprint speed weighted from 9.9-12.4 m/s.
