@@ -1,6 +1,6 @@
 **Saddlebags** are a dog equipment item. They allow dogs to carry items, or, in some cases, pick up and collect them for their owner.
 
-Saddlebags are equipped by pressing [Use](https://minecraft.wiki/w/Control) on the dog while holding it. They require a [[Harness]] to be equipped first.
+Saddlebags are equipped by pressing [Use](https://minecraft.wiki/w/Control) on the dog while holding it. They require a [[Harness]] to be equipped first. To remove equipped saddlebags, use Shears on the dog, however this will immediately drop their inventory on the ground so you should empty it first!
 
 Similar to vanilla [Leather Armor](https://minecraft.wiki/w/Dye#Dyeing_armor) saddlebags can be dyed in RGB colors. It can be washed out in a cauldron full of water and redyed.
 
