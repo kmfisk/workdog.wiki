@@ -28,7 +28,7 @@ Litters can be 1-4 puppies. There is a 10% chance for a false pregnancy, where t
 ## Neutering
 **Neutering** is permanently sterilizing a dog to prevent unwanted puppies and hormonal behavior.
 
-Dogs can be neutered with a [[Potion of Sterility]]. 
+Dogs can be neutered with a [[Sterilization Potion]]. 
 
 Once neutered, female dogs will no longer enter [[heat|dog breeding#heat and cycles]], and male dogs can no longer get females pregnant. Sterilization is not reversible, and should be considered carefully.
 
