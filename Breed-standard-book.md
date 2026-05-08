@@ -1,0 +1,1 @@
+Obtained from apprentice level [[Kennel Hands|kennel hand]]. Use on dogs to view more detailed breed information!
