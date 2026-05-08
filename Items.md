@@ -1,3 +1,7 @@
+## [[Breed standard book]]
+
+## [[Crate]]
+
 ## Dog equipment
 - [[Collar]]
 - [[Harness]]
@@ -17,12 +21,12 @@ To throw a toy, hold and aim it like a bow and arrow. If a dog is playful, it wi
 
 Different [[breeds]] have different favorite toys. If a dog is given its favorite toy to play with, it will chase it, even if its [[playfulness]] stat would usually be too low.
 
-### **Frisbee**
+#### **Frisbee**
+#### **Retriever dummy**
+#### **Tennis ball**
+#### **Stuffed unicorn**
+#### **Tug rope**
 
-### **Retriever dummy**
-
-### **Tennis ball**
-
-### **Stuffed unicorn**
-
-### **Tug rope**
+## [[Pink Juice]]
+## [[Sterilization Potion]]
+## [[Surrender Form]]
