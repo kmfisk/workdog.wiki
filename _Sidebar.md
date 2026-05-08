@@ -12,8 +12,8 @@
 ### **[[Blocks]]**
 
 ### **[[Items]]**
- - [[Dog equipment]]
- - [[Dog toys]]
+ - [[Dog equipment|Items#dog_equipment]]
+ - [[Dog toys|Items#dog_toys]]
 
 ### **[[Advancements]]**
 
