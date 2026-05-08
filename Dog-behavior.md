@@ -80,7 +80,7 @@ Players should plan which [[breeds]] they take into different environments caref
 
 All dogs can **play** with players if they are in [[Wander|dog behavior#wander]] or [[Follow|dog behavior#follow]] mode.
 
-Players can throw a [[toy|toys]] and all dogs in these modes will chase after it. The first dog to catch the toy will pick it up in its mouth and return it to whoever threw it. This does not need to be their owner.
+Players can throw a [[toy|Items#dog_toys]] and all dogs in these modes will chase after it. The first dog to catch the toy will pick it up in its mouth and return it to whoever threw it. This does not need to be their owner.
 
 As of version 1.0, play has not been implemented, but is planned for a future version.
 
