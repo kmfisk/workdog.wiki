@@ -1,8 +1,0 @@
-- [[Collar]]
-- [[Harness]]
-- [[Hog vest]]
-- [[Muzzle]]
-- [[Saddlebags]]
-- [[Service vest]]
-- [[Sweater]]
-- [[Wolf collar]] (not in-game)
