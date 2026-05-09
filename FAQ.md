@@ -7,6 +7,8 @@ Dogs and wolf puppies can be tamed with raw meats, adult wolves cannot be tamed.
 Female dogs will go into heat after a timer, male dogs will automatically breed with nearby in-heat dogs, and typically result in a pregnancy that will last 72000 ticks by default. All breeding timers are configurable except the male cooldown, which is 5 minutes.
 ### How long does it take for puppies to grow up?
 By default, puppies will grow up in 72000 ticks. This is configurable.
+### How do I equip a hog/service vest or saddlebags?
+These items require a harness to be equipped first, and the harness cannot be removed until those items are first.
 
 # Compatibility
 ### Will this and hot chicks be compatible?
