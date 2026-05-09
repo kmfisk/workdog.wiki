@@ -10,6 +10,11 @@ Depending on the [[size|dog attributes#size]] of the dog, saddlebags have a diff
 * [[Small|dog attributes#small]] dogs can carry 9 stacks of items.
 * [[Toy|working group#toy]] breed dogs cannot equip saddle bags, or carry items.
 
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| String + <br>Leather + <br>Chest | ![](https://github.com/user-attachments/assets/5e4ffec7-3a70-4599-987f-8f930ea4aa3e) |
+
+
 > PLEASE NOTE: As of the "0.2.0-Lite" beta version, the following benefits are not-yet implemented!
 
 Two working dog groups in particular benefit from being equipped with saddlebags. If a [[Hunting|working group#hunting]] dog is equipped with saddlebags, it will pick up item drops from entities it has killed and store them for retrieval. [[Retriever|working group#retriever]] dogs will be able to store more than one item, and instead of bringing items one by one to the player, will only return to them when their inventory is full.
