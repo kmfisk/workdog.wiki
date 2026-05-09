@@ -38,10 +38,10 @@ Creative only item. Helpful when testing.
 An item to use on a fertile dog to make them infertile, aka a quick spay/neuter solution. Can be crafted or acquired from an expert level [[Kennel Hand]].
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Iron Ingot + <br>Iron Bars + <br>Any Carpet | ![](https://github.com/user-attachments/assets/df521ba5-0777-49c3-b2f7-5e95fed5fd1b) |
+| Glass Bottle + <br>Spider Eye + <br>Bone + <br>Iron Nugget | ![](https://github.com/user-attachments/assets/df521ba5-0777-49c3-b2f7-5e95fed5fd1b) |
 
 ## Surrender Form
 An item to release a dog from your ownership, enabling other players to tame the dog. Can be crafted.
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Iron Ingot + <br>Iron Bars + <br>Any Carpet | ![](https://github.com/user-attachments/assets/18b136f7-bda0-4fef-af07-77c43a3a6a48) |
+| Paper + <br>Collar | ![](https://github.com/user-attachments/assets/18b136f7-bda0-4fef-af07-77c43a3a6a48) |
