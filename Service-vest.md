@@ -4,6 +4,10 @@ All colors of service vest can be worn by all dog [[breeds]], excluding the [[to
 
 Service vests can be crafted with **x**. The default service vest is white. 
 
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Leather + <br>Matching Dye + <br>String | ![](https://github.com/user-attachments/assets/2332baaf-c1e1-468b-bd23-317840eae1a1) |
+
 Unlike the [[collar]], [[harness]], [[muzzle]], [[saddlebags]] and [[hog vest]], service vests can only be dyed in specific colors. 
 
 * **Black** service vests are black with several white and gold patches. They are meant to resemble K-9 police dog coats. Crafting a black service vest will unlock the [["Fragile Masculinity"|Advancements#fragile-masculinity]] advancement.
