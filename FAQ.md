@@ -4,7 +4,7 @@ Workdog will be ported to 1.18.2, 1.19.2, and 1.20.1 immediately (ETA end of 202
 ### How do I tame a dog/wolf?
 Dogs and wolf puppies can be tamed with raw meats, adult wolves cannot be tamed.
 ### How do dogs breed?
-Female dogs will go into heat after a timer, male dogs will automatically breed with nearby in-heat dogs, and typically result in a pregnancy that will last 72000 ticks by default. All breeding timers are configurable except the male cooldown, which is 5 minutes.
+Female dogs will go into heat after a timer, male dogs will automatically breed with nearby in-heat dogs, and typically result in a pregnancy that will last 72000 ticks by default. All breeding timers are configurable. Males do not have a cooldown timer.
 ### How long does it take for puppies to grow up?
 By default, puppies will grow up in 72000 ticks. This is configurable.
 ### How do I equip a hog/service vest or saddlebags?
